@@ -1,7 +1,428 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-11-29T12:27:39.018858+00:00",
+  "last_scan": "2026-11-30T14:18:17.715061+00:00",
   "papers": [
+    {
+      "arxiv_id": "2611.37672",
+      "version": "v1",
+      "versioned_id": "2611.37672v1",
+      "title": "Tracking exciton diffusion across distance and time in rubrene microcrystals",
+      "authors": [
+        "Moha Naeimi",
+        "Ingo Barke",
+        "Stefan Lochbrunner",
+        "Sylvia Speller"
+      ],
+      "abstract": "Exciton diffusion in organic semiconductors strongly depends on molecular packing and excitation conditions. Here, we investigate spatial exciton diffusion and diffusion dynamics in orthorhombic rubrene crystals. We determine the diffusion coefficients in the geminate time regime, in which the recombination of spin-correlated triplet-pair states dominates, and in the non-geminate recombination time regime, upon random-walk of independently diffusing triplet excitons. We show that the geminate recombination is associated with the lifetime of 3.5 ns and the dominant emission band centred at 650 nm. Moreover, the diffusion in the non-geminate regime is strongly anisotropic, with diffusion coefficients differing by orders of magnitude, depending on the crystallographic direction. Finally, the 650 nm band is proposed as a signature for geminate recombination of the triplet-pair state. Diffusion is also supportive for the observation of quantum beating, i.e., periodic oscillations in slightly delayed fluorescence, caused by superposition of spin-coherent triplet pairs from singlet fission.",
+      "submitted": "2026-11-27T16:08:02Z",
+      "updated": "2026-11-27T16:08:02Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.37672v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.37672",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "organic semiconductors"
+      ],
+      "material_families": [
+        "Organic / molecular materials"
+      ],
+      "exciton_properties": [
+        "Transport / diffusion"
+      ],
+      "applications": [],
+      "methods": [
+        "Exciton lifetime / dynamics"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "exciton diffusion"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Exciton lifetime / dynamics": [
+            "exciton diffusion"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "organic semiconductors": [
+            "organic semiconductor"
+          ],
+          "Organic / molecular materials": [
+            "organic semiconductor"
+          ]
+        },
+        "properties": {
+          "Transport / diffusion": [
+            "exciton diffusion"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.37628",
+      "version": "v1",
+      "versioned_id": "2611.37628v1",
+      "title": "Extinction spectroscopy of a single colloidal perovskite quantum dot coupled to a tunable microcavity",
+      "authors": [
+        "Marina Cagnon-Trouche",
+        "Zakaria Said",
+        "Jakob Reichel",
+        "Christophe Voisin",
+        "Yannick Chassagneux",
+        "Carole Diederichs"
+      ],
+      "abstract": "The reduction of the transmission of a macroscopic light beam by a single quantum emitter is a direct signature of efficient light-matter interaction. Pushed toward unity, this extinction enables giant single-photon nonlinearities for photonic quantum information processing. While near-unity values have been reached with single molecules, epitaxial quantum dots and colour centres in diamond coupled to optical microcavities, such an effect has remained largely unexplored for colloidal quantum dots. Here, we perform resonant transmission spectroscopy on a single CsPbBr$_3$ perovskite quantum dot deterministically coupled to a tunable open fibered Fabry-Pérot microcavity at 10 K. Using a low-power broadband beam, we resolve an extinction dip for each line of the exciton fine structure, which grows up to about 10% when reducing the cavity mode volume. The extracted vacuum Rabi couplings are consistent with those deduced on the same quantum dot from its cavity-modified emission spectrum and Purcell-accelerated decay.",
+      "submitted": "2026-11-27T15:42:12Z",
+      "updated": "2026-11-27T15:42:12Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.37628v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.37628",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "perovskites",
+        "quantum dots"
+      ],
+      "material_families": [
+        "Perovskites / halide semiconductors",
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [],
+      "applications": [
+        "Light–matter coupling"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we perform"
+        ],
+        "computational_actions": [
+          "we perform",
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "perovskites": [
+            "perovskite"
+          ],
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Perovskites / halide semiconductors": [
+            "perovskite"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.36608",
+      "version": "v1",
+      "versioned_id": "2611.36608v1",
+      "title": "A Compact Tensor Representation of Electron-Phonon Interactions",
+      "authors": [
+        "Yao Luo",
+        "Shiv S. Seshan",
+        "Khoa Le",
+        "Marco Bernardi"
+      ],
+      "abstract": "Understanding microscopic interactions in materials is central to advances in semiconductors, energy, and quantum technologies. Yet the large size of first-principles interaction datasets remains a bottleneck, limiting predictive calculations of physical properties and dynamics in complex materials. Here, we overcome this challenge with a compact tensor representation of electron-phonon (e-ph) interactions that preserves momentum conservation and Hermiticity, achieving gauge-invariant compression and linear scaling with system size and momentum grids. Across diverse materials, it compresses e-ph interactions by two to three orders of magnitude with a minimal loss in accuracy. Retaining a tiny fraction (~0.1%) of the data enables quantitative predictions of electronic scattering, transport, polarons, and superconductivity, with speedups approaching three orders of magnitude. The framework extends naturally to exciton-phonon interactions, where matrix-based decomposition fails. These results reveal an efficient low-rank representation of microscopic interactions and establish a systematically tunable, scalable formalism for high-throughput and many-body calculations.",
+      "submitted": "2026-11-26T19:49:33Z",
+      "updated": "2026-11-26T19:49:33Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.comp-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.36608v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.36608",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Exciton-phonon coupling"
+      ],
+      "applications": [],
+      "methods": [
+        "DFT"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "first-principles"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "first-principles"
+          ]
+        },
+        "materials": {},
+        "properties": {
+          "Exciton-phonon coupling": [
+            "exciton-phonon"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.36114",
+      "version": "v1",
+      "versioned_id": "2611.36114v1",
+      "title": "Large area exciton funneling in suspended monolayer WSe2",
+      "authors": [
+        "Nilanjan Basu",
+        "Svyatoslav Kostyukovets",
+        "Mousri Paul",
+        "Moshe G. Harats"
+      ],
+      "abstract": "Exciton funneling is a strain-engineering method which is useful in various applications such as single photon emission, solar cells, and excitonic circuits. One of the major bottlenecks in realizing efficient funneling is the scarcity of configurations that give rise to funneling over a considerable large area. In addition, various works have claimed to observe funneling (on a small length scale) where others claimed to observe a more dominant effect of mechanical gating - exciton-to-trion conversion. To resolve both observations, we used in this work suspended membranes in $10μm$ through-holes in SiN membranes and achieved an annular region of funneling with a record area of $\\sim 42μm^2$ at room temperature - more than an order of magnitude increase than any previous report. We observe exciton-to-trion conversion as well but in a much smaller and confined area. We present how in large area through-holes air pressure plays a crucial role and creates an asymmetric strain gradient which gives rise to the large area funneling. Our work elucidates the role of strain versus strain-gradient in asymmetrical strain profiles which generates both phenomena - exciton funneling and exciton-to-trion conversion - within the same framework.",
+      "submitted": "2026-11-26T14:00:15Z",
+      "updated": "2026-11-26T14:00:15Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.36114v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.36114",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "WSe2"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [
+        "Photovoltaics"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe",
+          "we use"
+        ],
+        "computational_actions": [
+          "we use"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "WSe2": [
+            "wse2"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "wse2"
+          ],
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.35797",
+      "version": "v1",
+      "versioned_id": "2611.35797v1",
+      "title": "Quantum Refrigeration via Valley-Selective Bright-Dark Excitonic Dynamics",
+      "authors": [
+        "Zhichu Chen",
+        "Kang Lan",
+        "Yingtong Zhu",
+        "Zhongxiao Man",
+        "Ning Hao",
+        "Ping Zhang",
+        "Jiyong Fu"
+      ],
+      "abstract": "We establish valley excitons as a thermodynamic working medium for continuous quantum refrigeration. {We develop a microscopically grounded five-level open-system framework for monolayer MoS$_2$, where opposite magnetic-field shifts of the bright--dark exciton splittings in the $K$ and $K'$ valleys render the corresponding transitions spectrally distinguishable, enabling selective coupling to \\emph{externally} controlled hot and cold thermal photonic reservoirs.} We further incorporate \\emph{intrinsic} phonon-assisted bright--dark relaxation and show that its competition with engineered photonic heat exchange leads to two distinct thermodynamic regimes: strict refrigeration, where heat is extracted from the cold photonic reservoir and released to the hot one, and a phonon-dissipative regime, where both photonic reservoirs \\emph{feed} the excitonic system while energy is dissipated into the lattice. Coherent intervalley electron--hole exchange within the dark-exciton sector redistributes the extracted energy between valleys, while magnetic field and optical polarization provide direct control of the refrigeration response. Our results uncover a distinct thermodynamic functionality of valley excitons and establish a direct connection between valley excitonics and quantum thermodynamics in two-dimensional semiconductors.",
+      "submitted": "2026-11-26T09:19:07Z",
+      "updated": "2026-11-26T09:19:07Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.35797v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.35797",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Fine structure / bright-dark splitting",
+        "Valley / spin physics",
+        "Exciton-phonon coupling"
+      ],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Fine structure / bright-dark splitting": [
+            "bright-dark",
+            "dark exciton"
+          ],
+          "Valley / spin physics": [
+            "valley exciton"
+          ],
+          "Exciton-phonon coupling": [
+            "phonon-assisted"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.35705",
+      "version": "v1",
+      "versioned_id": "2611.35705v1",
+      "title": "Magnetic Control of Stochastic Spin Selection in a Trapped Polariton Condensate",
+      "authors": [
+        "Meng Niu",
+        "Igor Chestnov",
+        "Xiaoqing Zhou",
+        "Pavlos G. Savvidis"
+      ],
+      "abstract": "Bistability provides a physical basis for memory and switching and its operation depends on the ability to control which of the coexisting states is selected. We demonstrate combined magnetic and optical control of polarization selection in an exciton-polariton condensate confined in an optical trap. Full Stokes polarimetry shows that under linearly polarized nonresonant pumping the condensate randomly acquires right or left circular polarization above threshold. Pump ellipticity biases this selection and changes a bimodal distribution into a unimodal one, while a magnetic field restores equal probabilities by compensating the pump-induced spin imbalance of the reservoir. At higher powers the bimodal distribution vanishes, with a reduction in the degree of polarization that a stochastic model relates to temporal polarization fluctuations. These findings establish magnetic compensation as a means to restore balanced polarization states in a driven condensate and define the regime where both remain accessible.",
+      "submitted": "2026-11-26T07:48:54Z",
+      "updated": "2026-11-26T07:48:54Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.35705v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.35705",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Exciton polaritons"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Light-matter strong coupling": [
+            "exciton-polariton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2611.34900",
       "version": "v1",
@@ -33607,11 +34028,20 @@
       "new": 0,
       "updated": 0,
       "total": 438
+    },
+    {
+      "scanned_at": "2026-11-30T14:18:17.715061+00:00",
+      "since": "2026-11-16",
+      "fetched": 26,
+      "classified": 26,
+      "new": 6,
+      "updated": 0,
+      "total": 444
     }
   ],
   "counts": {
-    "total": 438,
-    "new_this_scan": 0,
+    "total": 444,
+    "new_this_scan": 6,
     "updated_this_scan": 0
   }
 }
