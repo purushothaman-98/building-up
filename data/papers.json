@@ -1,7 +1,363 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-11-30T14:18:17.715061+00:00",
+  "last_scan": "2026-12-01T06:12:50.769397+00:00",
   "papers": [
+    {
+      "arxiv_id": "2611.41021",
+      "version": "v1",
+      "versioned_id": "2611.41021v1",
+      "title": "Layer-Selective Interlayer Exciton-Polarons in a 2H-MoS$_2$ bilayer",
+      "authors": [
+        "Seongwon Gim",
+        "Dianne Lee",
+        "Hyunjun Jo",
+        "Yongju Jeong",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Hyeonjun Baek"
+      ],
+      "abstract": "Exciton-Fermi polarons in two-dimensional (2D) semiconductors provide a platform for exploring quantum many-body interactions between bosons and fermions. While exciton-polaron physics has been extensively investigated in monolayer transition-metal dichalcogenides, the role of the layer degree of freedom in bilayer systems remains largely unexplored. Here, we investigate interlayer exciton (IX) polarons in electrically gated 2H-stacked bilayer MoS$_2$ using reflectance spectroscopy. Through layer-selective electron doping, we reveal a counterintuitive dependence of the polaron response on the spatial configuration of the interacting particles. When excess electrons occupy the electron layer of an IX, the attractive polaron branch becomes dominant, whereas electrons occupying the hole layer give rise to a predominantly repulsive polaron response, despite the stronger Coulomb attraction expected in the latter configuration. Calculations based on the ladder T-matrix approximation attribute this contrasting spectral-weight redistribution to the interplay between the binding energy of the underlying IX-electron bound state and the Fermi energy. Furthermore, the attractive polaron exhibits a pronounced energy splitting under hole-side doping, suggesting enhanced exchange interactions within the underlying IX-electron bound states. Our findings establish the layer degree of freedom as a control parameter for exciton-Fermi sea interactions, opening opportunities to explore spatially engineered many-body interactions in 2D quantum systems.",
+      "submitted": "2026-11-30T12:19:36Z",
+      "updated": "2026-11-30T12:19:36Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.41021v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41021",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Absorption / reflectance"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "reflectance"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Absorption / reflectance": [
+            "reflectance"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "transition-metal dichalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.40851",
+      "version": "v1",
+      "versioned_id": "2611.40851v1",
+      "title": "Scalable Multi-GPU Multiset Tensor Network State for Quantum Dynamics",
+      "authors": [
+        "Jinjun Zeng",
+        "Zirui Sheng",
+        "Jianpeng Chen",
+        "Cunxi Gong",
+        "Weitang Li"
+      ],
+      "abstract": "We present a scalable multi-GPU implementation of the time-dependent variational principle (TDVP) for multiset matrix product states (MPS) and tree tensor network states (TTNS) to simulate coupled electronic and vibrational dynamics. The multiset ansatze offer a more accurate wavefunction representation for larger systems and longer propagation times, but their computational cost and memory requirements hinder large-scale applications. Our multi-GPU implementation parallelizes multiset TDVP across electronic states using batched tensor contractions and a distributed Krylov solver, while exploiting sparse electronic couplings to reduce inter-GPU communication. For a $21\\times21$ Holstein lattice, scaling from one to eight GPUs yields a $4.5\\times$ speedup and a $7\\times$ reduction in peak memory per GPU. With this new implementation, we benchmark mixed quantum-classical methods for large-scale nonadiabatic dynamics, assessing their accuracy and applicability across different electron-vibrational coupling regimes. Further numerical experiments on exciton dissociation in a P3HT:PCBM heterojunction and finite-temperature absorption and fluorescence spectra of molecular aggregates demonstrate the accuracy-cost advantage and versatility of our method.",
+      "submitted": "2026-11-30T10:15:01Z",
+      "updated": "2026-11-30T10:15:01Z",
+      "categories": [
+        "quant-ph",
+        "physics.chem-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.40851v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.40851",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [],
+      "material_families": [
+        "Organic / molecular materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "Organic / molecular materials": [
+            "molecular aggregate"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.40026",
+      "version": "v1",
+      "versioned_id": "2611.40026v1",
+      "title": "Point Defects in Two-Dimensional Materials: From Fundamental Coupling to Functional Properties",
+      "authors": [
+        "Nguyen Tuan Hung",
+        "Nguyen Tran Gia Bao",
+        "Renhui Liu",
+        "Ye Zhang",
+        "Jianqi Huang",
+        "Huaihong Guo",
+        "Vu Thi Hanh Thu",
+        "Teng Yang",
+        "Riichiro Saito"
+      ],
+      "abstract": "A century after Frenkel introduced the concept of point defects, defects remain central to semiconductor physics and materials functionality. Their effects are particularly pronounced in two-dimensional (2D) materials, where reduced dimensionality and weak dielectric screening enhance defect-induced changes in electronic, optical, vibrational, and transport properties, while also making their theoretical description challenging. In this review, we highlight recent progress in first-principles calculations of point defects in 2D materials, including available computational methods and codes. We discuss how defects influence carrier mobility, electronic cloaking, thermoelectric transport, and Raman spectra, emphasizing their dual role as performance-limiting imperfections and functional design elements. Finally, we outline key challenges and opportunities, including charged-defect scattering, exciton-defect coupling, and emerging artificial-intelligence approaches toward designing defect engineering in 2D semiconductors.",
+      "submitted": "2026-11-29T20:00:05Z",
+      "updated": "2026-11-29T20:00:05Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.dis-nn"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.40026v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.40026",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Review / perspective",
+      "materials": [
+        "2D materials"
+      ],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "DFT"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "first-principles"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "first-principles calculations"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "first-principles"
+          ]
+        },
+        "materials": {
+          "2D materials": [
+            "two-dimensional material",
+            "2d material"
+          ],
+          "Other 2D / van der Waals materials": [
+            "two-dimensional material",
+            "2d material"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.38164",
+      "version": "v1",
+      "versioned_id": "2611.38164v1",
+      "title": "Non-Hermitian Photocurrents and Skew Quantum Geometry",
+      "authors": [
+        "Yinning Niu",
+        "Xu Yang",
+        "Justin C. W. Song"
+      ],
+      "abstract": "We argue that indirect optical transitions have a non-Hermitian character that dramatically changes the nature of quantum geometric optical response. In particular, we introduce a set of non-Hermitian optical transition photocurrents with opposite properties to that of conventional bulk quantum geometric photocurrents. For example, we find circular non-Hermitian shift photocurrents persist in non-magnetic systems where conventional circular shift photocurrents are known to vanish. Strikingly, we find such non-Hermitian circular shift photocurrents dominate the circular photogalvanic effect of excitons in non-magnetic materials. We map an expanded quantum geometry of resonant optical transitions and find two essential classes: symmetric and skew. The former describes reciprocal transitions and conventional bulk quantum geometric photocurrents. The latter captures antisymmetric transitions and non-Hermitian photocurrents. Taken together, these unify scattering and intrinsic photocurrents under a single non-Hermitian quantum geometric umbrella. These demonstrate how scattering enriches quantum geometry and produces optoelectronic responses beyond the simple direct and Hermitian optical transitions.",
+      "submitted": "2026-11-27T19:00:07Z",
+      "updated": "2026-11-27T19:00:07Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.38164v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.38164",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.38138",
+      "version": "v1",
+      "versioned_id": "2611.38138v1",
+      "title": "Magneto-optical relaxation dynamics of localized excitons in (In)GaSb/AlGaSb quantum wells and dots",
+      "authors": [
+        "Giulio Barbieri",
+        "José Manuel Llorens",
+        "Abhiroop Chellu",
+        "Joonas Hilska",
+        "Teemu Hakkarainen",
+        "Benito Alén"
+      ],
+      "abstract": "Local-droplet-etched (In)GaSb/AlGaSb quantum dots are promising silicon-compatible telecom emitters, but their performance can be influenced by slow carrier relaxation under non-resonant excitation of their surrounding quantum well. We investigate the capture dynamics of the quantum well-dot system using time-, energy- and polarization-resolved photoluminescence under magnetic fields up to $9~\\mathrm{T}$. The measurements reveal downhill exciton relaxation through disorder-localized states; a localized-tail rate-equation model reproduces the resulting spectral evolution and energy-dependent decay. Extending this framework to include Zeeman splitting and spin-flip transfer allows us to describe the polarization-resolved dynamics, yielding effective exciton $g$-factors on the quantum well between $-1.07$ and $-1.56$ and spin-flip times of $0.2$-$0.6~\\mathrm{ns}$. With kinetic parameters constrained by time-resolved measurements, the model also reproduces the steady-state spectra across different well structures. This combined analysis characterizes the interplay of disorder-mediated relaxation and magnetic-field-dependent spin dynamics in the carrier reservoir preceding quantum-dot emission.",
+      "submitted": "2026-11-27T18:53:57Z",
+      "updated": "2026-11-27T18:53:57Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "physics.app-ph",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.38138v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.38138",
+      "study_type": "Experimental",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "quantum dots"
+      ],
+      "material_families": [
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [
+        "Lifetime / relaxation",
+        "g-factor / Zeeman splitting"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence",
+        "Time-resolved spectroscopy",
+        "Magneto-optical measurements"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "magneto-optical",
+        "photoluminescence",
+        "time-resolved"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "measurements reveal"
+        ],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ],
+          "Time-resolved spectroscopy": [
+            "time-resolved"
+          ],
+          "Magneto-optical measurements": [
+            "magneto-optical"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot",
+            "quantum well"
+          ]
+        },
+        "properties": {
+          "Lifetime / relaxation": [
+            "relaxation dynamics"
+          ],
+          "g-factor / Zeeman splitting": [
+            "zeeman splitting"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2611.37672",
       "version": "v1",
@@ -34037,11 +34393,20 @@
       "new": 6,
       "updated": 0,
       "total": 444
+    },
+    {
+      "scanned_at": "2026-12-01T06:12:50.769397+00:00",
+      "since": "2026-11-17",
+      "fetched": 28,
+      "classified": 28,
+      "new": 5,
+      "updated": 0,
+      "total": 449
     }
   ],
   "counts": {
-    "total": 444,
-    "new_this_scan": 6,
+    "total": 449,
+    "new_this_scan": 5,
     "updated_this_scan": 0
   }
 }
