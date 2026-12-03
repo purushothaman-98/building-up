@@ -1,7 +1,349 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-01T06:12:50.769397+00:00",
+  "last_scan": "2026-12-03T02:59:45.910051+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.02760",
+      "version": "v1",
+      "versioned_id": "2612.02760v1",
+      "title": "Spatially resolved photoluminescence and binding-configuration heterogeneity of aryl-functionalized (7,5) single-walled carbon nanotubes",
+      "authors": [
+        "F. Maksimov",
+        "T. Yin",
+        "Z. Huang",
+        "A. Chernov"
+      ],
+      "abstract": "Covalent $sp^3$ functionalization of semiconducting single-walled carbon nanotubes (SWCNTs) with aryl groups creates localized exciton traps that red-shift and brighten near-infrared (NIR) photoluminescence (PL). However, functionalization degree and binding configuration vary across nanotubes, while ensemble spectra suffer from overlap among defect bands, dark-exciton phonon sidebands ($X_1$), and chirality co-species. Here, we combine room-temperature scanning micro-PL ($μ$-PL) mapping with constrained pseudo-Voigt decomposition to resolve local heterogeneity in 4-nitrophenyl-functionalized, polymer-sorted (7,5) SWCNTs on gold. Relative to the (7,5) $E_{11}$ transition (median 1047--1050 nm), we resolve two spatially decoupled defect bands, $E_{11}^*$ (median $ΔE = 144$ meV; 10--90% range 130--157 meV) and $E_{11}^{**}$ ($ΔE = 186$ meV; 173--201 meV), arising from distinct aryl binding configurations. Spatial correlation separates these states from a band at 1129--1148 nm and its $X_1$ sideband ($\\sim$1306 nm, $ΔE \\approx 139$ meV), assigned to minority (7,6) co-species. Comparison with a pristine (7,5) reference shows that 47% of $E_{11}^*$ shifts overlap the intrinsic $X_1$ window (130--145 meV)---requiring an intensity threshold ($S_{\\mathrm{fit}}^*/S_{E_{11}} > 0.15$) to confirm functionalization---whereas $E_{11}^{**}$ avoids this window as a robust covalent marker. Multi-parameter screening (chirality purity, configuration selectivity, linewidth, and sideband-corrected defect-to-$E_{11}$ ratio, $R_{\\mathrm{corr}}$) classifies four emission regimes and isolates a diffraction-limited (7,5) emitter on gold at 1197.8 nm ($\\mathrm{FWHM} = 25$ meV, $R_{\\mathrm{corr}}^* \\approx 4.6$, defect fraction $\\approx 82\\%$). This framework links local binding configuration to exciton trapping in NIR quantum emitters.",
+      "submitted": "2026-12-01T20:57:48Z",
+      "updated": "2026-12-01T20:57:48Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.02760v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.02760",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Linewidth / dephasing",
+        "Exciton-phonon coupling",
+        "Defects / trapping"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence",
+        "Linewidth / fine structure"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "linewidth",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ],
+          "Linewidth / fine structure": [
+            "linewidth"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Linewidth / dephasing": [
+            "linewidth"
+          ],
+          "Exciton-phonon coupling": [
+            "exciton phonon"
+          ],
+          "Defects / trapping": [
+            "exciton trapping"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.02339",
+      "version": "v1",
+      "versioned_id": "2612.02339v1",
+      "title": "Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water",
+      "authors": [
+        "Yining Gan",
+        "Qi Pan",
+        "Steve Granick"
+      ],
+      "abstract": "Light has been reported to slow the diffusion of single-walled carbon nanotubes in water by up to 50%, an effect attributed to quantum friction between excitons and water. The main evidence came from fluorescence correlation spectroscopy. Here we track nanotubes of the same product directly, both shorter nanotubes (ca. 1 micrometer long, whose orientations are blurred at our frame rate) and longer nanotubes (ca. 2 micrometers long, whose orientations are resolvable). For the shorter nanotubes, after removing the bias from intensity-dependent detection, the diffusion coefficient changes over a twentyfold range of intensity are zero within the statistical uncertainty, 0.2 plus/minus 0.5% per kW cm-2 (estimate plus/minus SE). This is inconsistent with the decrease of at least 1.6% per kW cm-2 implied by the reported dependence. For the longer nanotubes, tracked over a two-fold range of intensity, we find no significant change in translational or rotational diffusion when the intensity is increased or decreased.",
+      "submitted": "2026-12-01T18:04:51Z",
+      "updated": "2026-12-01T18:04:51Z",
+      "categories": [
+        "cond-mat.soft",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.02339v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.02339",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.01754",
+      "version": "v1",
+      "versioned_id": "2612.01754v1",
+      "title": "Self-consistent calculation of exciton binding energy and radiative decay time in CdSe/ZnTe type-II core/shell quantum dots",
+      "authors": [
+        "M. Kria",
+        "A. Radu",
+        "E. Feddi"
+      ],
+      "abstract": "The difficulty in accurately calculating the recombination energy of electron/hole pairs confined in nanostructures is notorious. The main reason is the multi-dimensional spatial character of the excitonic interaction Hamiltonian. In this study we address the exciton problem in spherical core/shell quantum dots using an axisymmetric finite element model and a self-consistent iterative procedure. The excitonic binding energy and radiative recombination time were estimated based on the radii of the two semiconductor layers. The determining role of type-II confinement on the excitonic interaction in such structures is highlighted. The advantages and limitations of the self-consistent method are also discussed. The method presented here can be extended to any nanostructure with axial symmetry and without external fields or with fields applied along the direction of the symmetry axis.",
+      "submitted": "2026-12-01T13:06:04Z",
+      "updated": "2026-12-01T13:06:04Z",
+      "categories": [
+        "physics.comp-ph",
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.01754v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.01754",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "quantum dots"
+      ],
+      "material_families": [
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [
+        "Binding energy",
+        "Lifetime / relaxation"
+      ],
+      "applications": [],
+      "methods": [
+        "Exciton lifetime / dynamics",
+        "Exciton binding energy"
+      ],
+      "matched_keywords": [
+        "decay time",
+        "exciton",
+        "exciton binding energy",
+        "excitonic",
+        "excitonic binding energy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Exciton lifetime / dynamics": [
+            "decay time"
+          ]
+        },
+        "computational_methods": {
+          "Exciton binding energy": [
+            "exciton binding energy",
+            "excitonic binding energy"
+          ]
+        },
+        "materials": {
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot"
+          ]
+        },
+        "properties": {
+          "Binding energy": [
+            "exciton binding energy",
+            "excitonic binding energy"
+          ],
+          "Lifetime / relaxation": [
+            "decay time"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2611.28973",
+      "version": "v2",
+      "versioned_id": "2611.28973v2",
+      "title": "Handed Ultrafast Dynamics in Chiral Cyanine Nanotubes",
+      "authors": [
+        "Indranil Ghosh",
+        "Keerthi Vaasan Mani",
+        "Caitlin C. Bellora",
+        "Gregory S. Engel"
+      ],
+      "abstract": "We detect helicity-dependent excited state relaxation in a chiral exciton system. Using L-histidine as a chiral inducer, we prepared unbundled, double-walled J-aggregrate nanotubes of an amphiphilic cyanine dye with a net handedness, which gives a large circular dichroism dissymmetry factor ($g_{abs} = 3.6 \\times 10^{-2}$). With two-dimensional electronic spectroscopy and circularly polarized pump pulses, we find that the relaxation rates of longitudinal excitons depend on pump helicity (4.5 $ps^{-1}$ for $\\langle \\textit{RRXX} \\rangle$ vs 6 $ps^{-1}$ for $\\langle \\textit{LLXX} \\rangle$, a difference of about 30%) and is the same in the inner and outer tubes. Transverse excitons show no significant dependence. Chirality and pump helicity therefore bias exciton relaxation on the femtosecond timescale for excitons delocalized along the helical structure.",
+      "submitted": "2026-11-21T18:16:49Z",
+      "updated": "2026-11-30T16:36:00Z",
+      "categories": [
+        "physics.chem-ph",
+        "physics.optics",
+        "quant-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.28973v2",
+      "arxiv_url": "https://arxiv.org/abs/2611.28973",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2"
+      ]
+    },
+    {
+      "arxiv_id": "2611.41422",
+      "version": "v1",
+      "versioned_id": "2611.41422v1",
+      "title": "Nature of exciton-lattice-spin coupling in the van der Waals antiferromagnet CrSBr",
+      "authors": [
+        "Luca Nessi",
+        "Francesco Gucci",
+        "Serena Bragadini",
+        "Khoa B. Le",
+        "Connor A. Occhialini",
+        "Andrea Iudica",
+        "Armando Genco",
+        "Ettore Carpene",
+        "Rupert Huber",
+        "Riccardo Comin",
+        "Marco Bernardi",
+        "Stefano Dal Conte",
+        "Giulio Cerullo"
+      ],
+      "abstract": "The van der Waals antiferromagnet CrSBr has emerged as a prototypical platform to explore the interplay between excitons, magnons and lattice. In the presence of a canting magnetic field, the Cr-localized exciton X$_1$ acts as an optical probe of the magnetization precession, directly linking excitonic and magnetic degrees of freedom. Here, we extend this picture to the second exciton, X$_2$, by performing broadband transient reflectance spectroscopy on a bulk crystal. Resonant excitation shows that the photoexcited exciton population launches the spin waves. Tracking the central energies of both resonances, we find that the more delocalized X$_2$ is sensitive not only to the spin dynamics, but also to structural deformations. The ratio between the magnon-induced shifts of X$_2$ and X$_1$ exceeds its static, field-induced counterpart by up to one order of magnitude, revealing an additional lattice-mediated mechanism, periodically driven by the magnons, beyond the purely electronic picture established so far. First-principle calculations show that the out-of-plane hybridization of X$_2$ makes it a sensitive probe of the modulated interlayer distance. Our results clarify the origin of optically launched magnons in CrSBr and reveal a time-dependent exciton-spin-lattice coupling, opening new perspectives for magneto-optomechanics in van der Waals magnets.",
+      "submitted": "2026-11-30T15:37:40Z",
+      "updated": "2026-11-30T15:37:40Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.41422v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41422",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Absorption / reflectance"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "reflectance"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "calculations show"
+        ],
+        "experimental_methods": {
+          "Absorption / reflectance": [
+            "reflectance"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "van der waals"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2611.41021",
       "version": "v1",
@@ -780,6 +1122,73 @@
       ]
     },
     {
+      "arxiv_id": "2611.41466",
+      "version": "v1",
+      "versioned_id": "2611.41466v1",
+      "title": "Nature of light absorption in Eu$^{3+}$ doped tetragonal ZrO$_2$ with oxygen vacancies, bulk and [001] surface: charge-transfer excitons obtained from {\\it ab initio} Bethe-Salpeter equation",
+      "authors": [
+        "Małgorzata Wierzbowska"
+      ],
+      "abstract": "Light absorption spectra were calculated using the {\\it ab initio} Bethe--Salpeter equation ({\\it ai}-BSE) for tetragonal ZrO$_2$ doped with single and double Eu$^{3+}$ ions in the bulk and on the [001] surface, with single and double oxygen vacancies. Both the Hubbard $U$ correction and spin--orbit coupling were included. Several impurity coordination symmetries were analyzed to investigate the excitonic character of the main absorption peaks. In none of the studied cases the $f-f$ excitations were observed. Instead, the holes of the charge-transfer excitons were delocalized over the oxygen atoms in all cases. The excited electrons were localized at Eu for the low-energy peaks and Zr for dipole transitions across the fundamental band gap. These findings challenge the common assumption that optical transitions in all rare-earth doped systems occur solely between impurity energy levels. Therefore, spectra cannot be reliably described using only free-ion models, such as the Judd--Ofelt theory, even when crystal-field splitting, spin--orbit coupling, and thermal corrections are included. Excitation of the deeply bound valence states, such as those of Eu-$4f$ character, would require a far-UV and extremely intense light source to cause a massive population-inversion of strongly hybridized bands.",
+      "submitted": "2026-11-25T22:42:46Z",
+      "updated": "2026-11-25T22:42:46Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.41466v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41466",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Absorption / reflectance",
+        "DFT",
+        "Bethe–Salpeter equation"
+      ],
+      "matched_keywords": [
+        "ab initio",
+        "absorption spectra",
+        "bethe-salpeter",
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Absorption / reflectance": [
+            "absorption spectra"
+          ]
+        },
+        "computational_methods": {
+          "DFT": [
+            "ab initio"
+          ],
+          "Bethe–Salpeter equation": [
+            "bethe-salpeter"
+          ]
+        },
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
       "arxiv_id": "2611.34900",
       "version": "v1",
       "versioned_id": "2611.34900v1",
@@ -1328,59 +1737,6 @@
             "rabi splitting"
           ]
         },
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2611.28973",
-      "version": "v1",
-      "versioned_id": "2611.28973v1",
-      "title": "Handed Ultrafast Dynamics in Chiral Cyanine Nanotubes",
-      "authors": [
-        "Indranil Ghosh",
-        "Keerthi Vaasan Mani",
-        "Caitlin C. Bellora",
-        "Gregory S. Engel"
-      ],
-      "abstract": "We detect helicity-dependent excited state relaxation in a chiral exciton system. Using L-histidine as a chiral inducer, we prepared unbundled, double-walled J-aggregrate nanotubes of an amphiphilic cyanine dye with a net handedness, which gives a large circular dichroism dissymmetry factor ($g_{abs} = 3.6 \\times 10^{-2}$). With two-dimensional electronic spectroscopy and circularly polarized pump pulses, we find that the relaxation rates of longitudinal excitons depend on pump helicity (4.5 $ps^{-1}$ for $\\langle \\textit{RRXX} \\rangle$ vs 6 $ps^{-1}$ for $\\langle \\textit{LLXX} \\rangle$, a difference of about 30%) and is the same in the inner and outer tubes. Transverse excitons show no significant dependence. Chirality and pump helicity therefore bias exciton relaxation on the femtosecond timescale for excitons delocalized along the helical structure.",
-      "submitted": "2026-11-21T18:16:49Z",
-      "updated": "2026-11-21T18:16:49Z",
-      "categories": [
-        "physics.chem-ph",
-        "physics.optics",
-        "quant-ph"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2611.28973v1",
-      "arxiv_url": "https://arxiv.org/abs/2611.28973",
-      "study_type": "Unclassified",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [],
-      "material_families": [],
-      "exciton_properties": [],
-      "applications": [],
-      "methods": [],
-      "matched_keywords": [
-        "exciton"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [],
-        "computational_actions": [
-          "using"
-        ],
-        "experimental_methods": {},
-        "computational_methods": {},
-        "materials": {},
-        "properties": {},
         "relevance": [
           "exciton/excitonic stated in title or abstract"
         ]
@@ -34402,11 +34758,20 @@
       "new": 5,
       "updated": 0,
       "total": 449
+    },
+    {
+      "scanned_at": "2026-12-03T02:59:45.910051+00:00",
+      "since": "2026-11-19",
+      "fetched": 30,
+      "classified": 30,
+      "new": 5,
+      "updated": 1,
+      "total": 454
     }
   ],
   "counts": {
-    "total": 449,
+    "total": 454,
     "new_this_scan": 5,
-    "updated_this_scan": 0
+    "updated_this_scan": 1
   }
 }
