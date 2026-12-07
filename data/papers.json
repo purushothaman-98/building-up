@@ -1,7 +1,247 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-06T12:30:42.738448+00:00",
+  "last_scan": "2026-12-07T14:07:38.709168+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.07566",
+      "version": "v1",
+      "versioned_id": "2612.07566v1",
+      "title": "NIR OLEDs Beyond the Molecular Energy-Gap Law through Strong Light-Matter Coupling",
+      "authors": [
+        "Ahmed Gaber Abdelmagid",
+        "Olli Siltanen",
+        "Hassan Ali Qureshi",
+        "Andreas Mischok",
+        "Sabina Hillebrandt",
+        "Malte C. Gather",
+        "Konstantinos S. Daskalakis"
+      ],
+      "abstract": "Pushing organic molecules to emit in the near infrared (NIR) creates an unfavourable competition between photon emission and vibronically assisted non-radiative decay, known as the molecular energy-gap law. Here we report a NIR OLED architecture that circumvents this limitation through strong light-matter coupling. An efficient deep-red emitter employing thermally activated delayed fluorescence generates excitons electrically. A separate strong-coupling layer, whose absorption lies within the emission band of the emitter, forms an angle-stable lower polariton mode in the red tail of this band that is radiatively pumped by the emitter. This approach shifts the emission beyond 800 nm and halves its linewidth while retaining an external quantum efficiency above 10%, to our knowledge the highest of any OLED operating in this range. We elucidate this behaviour through time-resolved photoluminescence measurements and rate-equation modelling, finding a significant enhancement of the Purcell factor for the lower polariton branch, which efficiently funnels excited states into NIR emission at all angles. Polaritonic engineering thus decouples the emission wavelength from the molecular gap that otherwise governs non-radiative loss.",
+      "submitted": "2026-12-04T14:40:14Z",
+      "updated": "2026-12-04T14:40:14Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.07566v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.07566",
+      "study_type": "Experimental",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Linewidth / dephasing",
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Light–matter coupling"
+      ],
+      "methods": [
+        "Photoluminescence",
+        "Time-resolved spectroscopy",
+        "Linewidth / fine structure"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "linewidth",
+        "photoluminescence",
+        "polariton",
+        "time-resolved"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we report"
+        ],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ],
+          "Time-resolved spectroscopy": [
+            "time-resolved"
+          ],
+          "Linewidth / fine structure": [
+            "linewidth"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Linewidth / dephasing": [
+            "linewidth"
+          ],
+          "Light-matter strong coupling": [
+            "strong light-matter coupling"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.07013",
+      "version": "v1",
+      "versioned_id": "2612.07013v1",
+      "title": "Simultaneous magnetic brightening and coupled magneto-valley dynamics of dark excitons and trions in monolayer WSe$_2$: A unified theory",
+      "authors": [
+        "Qingxuan Wang",
+        "Wen Liu",
+        "Xue Li",
+        "Fanyao Qu",
+        "Jiyong Fu"
+      ],
+      "abstract": "Nearly a decade after the first observation of magnetic brightening of neutral and charged dark excitonic states in monolayer WSe$_2$ [Zhang \\textit{et al.}, Nat. Nanotechnol. \\textbf{12}, 883 (2017)], a unified description of their magneto-valley dynamics across magnetic-field geometries remains lacking. We develop a theoretical framework for bright and dark excitons and trions, incorporating intra- and intervalley relaxation and the effects of out-of-plane (OP) valley Zeeman shifts, in-plane (IP) bright-dark mixing, and tilted magnetic fields. In the Faraday geometry, only bright-state emission is allowed, and exciton and trion valley polarizations exhibit qualitatively different field dependences. In the Voigt geometry, the IP field mixes bright and dark excitons and hybridizes dark trions with bright triplet, but not singlet, trions. This enables simultaneous brightening of neutral dark excitons and dark trions, with calculated photoluminescence intensities reproducing experimental trends. Bright-state emission and valley polarization are relatively insensitive to the IP field, whereas brightened dark states exhibit pronounced IP-field responses. Under tilted fields, bright- and dark-state emission depends strongly on excitation helicity, and excitons and trions show distinct valley polarizations. Opposite circular excitation helicities produce splittings of bright and dark emission peaks: the dark-state splitting exceeds the bright-state splitting for excitons, whereas the opposite holds for trions because of singlet-triplet fine structure. Our results establish a unified theoretical picture of the simultaneous magnetic brightening and coupled magneto-valley dynamics of neutral and charged dark excitonic states in monolayer WSe$_2$, providing a practical framework for engineering long-lived hybrid excitonic states for valleytronic and spintronic applications.",
+      "submitted": "2026-12-04T07:42:22Z",
+      "updated": "2026-12-04T07:42:22Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.07013v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.07013",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Fine structure / bright-dark splitting",
+        "Valley / spin physics"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "we develop a theoretical framework"
+        ],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Fine structure / bright-dark splitting": [
+            "bright-dark",
+            "dark exciton"
+          ],
+          "Valley / spin physics": [
+            "valley polarization"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.06902",
+      "version": "v1",
+      "versioned_id": "2612.06902v1",
+      "title": "Quasiparticle Electronic Structure in Large Complex Solids from Learned Real-Space Dynamical $GW$ Self-Energies",
+      "authors": [
+        "Si-Yu Wang",
+        "Xin-Gao Gong",
+        "Ji-Hui Yang"
+      ],
+      "abstract": "The $GW$ approximation captures many-body corrections through a nonlocal, frequency-dependent self-energy, whose computational cost limits applications to complex materials. Here we introduce QSENet (Quasiparticle Self-Energy Network), a machine-learning framework that predicts the frequency-dependent real-space $GW$ self-energy from local atomic environments. An $E(3)$-equivariant network learns the quasiparticle-relevant real part directly at real frequencies, enabling quasiparticle corrections to be evaluated by projection onto each target structure's own Kohn-Sham states. Models trained on a small number of small-cell configurations for each material accurately reproduce $GW$ reference self-energy projections and quasiparticle bands for unseen structures, with mean absolute quasiparticle-energy errors of 8.7-33.9 meV. Direct $GW$ benchmarks on intermediate-size twisted cells further validate transfer beyond the training-cell sizes. The same models, without retraining, then enable state-dependent quasiparticle calculations in amorphous silicon and large moiré supercells, including a 1,876-atom twisted hexagonal boron nitride (hBN) bilayer. These calculations reveal that $GW$ corrections reduce or eliminate the energetic isolation of low-energy conduction bands predicted by density functional theory in twisted hBN, a qualitative change beyond a rigid scissor shift. Combined with separately learned screening, the framework also enables electron-hole excitation calculations in amorphous silicon and systematic convergence studies in large twisted bilayers. These otherwise costly studies reveal weak twist-angle dependence of exciton binding energies in both black phosphorus (BP) and hBN over the ranges examined.",
+      "submitted": "2026-12-04T05:39:32Z",
+      "updated": "2026-12-04T05:39:32Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.06902v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.06902",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [
+        "hBN",
+        "black phosphorus"
+      ],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Binding energy"
+      ],
+      "applications": [],
+      "methods": [
+        "DFT"
+      ],
+      "matched_keywords": [
+        "density functional theory",
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "density functional theory"
+          ]
+        },
+        "materials": {
+          "hBN": [
+            "hbn",
+            "hexagonal boron nitride"
+          ],
+          "black phosphorus": [
+            "black phosphorus"
+          ],
+          "Other 2D / van der Waals materials": [
+            "hbn",
+            "hexagonal boron nitride",
+            "black phosphorus"
+          ]
+        },
+        "properties": {
+          "Binding energy": [
+            "binding energies"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.05972",
       "version": "v1",
@@ -35359,11 +35599,20 @@
       "new": 0,
       "updated": 0,
       "total": 461
+    },
+    {
+      "scanned_at": "2026-12-07T14:07:38.709168+00:00",
+      "since": "2026-11-23",
+      "fetched": 32,
+      "classified": 32,
+      "new": 3,
+      "updated": 0,
+      "total": 464
     }
   ],
   "counts": {
-    "total": 461,
-    "new_this_scan": 0,
+    "total": 464,
+    "new_this_scan": 3,
     "updated_this_scan": 0
   }
 }
