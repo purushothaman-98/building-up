@@ -1,7 +1,338 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-07T14:07:38.709168+00:00",
+  "last_scan": "2026-12-08T04:40:20.401292+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.08899",
+      "version": "v1",
+      "versioned_id": "2612.08899v1",
+      "title": "Luminescence of Two-Dimensional Suris Tetrons: A Microscopic Approach",
+      "authors": [
+        "M. M. Glazov",
+        "M. A. Semina"
+      ],
+      "abstract": "The luminescence of a two-dimensional electron system in the trion spectral region is studied within a microscopic model of the Suris tetron. Two main radiative recombination channels are considered: direct recombination of the exciton component of the tetron and recombination with recoil, which leaves an electron--hole excitation in the Fermi sea. Expressions for the luminescence spectrum are obtained taking into account the polaron dispersion, the restrictions imposed by the Pauli principle, and the energy dependence of the electron--exciton scattering matrix. In addition to the main peak, whose low-energy wing is broadened by the energy distribution of the tetrons, a high-energy feature appears in the spectrum. Its position is determined by the boundaries of the kinematically allowed region of transitions, while its intensity is substantially enhanced as this region approaches the pole of the scattering matrix near the endpoint of the polaron branch. The luminescence spectrum cannot be reduced to the absorption spectral function and contains additional information about the correlation of the trion with a hole in the Fermi sea.",
+      "submitted": "2026-12-05T13:45:45Z",
+      "updated": "2026-12-05T13:45:45Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci",
+        "cond-mat.quant-gas"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.08899v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.08899",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Absorption / reflectance"
+      ],
+      "matched_keywords": [
+        "absorption spectra",
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Absorption / reflectance": [
+            "absorption spectra"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.08789",
+      "version": "v1",
+      "versioned_id": "2612.08789v1",
+      "title": "Vanadium Shapes Crystal Morphology, Disorder, and Excitons in Layered MoS$_2$",
+      "authors": [
+        "Diego Delfino",
+        "Ankit Kumar Yadav",
+        "Jonathan S. Austin",
+        "Pardis Adams",
+        "Natalie Wende",
+        "Michel Calame",
+        "Ivan Shorubalko",
+        "Chun Zhou",
+        "Hannu-Pekka Komsa",
+        "Martina Cihova",
+        "Mohammad Bagheri",
+        "Ambesh Dixit",
+        "Mirjana Dimitrievska"
+      ],
+      "abstract": "Chemical modification of two-dimensional semiconductors offers a promising route to tailor their physical properties, yet its influence on crystal growth and the accompanying structural and electronic disorder remains poorly understood. Here, we show that increasing V incorporation in MoS$_2$ is accompanied by a morphological evolution from triangular to tricorn and six-armed star-shaped flakes. Combining Raman spectroscopy with density functional theory calculations, we obsreve a redistribution of phonon states involving both the metal and sulfur sublattices, followed by enhanced disorder-related scattering and the emergence of in-plane anisotropy. These structural modifications lead to strong quenching of excitonic emission and increasing energetic disorder, consistent with a broader distribution of localized electronic states. Spatially resolved Raman spectroscopy and Kelvin probe force microscopy show directional variations in lattice dynamics and surface potential that correlate with topographic inhomogeneities, suggesting preferential V incorporation along crystallographic directions during growth. This highlights the importance of controlling not only the concentration but also the spatial distribution of incorporated elements when engineering the optoelectronic properties of two-dimensional semiconductors.",
+      "submitted": "2026-12-05T11:17:00Z",
+      "updated": "2026-12-05T11:17:00Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.08789v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.08789",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Raman spectroscopy",
+        "DFT"
+      ],
+      "matched_keywords": [
+        "density functional theory",
+        "exciton",
+        "excitonic",
+        "raman spectroscopy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Raman spectroscopy": [
+            "raman spectroscopy"
+          ]
+        },
+        "computational_methods": {
+          "DFT": [
+            "density functional theory"
+          ]
+        },
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.05920",
+      "version": "v2",
+      "versioned_id": "2612.05920v2",
+      "title": "Imaging uphill intervalley exciton scattering in monolayer MoSe$_2$",
+      "authors": [
+        "Thomas S. Nielsen",
+        "Suman Kumar Chakraborty",
+        "Zhihao Jiang",
+        "Anders S. Mortensen",
+        "Gesa-R. Siemann",
+        "Jennifer Ridgen",
+        "Bruce Weaver",
+        "Yu Zhang",
+        "Emma Springate",
+        "Charlotte E. Sanders",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Yong P. Chen",
+        "Tony F. Heinz",
+        "Søren Ulstrup",
+        "Philip Hofmann",
+        "Prasana K. Sahoo",
+        "Chakradhar Sahoo"
+      ],
+      "abstract": "Intervalley exciton scattering governs nonequilibrium exciton dynamics in 2D semiconductors, yet previous studies have focused primarily on energetically downhill or resonant transfer to momentum- indirect states. Here, we use microfocused time- and angle-resolved photoemission spectroscopy to image ultrafast K-to-Q exciton scattering in monolayer MoSe$_2$ and reveal its strong suppression upon cooling. The Q-valley exciton photoemission signal lies $50\\pm20$ meV above its K-related counterpart, providing experimental evidence for energetically uphill exciton scattering. At low temperatures, the K-valley relaxation becomes increasingly dependent on excitation fluence, consistent with nonlinear exciton recombination increasing with the lack of intervalley scattering. Our results reveal the interplay between energetically uphill exciton intervalley scattering and nonlinear recombination, establishing a distinct regime of ultrafast exciton dynamics compared with tungsten-based 2D semiconductors.",
+      "submitted": "2026-12-03T15:31:20Z",
+      "updated": "2026-12-05T10:01:23Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.05920v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.05920",
+      "study_type": "Experimental",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Valley / spin physics"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoemission / photocurrent",
+        "Exciton lifetime / dynamics"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "exciton dynamics",
+        "photoemission spectroscopy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we use"
+        ],
+        "computational_actions": [
+          "we use"
+        ],
+        "experimental_methods": {
+          "Photoemission / photocurrent": [
+            "photoemission spectroscopy"
+          ],
+          "Exciton lifetime / dynamics": [
+            "exciton dynamics"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Valley / spin physics": [
+            "valley exciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2"
+      ]
+    },
+    {
+      "arxiv_id": "2612.08304",
+      "version": "v1",
+      "versioned_id": "2612.08304v1",
+      "title": "Interfacial Discontinuity of Excitonic Flux in WS2-MoS2 Lateral Heterostructures",
+      "authors": [
+        "Hassan Lamsaadi",
+        "Konstantinos Mourzidis",
+        "Dionysios M. Maratos",
+        "Vibhooti Shekhawat",
+        "Nicolas Gauquelin",
+        "Johan Verbeeck",
+        "Aurelien Cuche",
+        "Gonzague Agez",
+        "John Parthenios",
+        "George Kioseoglou",
+        "Konstantinos Papagelis",
+        "Laurent Lombez",
+        "Pierre Renucci",
+        "Xavier Marie",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Nicolas Combe",
+        "Andrea Balocchi",
+        "Ioannis Paradisanos",
+        "Vincent Paillard",
+        "Jean-Marie Poumirol"
+      ],
+      "abstract": "Type-II band alignment in lateral heterojunctions (LHs) built of covalently bonded transition metal dichalcogenide monolayers (TMDs) has emerged as new platform for the exploration of novel and intriguing excitonic transport phenomena. The transport of neutral A excitons has recently attracted significant attention in LHs, as they primarily contribute to their room-temperature photoluminescence. However, the excitonic landscape of TMD monolayers extends beyond bright A-excitons to trions and dark states. These excitonic states have been largely overlooked, so their potential role in the interfacial energy transfer remains unexplored. In this work, we reveal that WS2-MoS2 LH imposes on both bright A and lower-energy excitons created in WS2 to be driven into MoS2 via a highly directional current. We thus introduce a new metric -the apparent current density- to quantify the experimentally observable component of the exciton current density at the junction, revealing an interfacial discontinuity in the A-exciton flux. This discontinuity reflects novel relaxation pathways specific to LHs, in which MoS2 excitonic states are populated not only through the transfer of bright A excitons, but also through lower-energy excitonic states. More generally, our findings reveal the complexity of interfacial exciton conversion and open promising prospects for interfacial exciton engineering.",
+      "submitted": "2026-12-04T20:43:37Z",
+      "updated": "2026-12-04T20:43:37Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.08304v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.08304",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "MoS2",
+        "WS2",
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Transport / diffusion"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "experimentally"
+        ],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "MoS2": [
+            "mos2"
+          ],
+          "WS2": [
+            "ws2"
+          ],
+          "transition-metal dichalcogenides": [
+            "transition metal dichalcogenide",
+            "tmd monolayer",
+            "tmds"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition metal dichalcogenide",
+            "tmds",
+            "mos2",
+            "ws2"
+          ],
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Transport / diffusion": [
+            "energy transfer"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.07566",
       "version": "v1",
@@ -292,106 +623,6 @@
       },
       "evidence": {
         "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.05920",
-      "version": "v1",
-      "versioned_id": "2612.05920v1",
-      "title": "Imaging uphill intervalley exciton scattering in monolayer MoSe2",
-      "authors": [
-        "Thomas S. Nielsen",
-        "Suman Kumar Chakraborty",
-        "Zhihao Jiang",
-        "Anders S. Mortensen",
-        "Gesa-R. Siemann",
-        "Jennifer Ridgen",
-        "Bruce Weaver",
-        "Yu Zhang",
-        "Emma Springate",
-        "Charlotte E. Sanders",
-        "Kenji Watanabe",
-        "Takashi Taniguchi",
-        "Yong P. Chen",
-        "Tony F. Heinz",
-        "Søren Ulstrup",
-        "Philip Hofmann",
-        "Prasana K. Sahoo",
-        "Chakradhar Sahoo"
-      ],
-      "abstract": "Intervalley exciton scattering governs nonequilibrium exciton dynamics in 2D semiconductors, yet previous studies have focused primarily on energetically downhill or resonant transfer to momentum- indirect states. Here, we use microfocused time- and angle-resolved photoemission spectroscopy to image ultrafast K-to-Q exciton scattering in monolayer MoSe2 and reveal its strong suppression upon cooling. The Q-valley exciton photoemission signal lies $50\\pm20$ meV above its K-related counterpart, providing experimental evidence for energetically uphill exciton scattering. At low temperatures, the K-valley relaxation becomes increasingly dependent on excitation fluence, consistent with nonlinear exciton recombination increasing with the lack of intervalley scattering. Our results reveal the interplay between energetically uphill exciton intervalley scattering and nonlinear recombination, establishing a distinct regime of ultrafast exciton dynamics compared with tungsten-based 2D semiconductors.",
-      "submitted": "2026-12-03T15:31:20Z",
-      "updated": "2026-12-03T15:31:20Z",
-      "categories": [
-        "cond-mat.mes-hall"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.05920v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.05920",
-      "study_type": "Experimental",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [
-        "MoSe2"
-      ],
-      "material_families": [
-        "TMDs / 2D chalcogenides",
-        "Other 2D / van der Waals materials"
-      ],
-      "exciton_properties": [
-        "Valley / spin physics"
-      ],
-      "applications": [],
-      "methods": [
-        "Photoemission / photocurrent",
-        "Exciton lifetime / dynamics"
-      ],
-      "matched_keywords": [
-        "exciton",
-        "exciton dynamics",
-        "photoemission spectroscopy"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [
-          "we use"
-        ],
-        "computational_actions": [
-          "we use"
-        ],
-        "experimental_methods": {
-          "Photoemission / photocurrent": [
-            "photoemission spectroscopy"
-          ],
-          "Exciton lifetime / dynamics": [
-            "exciton dynamics"
-          ]
-        },
-        "computational_methods": {},
-        "materials": {
-          "MoSe2": [
-            "mose2"
-          ],
-          "TMDs / 2D chalcogenides": [
-            "mose2"
-          ],
-          "Other 2D / van der Waals materials": [
-            "monolayer"
-          ]
-        },
-        "properties": {
-          "Valley / spin physics": [
-            "valley exciton"
-          ]
-        },
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": true,
         "computational": false
       },
       "versions_seen": [
@@ -35608,11 +35839,20 @@
       "new": 3,
       "updated": 0,
       "total": 464
+    },
+    {
+      "scanned_at": "2026-12-08T04:40:20.401292+00:00",
+      "since": "2026-11-24",
+      "fetched": 34,
+      "classified": 34,
+      "new": 3,
+      "updated": 1,
+      "total": 467
     }
   ],
   "counts": {
-    "total": 464,
+    "total": 467,
     "new_this_scan": 3,
-    "updated_this_scan": 0
+    "updated_this_scan": 1
   }
 }
