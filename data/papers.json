@@ -1,7 +1,80 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-09T01:28:53.693284+00:00",
+  "last_scan": "2026-12-10T00:19:58.978332+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.08789",
+      "version": "v2",
+      "versioned_id": "2612.08789v2",
+      "title": "Vanadium Shapes Crystal Morphology, Disorder, and Excitons in Layered MoS$_2$",
+      "authors": [
+        "Diego Delfino",
+        "Ankit Kumar Yadav",
+        "Jonathan S. Austin",
+        "Pardis Adams",
+        "Natalie Wende",
+        "Michel Calame",
+        "Ivan Shorubalko",
+        "Chun Zhou",
+        "Hannu-Pekka Komsa",
+        "Martina Cihova",
+        "Mohammad Bagheri",
+        "Ambesh Dixit",
+        "Mirjana Dimitrievska"
+      ],
+      "abstract": "Chemical modification of two-dimensional semiconductors offers a promising route to tailor their physical properties, yet its influence on crystal growth and the accompanying structural and electronic disorder remains poorly understood. Here, we show that increasing V incorporation in MoS$_2$ is followed by a morphological evolution from triangular to tricorn and six-armed star-shaped flakes. Combining Raman spectroscopy with density functional theory calculations, we obsreve a redistribution of phonon states involving both the metal and sulfur sublattices, followed by enhanced disorder-related scattering and the emergence of in-plane anisotropy. These structural modifications lead to strong quenching of excitonic emission and increasing energetic disorder, in agrement with a broader distribution of localized electronic states. Spatially resolved Raman spectroscopy and Kelvin probe force microscopy show directional variations in lattice dynamics and surface potential that correlate with topographic inhomogeneities, suggesting preferential V incorporation along crystallographic directions during growth. This has a direct impact on electrical transport properties with a reduction in conductance despite an increasingly pronounced acceptor-like gate response, showcasing the interplay between chemical doping and disorder. This highlights the importance of controlling not only the concentration but also the spatial distribution of incorporated elements when engineering the optoelectronic properties of two-dimensional semiconductors.",
+      "submitted": "2026-12-05T11:17:00Z",
+      "updated": "2026-12-08T18:35:17Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.08789v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.08789",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Raman spectroscopy",
+        "DFT"
+      ],
+      "matched_keywords": [
+        "density functional theory",
+        "exciton",
+        "excitonic",
+        "raman spectroscopy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Raman spectroscopy": [
+            "raman spectroscopy"
+          ]
+        },
+        "computational_methods": {
+          "DFT": [
+            "density functional theory"
+          ]
+        },
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2"
+      ]
+    },
     {
       "arxiv_id": "2612.11638",
       "version": "v1",
@@ -466,78 +539,6 @@
           ]
         },
         "computational_methods": {},
-        "materials": {},
-        "properties": {},
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.08789",
-      "version": "v1",
-      "versioned_id": "2612.08789v1",
-      "title": "Vanadium Shapes Crystal Morphology, Disorder, and Excitons in Layered MoS$_2$",
-      "authors": [
-        "Diego Delfino",
-        "Ankit Kumar Yadav",
-        "Jonathan S. Austin",
-        "Pardis Adams",
-        "Natalie Wende",
-        "Michel Calame",
-        "Ivan Shorubalko",
-        "Chun Zhou",
-        "Hannu-Pekka Komsa",
-        "Martina Cihova",
-        "Mohammad Bagheri",
-        "Ambesh Dixit",
-        "Mirjana Dimitrievska"
-      ],
-      "abstract": "Chemical modification of two-dimensional semiconductors offers a promising route to tailor their physical properties, yet its influence on crystal growth and the accompanying structural and electronic disorder remains poorly understood. Here, we show that increasing V incorporation in MoS$_2$ is accompanied by a morphological evolution from triangular to tricorn and six-armed star-shaped flakes. Combining Raman spectroscopy with density functional theory calculations, we obsreve a redistribution of phonon states involving both the metal and sulfur sublattices, followed by enhanced disorder-related scattering and the emergence of in-plane anisotropy. These structural modifications lead to strong quenching of excitonic emission and increasing energetic disorder, consistent with a broader distribution of localized electronic states. Spatially resolved Raman spectroscopy and Kelvin probe force microscopy show directional variations in lattice dynamics and surface potential that correlate with topographic inhomogeneities, suggesting preferential V incorporation along crystallographic directions during growth. This highlights the importance of controlling not only the concentration but also the spatial distribution of incorporated elements when engineering the optoelectronic properties of two-dimensional semiconductors.",
-      "submitted": "2026-12-05T11:17:00Z",
-      "updated": "2026-12-05T11:17:00Z",
-      "categories": [
-        "cond-mat.mtrl-sci"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.08789v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.08789",
-      "study_type": "Unclassified",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [],
-      "material_families": [],
-      "exciton_properties": [],
-      "applications": [],
-      "methods": [
-        "Raman spectroscopy",
-        "DFT"
-      ],
-      "matched_keywords": [
-        "density functional theory",
-        "exciton",
-        "excitonic",
-        "raman spectroscopy"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [],
-        "computational_actions": [],
-        "experimental_methods": {
-          "Raman spectroscopy": [
-            "raman spectroscopy"
-          ]
-        },
-        "computational_methods": {
-          "DFT": [
-            "density functional theory"
-          ]
-        },
         "materials": {},
         "properties": {},
         "relevance": [
@@ -36279,11 +36280,20 @@
       "new": 6,
       "updated": 0,
       "total": 473
+    },
+    {
+      "scanned_at": "2026-12-10T00:19:58.978332+00:00",
+      "since": "2026-11-26",
+      "fetched": 34,
+      "classified": 34,
+      "new": 0,
+      "updated": 1,
+      "total": 473
     }
   ],
   "counts": {
     "total": 473,
-    "new_this_scan": 6,
-    "updated_this_scan": 0
+    "new_this_scan": 0,
+    "updated_this_scan": 1
   }
 }
