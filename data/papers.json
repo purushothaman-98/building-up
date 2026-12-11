@@ -1,7 +1,301 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-10T00:19:58.978332+00:00",
+  "last_scan": "2026-12-11T02:51:32.130889+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.15919",
+      "version": "v1",
+      "versioned_id": "2612.15919v1",
+      "title": "Subradiant Nanocavity Exciton-Polaritons",
+      "authors": [
+        "Zhi Wang",
+        "Yiming Pang",
+        "Xiang Lu",
+        "Jiaxun Song",
+        "Zhengyi Yang",
+        "Lillian Thiel",
+        "Xuefneg Li",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Bumho Kim",
+        "Galan Moody",
+        "Bo Zhen",
+        "Li He"
+      ],
+      "abstract": "In cavity quantum electrodynamics, optical cavities concentrate light to enhance emitter--cavity coupling in the near field, while far-field radiation from the emitters often remains unchecked, limiting the lifetime of the coupled light--matter system. Here we show that a photonic crystal nanocavity can simultaneously enhance exciton--photon coupling and suppress exciton far-field radiation in monolayer MoSe$_2$. The nanocavity field alternates in sign on subwavelength scales and imprints this spatial profile onto a collective exciton mode. In analogy with the Dicke model, this mode couples superradiantly to cavity photons to form exciton-polaritons, while radiation from its oppositely phased regions interferes destructively in the far field. These subradiant exciton-polaritons exhibit a linewidth of \\qty{0.25}{\\milli\\electronvolt}, an order of magnitude narrower than those of state-of-the-art two-dimensional exciton-polaritons. Together, suppressed radiative decay and subwavelength confinement enable all-optical switching of the cavity transmission at a threshold of only $\\sim$\\qty{100}{\\atto\\joule} per pulse, well below previously reported femtojoule- to picojoule-scale thresholds. Our results demonstrate how nanophotonic cavities can unite enhanced near-field coupling with suppressed far-field radiation in two-dimensional exciton-polaritons, opening opportunities for ultralow-energy all-optical information processing and quantum nonlinear optics.",
+      "submitted": "2026-12-09T23:58:46Z",
+      "updated": "2026-12-09T23:58:46Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.15919v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.15919",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Linewidth / dephasing",
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Exciton polaritons"
+      ],
+      "methods": [
+        "Linewidth / fine structure"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "linewidth",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Linewidth / fine structure": [
+            "linewidth"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Linewidth / dephasing": [
+            "linewidth"
+          ],
+          "Light-matter strong coupling": [
+            "exciton-polariton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.10195",
+      "version": "v2",
+      "versioned_id": "2612.10195v2",
+      "title": "Spin-resolved cooperative interlayer trions with tenfold-enhanced binding",
+      "authors": [
+        "Zhaoran Xu",
+        "Soonyoung Cha",
+        "Hongyu Yao",
+        "Takashi Taniguchi",
+        "Kenji Watanabe",
+        "Andrew Y. Joe",
+        "Nathaniel M. Gabor",
+        "Chun Hung Lui"
+      ],
+      "abstract": "The binding of charged excitonic complexes depends on the balance between electron-hole attraction and electron-electron repulsion, yet controlling this balance remains a fundamental challenge. In conventional interlayer trions, a resident electron occupies the same layer as the photogenerated electron, whereas the hole resides in the opposite layer. The resulting strong intralayer repulsion and weak interlayer attraction frustrate trion binding, yielding binding energies of only ~6 meV. Here we demonstrate cooperative interlayer trions in bilayer MoS$_2$, in which the resident electron instead shares a layer with the photogenerated hole, strengthening electron-hole attraction while weakening electron-electron repulsion. Using helicity-resolved magneto-optical spectroscopy, we identify two such trions with antiparallel and parallel electron spins. After correcting for hybridization with the B exciton and extrapolating to zero electron density, their intrinsic optical binding energies are 69.4 $\\pm$ 3.5 meV and 57.4 $\\pm$ 2.1 meV, respectively-an order of magnitude larger than that of the frustrated trion in the same bilayer. An out-of-plane electric field reduces this binding nearly twofold, which we attribute to field-induced redistribution of the hole between the layers. These findings establish layer and spin configurations as degrees of freedom for engineering strongly bound excitonic complexes in layered semiconductors.",
+      "submitted": "2026-12-07T02:08:27Z",
+      "updated": "2026-12-09T05:34:27Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.10195v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.10195",
+      "study_type": "Experimental",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Binding energy"
+      ],
+      "applications": [],
+      "methods": [
+        "Magneto-optical measurements"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "magneto-optical"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Magneto-optical measurements": [
+            "magneto-optical"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Binding energy": [
+            "binding energies"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2"
+      ]
+    },
+    {
+      "arxiv_id": "2612.14005",
+      "version": "v1",
+      "versioned_id": "2612.14005v1",
+      "title": "Excitonic Supersolidity Driven by Quantum Geometry",
+      "authors": [
+        "Wangqian Miao",
+        "Mu-Yang Chen",
+        "Ambuj Jain",
+        "Binghai Yan",
+        "Chao-Xing Liu"
+      ],
+      "abstract": "A supersolid is a quantum crystal that supports superfluid flow. Although realized in ultracold atomic gases after decades of searches in solid helium, this phase remains elusive in electronic materials. Here, we propose a route to excitonic supersolidity in electron-hole bilayers where the electron band carries nontrivial quantum geometry. In a parent dipolar Wigner crystal, this band geometry favors delocalized exciton vacancies that form spontaneously and Bose-condense into a supersolid. The resulting phase has lower energy than the competing uniform exciton condensate and the commensurate dipolar crystal. It retains crystalline order while developing excitonic coherence and positive counterflow superfluid stiffness. We find two distinct supersolids, with condensate quasimomentum at either the Brillouin-zone center $Γ$ or a corner $K$, where the $K$ supersolid is chiral and carries total angular momentum $-\\hbar$. The collective-mode spectrum of the supersolid exhibits three gapless Goldstone modes, in contrast to one in the uniform exciton condensate and two in the parent dipolar Wigner crystal. We suggest dual-gated rhombohedral graphene/transition-metal dichalcogenide bilayers and charge-transfer heterostructures as two classes of candidate experimental platforms. These findings open a route to exploring how coherent defects influence the dynamics and melting of quantum crystals, as well as their potential in quantum technologies.",
+      "submitted": "2026-12-08T21:35:32Z",
+      "updated": "2026-12-08T21:35:32Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.quant-gas",
+        "cond-mat.str-el",
+        "cond-mat.supr-con"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.14005v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.14005",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides"
+      ],
+      "exciton_properties": [
+        "Coherence"
+      ],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "transition-metal dichalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition-metal dichalcogenide"
+          ]
+        },
+        "properties": {
+          "Coherence": [
+            "excitonic coherence"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.13829",
+      "version": "v1",
+      "versioned_id": "2612.13829v1",
+      "title": "Molecular Crystal Structure Functions for Dark Matter Detectors",
+      "authors": [
+        "Carlos Blanco",
+        "Benjamin Lillard",
+        "Jack D. Shergold"
+      ],
+      "abstract": "Organic molecular crystals are leading candidates for directional dark matter detection, owing to their intrinsic anisotropy and low excitation thresholds. However, the response of a molecular crystal is not simply that of its constituent molecules, as it depends on how they are arranged and interact. Here, we develop a Frenkel exciton model and extend our molecular form factor package, \\texttt{SCarFFF}, to compute dynamic structure functions for molecular crystals from first principles. By expressing the crystal Hamiltonian in terms of molecular form factors, exploiting crystal symmetries, and evaluating lattice sums with an automatically optimised Ewald split, \\texttt{SCarFFF} is capable of computing crystal structure functions including the first 80 exciton bands in approximately 2-5 minutes on a CPU. This opens the door to high-throughput screening of molecular crystals for directional direct dark matter detection.",
+      "submitted": "2026-12-08T19:00:07Z",
+      "updated": "2026-12-08T19:00:07Z",
+      "categories": [
+        "hep-ph",
+        "cond-mat.mtrl-sci",
+        "hep-ex"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.13829v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.13829",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [
+        "organic semiconductors"
+      ],
+      "material_families": [
+        "Organic / molecular materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "DFT"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "first principles"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "first principles"
+          ]
+        },
+        "materials": {
+          "organic semiconductors": [
+            "molecular crystal"
+          ],
+          "Organic / molecular materials": [
+            "molecular crystal"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.08789",
       "version": "v2",
@@ -263,75 +557,6 @@
       },
       "evidence": {
         "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.10195",
-      "version": "v1",
-      "versioned_id": "2612.10195v1",
-      "title": "Spin-resolved cooperative interlayer trions with tenfold-enhanced binding",
-      "authors": [
-        "Zhaoran Xu",
-        "Soonyoung Cha",
-        "Hongyu Yao",
-        "Takashi Taniguchi",
-        "Kenji Watanabe",
-        "Andrew Y. Joe",
-        "Nathaniel M. Gabor",
-        "Chun Hung Lui"
-      ],
-      "abstract": "The binding of charged excitonic complexes depends on the balance between electron-hole attraction and electron-electron repulsion, yet controlling this balance remains a fundamental challenge. In conventional interlayer trions, a resident electron occupies the same layer as the photogenerated electron, whereas the hole resides in the opposite layer. The resulting strong intralayer repulsion and weak interlayer attraction frustrate trion binding, yielding binding energies of only ~6 meV. Here we demonstrate cooperative interlayer trions in bilayer MoS$_2$, in which the resident electron instead shares a layer with the photogenerated hole, strengthening electron-hole attraction while weakening electron-electron repulsion. Using helicity-resolved magneto-optical spectroscopy, we identify two such trions with antiparallel and parallel electron spins. After correcting for hybridization with the B exciton and extrapolating to zero electron density, their intrinsic optical binding energies are 69.4 $\\pm$ 3.5 meV and 57.4 $\\pm$ 2.1 meV, respectively-an order of magnitude larger than that of the frustrated trion in the same bilayer. An out-of-plane electric field reduces this binding nearly twofold, which we attribute to field-induced redistribution of the hole between the layers. These findings establish layer and spin configurations as degrees of freedom for engineering strongly bound excitonic complexes in layered semiconductors.",
-      "submitted": "2026-12-07T02:08:27Z",
-      "updated": "2026-12-07T02:08:27Z",
-      "categories": [
-        "cond-mat.mes-hall"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.10195v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.10195",
-      "study_type": "Experimental",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [],
-      "material_families": [],
-      "exciton_properties": [
-        "Binding energy"
-      ],
-      "applications": [],
-      "methods": [
-        "Magneto-optical measurements"
-      ],
-      "matched_keywords": [
-        "exciton",
-        "excitonic",
-        "magneto-optical"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [],
-        "computational_actions": [
-          "using"
-        ],
-        "experimental_methods": {
-          "Magneto-optical measurements": [
-            "magneto-optical"
-          ]
-        },
-        "computational_methods": {},
-        "materials": {},
-        "properties": {
-          "Binding energy": [
-            "binding energies"
-          ]
-        },
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": true,
         "computational": false
       },
       "versions_seen": [
@@ -36289,11 +36514,20 @@
       "new": 0,
       "updated": 1,
       "total": 473
+    },
+    {
+      "scanned_at": "2026-12-11T02:51:32.130889+00:00",
+      "since": "2026-11-27",
+      "fetched": 33,
+      "classified": 33,
+      "new": 3,
+      "updated": 1,
+      "total": 476
     }
   ],
   "counts": {
-    "total": 473,
-    "new_this_scan": 0,
+    "total": 476,
+    "new_this_scan": 3,
     "updated_this_scan": 1
   }
 }
