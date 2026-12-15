@@ -1,7 +1,765 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-14T01:19:45.902698+00:00",
+  "last_scan": "2026-12-15T06:59:48.824861+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.21984",
+      "version": "v1",
+      "versioned_id": "2612.21984v1",
+      "title": "Contrasting orbital and Zeeman responses of $s$- and $p$-shell excitonic transitions in a single GaAlAs quantum dot",
+      "authors": [
+        "Maciej R. Molas",
+        "Aurelien A. L. Nicolet",
+        "Marek Potemski",
+        "Adam Babiński"
+      ],
+      "abstract": "We investigate the high-field magneto-optical response of two neutral excitonic emission lines in a single GaAlAs/AlAs quantum dot (QD): the exciton (X) line, originating from the ground $s$ shell, and the triexciton (3X) line, involving emission from the $p$ shell. Microphotoluminescence measured in the Faraday geometry up to 19~T reveals markedly different orbital and Zeeman responses of these two excitonic emissions. The mean energy of the X line increases monotonically with field, whereas the 3X line initially redshifts, reaches a minimum near 14~T, and then turns upward. A simultaneous fit within a modified Fock-Darwin framework describes both dispersions with a common confinement energy $\\hbarω_0\\approx19.7$~meV, an effective reduced mass $μ^\\ast\\approx0.084m_0$, and an effective coupling of approximately 5.7~meV between the $p$-shell triexciton configurations. The Zeeman splitting is approximately three times larger for 3X than for X at low fields; at higher fields the X splitting becomes superlinear, whereas the 3X splitting becomes sublinear. These results reveal a common effective orbital confinement scale and a pronounced shell dependence of the Zeeman response, consistent with different magnetic-field-induced modifications of the valence-band states associated with the $s$ and $p$ shells in a QD.",
+      "submitted": "2026-12-14T11:04:06Z",
+      "updated": "2026-12-14T11:04:06Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.21984v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.21984",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "quantum dots"
+      ],
+      "material_families": [
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [
+        "g-factor / Zeeman splitting"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence",
+        "Magneto-optical measurements"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "magneto-optical",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ],
+          "Magneto-optical measurements": [
+            "magneto-optical"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot"
+          ]
+        },
+        "properties": {
+          "g-factor / Zeeman splitting": [
+            "zeeman splitting"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.21912",
+      "version": "v1",
+      "versioned_id": "2612.21912v1",
+      "title": "Theory of Excitonic Exceptional Points Under Tilted Magnetic Fields in MoSe$_2$ Monolayers",
+      "authors": [
+        "Michiel Snoeken",
+        "Leonard Schneider",
+        "Andreas Knorr",
+        "Henry Mittenzwey"
+      ],
+      "abstract": "We propose a method to realize an exceptional point for the energetically lowest-lying spin-bright and spin-dark excitons in MoSe$_2$ monolayers by utilizing strong and tilted magnetic fields. The out-of-plane component of the magnetic field can be used to force energetic degeneracy upon the spin-bright and spin-dark exciton, separated by merely 1.5 meV for MoSe$_2$, whereas the in-plane component of the magnetic field couples both excitonic states. Having established degeneracy, an exceptional point can be found on the boundary of the weak coupling and strong coupling regime. Moreover, we demonstrate how signatures of the exceptional point can be detected explicitly in the linear absorption spectrum.",
+      "submitted": "2026-12-14T10:24:27Z",
+      "updated": "2026-12-14T10:24:27Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.21912v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.21912",
+      "study_type": "Experimental",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Fine structure / bright-dark splitting"
+      ],
+      "applications": [
+        "Light–matter coupling"
+      ],
+      "methods": [
+        "Absorption / reflectance"
+      ],
+      "matched_keywords": [
+        "absorption spectrum",
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Absorption / reflectance": [
+            "absorption spectrum"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Fine structure / bright-dark splitting": [
+            "dark exciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.16499",
+      "version": "v2",
+      "versioned_id": "2612.16499v2",
+      "title": "Giant exchange interaction in an excitonic insulator monolayer",
+      "authors": [
+        "Claudia Cardoso",
+        "Daniele Varsano",
+        "S. Samaneh Ataei",
+        "Elisa Molinari",
+        "Gianluca Delgado",
+        "Eric Lester",
+        "David H. Cobden",
+        "Massimo Rontani"
+      ],
+      "abstract": "The excitonic insulator is the long sought-after permanent Bose-Einstein condensate of excitons, electron-hole pairs bound by Coulomb interactions, which promises novel forms of superfluidity. Usually, the charge order driven by excitons couples with a lattice distortion, disrupting the electronic coherent behavior. By this reasoning the prominent monolayer candidate, WTe2, should exhibit charge order in the form of a density wave. Surprisingly, however, none has been observed in experiment. We show that this is naturally explained as a result of an unusual giant exchange interaction enhanced by spin-orbit coupling, which makes the condensing excitons purely spin polarized, breaking the crystal periodicity without electronic polarization. We further suggest that the excitonic ground state is invariant under time reversal, hence there is also no spin order. We predict that some of the collective excitations have acoustic dispersion and point to possible spin superfluidity.",
+      "submitted": "2026-12-10T10:23:47Z",
+      "updated": "2026-12-14T09:56:50Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.supr-con"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.16499v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.16499",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Valley / spin physics"
+      ],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Valley / spin physics": [
+            "spin polarized"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2"
+      ]
+    },
+    {
+      "arxiv_id": "2612.20804",
+      "version": "v1",
+      "versioned_id": "2612.20804v1",
+      "title": "Screened Coulomb interactions in deformed semiconductor nanotubes: a boundary integral approach",
+      "authors": [
+        "D. Felbacq",
+        "E. Rousseau"
+      ],
+      "abstract": "Deforming a thin semiconductor changes the spatial separation of charge carriers and their dielectric screening, even at fixed intrinsic metric. We quantify the electrostatic contribution to the excitonic response, independently of strain-induced band-edge shifts, for finite-thickness nanotubes undergoing ovalization or flattening at fixed perimeter. To distinguish these effects, we calculate the screened electron--hole attraction and the polarization self-energies consistently using a boundary integral Green function, validated against circular Fourier--Bessel solutions and independent finite-element calculations. In ovalized tubes the neutral-pair energy depends on the orientation of the pair, with comparable geometric and polarization contributions in a representative case. The projected electrostatic centre-of-mass potential has a range below 2.4 meV for the two ovalizations studied, an order of magnitude smaller than an illustrative geometric confinement contribution. In a flattened tube of nominal radius 5 nm, a planar bilayer approximation misses about 19 meV of single-carrier polarization energy, yet the correction for a neutral axial pair separated by 1.2 nm is only 0.16 meV. For folded MoS$_2$ on a substrate, a calibrated locally planar model bounds the upper-wall transition blueshift by 12.5--29.3 meV for two substrate permittivities, well below the reported 90-meV photoluminescence blueshift. Within the stated model, static dielectric screening alone cannot account for that observation.",
+      "submitted": "2026-12-13T14:22:12Z",
+      "updated": "2026-12-13T14:22:12Z",
+      "categories": [
+        "math-ph",
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.20804v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.20804",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "we calculate",
+          "using"
+        ],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.20773",
+      "version": "v1",
+      "versioned_id": "2612.20773v1",
+      "title": "Exact non-Markovian open-quantum-system description of the Mpemba effect on a driven-dissipative bosonic system",
+      "authors": [
+        "Zahra Jalali-Mola",
+        "Saeid Asgarnezhad-Zorgabad"
+      ],
+      "abstract": "The Mpemba effect~(ME), the faster thermalization of a state initially farther from equilibrium, is intrinsically an open-quantum-system problem whose dynamics can be strongly non-Markovian. Here, we formulate an exact, non-perturbative, and non-Markovian description of the ME for a driven bosonic exciton coupled to a thermal Lorentzian bath. We discover that strong system--bath coupling binds the exciton to the bath band edge, and that information backflow from the bath imprints its memory on the exciton. In contrast to the Markovian limit, where all states relax to the same steady state, this backaction moves the fixed point of the dynamics in time, while the bound state causes each initial state to relax toward its own steady state. For initial mixtures of the exciton vacuum and the single-exciton state, we show that the ME is absent both at zero temperature and in the Markovian limit, but emerges through the interplay between bath memory and thermally populated band-edge modes, which we term memory-informed ME~(MIME). Furthermore, by tuning the driving-field strength and detuning, we observe controllable transitions between MIME and nonequilibrium dynamics, enabling all-optical control over anomalous quantum relaxation beyond perturbative regimes.",
+      "submitted": "2026-12-13T13:48:06Z",
+      "updated": "2026-12-13T13:48:06Z",
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.20773v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.20773",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe"
+        ],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.20568",
+      "version": "v1",
+      "versioned_id": "2612.20568v1",
+      "title": "Generalized State-to-State Analysis: Going Beyond Diagonal System-Bath Couplings",
+      "authors": [
+        "Devansh Sharma",
+        "Amartya Bose"
+      ],
+      "abstract": "The state-to-state transport analysis framework based on flux analysis has become a useful framework for understanding routes of transport in quantum systems. A crucial limitation of the framework is the assumption that the system-environment couplings are encoded through diagonal system operators. Handling of arbitrary basis proved to be challenging. We show that starting from the hierarchical equations of motion, we can derive a generalized state-to-state formalism that allows the analysis to be done in any arbitrary bases of choice. This generalized formalism reduces to the established method when the working basis diagonalizes all the system-environment coupling operators simultaneously. Additionally, in the general case, it gives us a way of defining a partition of the total flow between a ``system-driven'' and ``bath-driven'' components. The method is used to explore the transport in various excitonic and polaritonic systems. This generalized state-to-state formalism promises to be applicable to a variety of more complex dynamics.",
+      "submitted": "2026-12-13T09:14:53Z",
+      "updated": "2026-12-13T09:14:53Z",
+      "categories": [
+        "physics.chem-ph",
+        "quant-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.20568v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.20568",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.19844",
+      "version": "v1",
+      "versioned_id": "2612.19844v1",
+      "title": "Beyond the $Γ$-Point: Analytic Multi-$\\mathbf{k}$ Nonadiabatic Coupling Vectors for Periodic Linear-Response TDDFT",
+      "authors": [
+        "Shane Xu"
+      ],
+      "abstract": "Nonadiabatic transitions in solids depend on collective particle-hole excitations across the Brillouin zone (BZ), nonlocal exchange-correlation kernels, and symmetry-enforced degeneracies. We derive, implement, and validate analytic Cartesian nonadiabatic coupling vectors (NACVs) for periodic $\\mathbf{Q}=\\mathbf{0}$ Tamm-Dancoff linear-response TDDFT excited states (and ground-to-excited transitions) in the moving numerical atomic-orbital (NAO) framework of ABACUS. Differentiating multi-$\\mathbf{k}$ Bloch determinants in the parallel-transport gauge splits each coupling into a translationally invariant electron translation factor (ETF) term $\\mathbf{d}_{IJ}^{\\mathrm{ETF}}$ and a basis-drag term $\\mathbf{d}_{IJ}^{\\mathrm{AO}}$. Using Hermitian polarization and $\\mathbb{R}$-linear difference sources, all $3N_{\\mathrm{atom}}$ complex components are obtained from two cross-$\\mathbf{k}$ adjoint Z-vector solves per state pair (one real solve at $Γ$) across closed-shell and collinear open-shell LDA, PBE, and localized-RI hybrid functionals. Multi-$\\mathbf{k}$ determinant finite differences verify all 24 conditions across LiH, triplet NH, distorted MgO, and antiferromagnetic MnO, while ETF partitioning suppresses translation drag by up to $1.27\\times 10^4$. Dense-$\\mathbf{k}$ LiH-chain tests show that PBE and HSE06 couplings decay from unbound-exciton dilution, whereas global hybrid B3LYP with supercell-consistent Coulomb truncation converges bound-exciton couplings and shows that $\\mathbf{d}_{IJ}^{\\mathrm{ETF}}$ needs denser $\\mathbf{k}$-meshes than gaps. Closed-loop circulations confirm $π$ phases at the K/K' valley conical intersection of monolayer h-BN and $\\mathcal{O}(ρ^2)$ scaling in 3D c-BN, while adjoint solves ($122\\times$ faster than finite differences in Si$_{15}$O) isolate promoting modes in CsPbBr$_3$ and the silicon A-center.",
+      "submitted": "2026-12-12T10:41:32Z",
+      "updated": "2026-12-12T10:41:32Z",
+      "categories": [
+        "physics.chem-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.19844v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.19844",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "COFs"
+      ],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "DFT",
+        "TDDFT"
+      ],
+      "matched_keywords": [
+        "dft",
+        "exciton",
+        "tddft"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "dft"
+          ],
+          "TDDFT": [
+            "tddft"
+          ]
+        },
+        "materials": {
+          "COFs": [
+            "cof"
+          ],
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.19406",
+      "version": "v1",
+      "versioned_id": "2612.19406v1",
+      "title": "Recovering Correlated Noise from Nonlinear Spectra: Geometric Inversion in an Exciton Dimer",
+      "authors": [
+        "Eric R. Bittner",
+        "Carlos Silva-Acuna"
+      ],
+      "abstract": "We study inverse recovery of open-system models from complex nonlinear optical spectra. We combine the Spectral Autodiff Kernel Expansion (SAKE), automatic differentiation, Duhamel response derivatives, and local pathway transport to guide parameter updates, and compare the resulting optimization trajectory with a fixed-endpoint geodesic in the state--generator metric. Our benchmark is a four-state $su(2)\\otimes su(2)$ excitonic dimer with coherent coupling, incoherent single-exciton transfer, local dephasing, population relaxation, and a biexciton term. Starting from a deliberately displaced model, a third-order local expansion recovers a known four-parameter synthetic truth from combined complex rephasing and nonrephasing spectra at three waiting times. In a second synthetic test, the full complex double-quantum-coherence (DQC) spectrum alone recovers both the local dephasing scale and the sign and magnitude of correlated site-energy fluctuations, although linear absorption is insensitive to the correlation in this limit. Together, these results provide a computational proof of principle for derivative-guided spectral model refinement, geometric comparison of routes through model space, and extraction of environmental information from nonlinear spectra. A natural next step is to apply this framework to measured spectra and assess practical identifiability and robustness to model misspecification.",
+      "submitted": "2026-12-11T21:23:22Z",
+      "updated": "2026-12-11T21:23:22Z",
+      "categories": [
+        "quant-ph",
+        "physics.chem-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.19406v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.19406",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Linewidth / dephasing",
+        "Many-exciton interactions"
+      ],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Linewidth / dephasing": [
+            "dephasing"
+          ],
+          "Many-exciton interactions": [
+            "biexciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.19320",
+      "version": "v1",
+      "versioned_id": "2612.19320v1",
+      "title": "Planar counter-examples to the convexity conjecture of electronic structure theory: A step toward experimental realisation of a surprising phenomenon",
+      "authors": [
+        "Tim Gould",
+        "Andrew C. Burgess",
+        "David D. O'Regan",
+        "Leeor Kronik"
+      ],
+      "abstract": "A foundational principle in physical sciences is that replicating a system should not change its properties. In the quantum theory of molecules this feature is known as \"size-consistency\" and is closely tied to a long-standing \"convexity conjecture\", namely that the energy required to remove an electron from a molecular system is always greater than the energy gained by adding one. Very recent work by Gonzáles and Ayers [J. Phys. Chem. Lett. 17, 9, 2524-2529 (2026)] has provided the first electronic counter-examples to the convexity conjection, which had previously survived intensive experimental and theoretical scrutiny since Mendeleev's pioneering work in the 1860s. Here, we reveal the existence of multiple planar counter-examples, in the form of a (LiCl)$_2$(O$_2$)$_2$(CS$_2$)$_2$ supra-molecular complex, as well as 34 additional candidates based on atoms. Importantly, such planar counter-examples provide a stringent test of quantum super selection rules in an experimentally favourable setting, because the planar structure makes them amenable to optical tweezing and they macroscopically differ depending on whether super selection holds. These convexity-violating systems also exhibit many unusual features, including negative fundamental gaps, trion and penton quasiparticles, negative generalized exciton binding energy, and violation of size-consistency, i.e., of energy extensivity.",
+      "submitted": "2026-12-11T19:50:43Z",
+      "updated": "2026-12-11T19:50:43Z",
+      "categories": [
+        "physics.chem-ph",
+        "physics.atom-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.19320v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.19320",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Binding energy"
+      ],
+      "applications": [],
+      "methods": [
+        "Exciton binding energy"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "exciton binding energy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "experimentally"
+        ],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {
+          "Exciton binding energy": [
+            "exciton binding energy"
+          ]
+        },
+        "materials": {},
+        "properties": {
+          "Binding energy": [
+            "exciton binding energy"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.18786",
+      "version": "v1",
+      "versioned_id": "2612.18786v1",
+      "title": "Unveiling the ultrafast multicomponent decay dynamics of Frenkel excitons at an organic semiconductor/metal interface",
+      "authors": [
+        "Wibke Bronsch",
+        "Kristof Zielke",
+        "Malte Wansleben",
+        "Sebastian Baum",
+        "Ebrahim Ghanbari",
+        "Thorsten Wagner",
+        "Cornelius Gahl",
+        "Martin Weinelt"
+      ],
+      "abstract": "Understanding how excitons relax at organic-metal interfaces is key to designing efficient hybrid semiconductor devices. Here we combine differential reflectance and time-resolved two-photon photoemission of alpha-sexithiophene films on Au(111) and model the exciton dynamics within a rate-equation framework that includes interfacial charge and energy transfer, long-range Förster migration, and exciton-exciton annihilation. By fitting interface- and bulk-related processes, we disentangle the competing decay channels and pinpoint the time windows where each process dominates. An important ingredient for transport and efficient exciton-exciton annihilation is delocalization, with a Förster radius spanning several molecules. Mapping exciton lifetimes as a function of distance from the electrode reveals how proximity to the metal converts long-lived excitations into rapidly quenched states. This yields a distance-resolved picture of exciton relaxation that can guide the engineering of hybrid interfaces for optoelectronic applications.",
+      "submitted": "2026-12-11T16:27:58Z",
+      "updated": "2026-12-11T16:27:58Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18786v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.18786",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "organic semiconductors"
+      ],
+      "material_families": [
+        "Organic / molecular materials"
+      ],
+      "exciton_properties": [
+        "Lifetime / relaxation",
+        "Transport / diffusion",
+        "Many-exciton interactions"
+      ],
+      "applications": [],
+      "methods": [
+        "Absorption / reflectance",
+        "Time-resolved spectroscopy",
+        "Exciton lifetime / dynamics"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "exciton dynamics",
+        "exciton lifetime",
+        "reflectance",
+        "time-resolved"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Absorption / reflectance": [
+            "reflectance"
+          ],
+          "Time-resolved spectroscopy": [
+            "time-resolved"
+          ],
+          "Exciton lifetime / dynamics": [
+            "exciton lifetime",
+            "exciton dynamics"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "organic semiconductors": [
+            "organic semiconductor"
+          ],
+          "Organic / molecular materials": [
+            "organic semiconductor"
+          ]
+        },
+        "properties": {
+          "Lifetime / relaxation": [
+            "exciton lifetime"
+          ],
+          "Transport / diffusion": [
+            "energy transfer"
+          ],
+          "Many-exciton interactions": [
+            "exciton-exciton",
+            "exciton annihilation"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.18266",
+      "version": "v1",
+      "versioned_id": "2612.18266v1",
+      "title": "Theory of the excitonic insulator phase in monolayer WTe2",
+      "authors": [
+        "Claudia Cardoso",
+        "Daniele Varsano",
+        "S. Samaneh Ataei",
+        "Elisa Molinari",
+        "Gianluca Delgado",
+        "Eric Lester",
+        "David H. Cobden",
+        "Massimo Rontani"
+      ],
+      "abstract": "Monolayer WTe2 promises to host the long-sought-after excitonic insulator (EI), a stable Bose-Einstein condensate of excitons---electron-hole pairs bound by Coulomb attraction. In this paper we report a self-consistent mean-field theory of the EI phase, which builds on the first-principles knowledge of the excitons and provides a physically transparent picture of the ground state. We depart from previous Hartree-Fock studies regarding: (i) the model of strong spin-orbit and exchange interactions, which we develop from first principles; and (ii) the occurrence of two independent, valley-resolved condensates, which gives rise to a peculiar EI band structure. These advances are critical to rule out previous claims of magnetic order, which depend on the intervalley interaction. We show that the finite momentum of the condensing excitons breaks the crystal translation symmetry but does not cause a charge density wave. The explanation is inherent to the single exciton, which exhibits pure, robust spin polarization, i.e., there is no charge fluctuation when the electron and hole overlap in space. The occurrence of a spin density wave remains undetermined at the mean field level, and is ruled out by exciton-exciton correlations, which we quantify through the biexciton binding energy. These correlations stabilize the EI time-reversal invariant ground state, whose crystal periodicity is broken by the macroscopic fluctuations of the spin current. Furthermore, an acoustic mode exists that carries spin and is devoid of intrinsic pinning mechanisms: the out-of-phase oscillation of the two condensate components. This calls for further investigations of possible exciton spin superfluidity.",
+      "submitted": "2026-12-11T10:13:59Z",
+      "updated": "2026-12-11T10:13:59Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18266v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.18266",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Binding energy",
+        "Many-exciton interactions"
+      ],
+      "applications": [],
+      "methods": [
+        "DFT",
+        "Exciton binding energy"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "exciton binding energy",
+        "excitonic",
+        "first principles",
+        "first-principles"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we report"
+        ],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "first-principles",
+            "first principles"
+          ],
+          "Exciton binding energy": [
+            "exciton binding energy"
+          ]
+        },
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Binding energy": [
+            "exciton binding energy"
+          ],
+          "Many-exciton interactions": [
+            "exciton-exciton",
+            "biexciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.17341",
       "version": "v1",
@@ -76,73 +834,6 @@
         "properties": {
           "Light-matter strong coupling": [
             "exciton-polariton"
-          ]
-        },
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.16499",
-      "version": "v1",
-      "versioned_id": "2612.16499v1",
-      "title": "Giant exchange interaction in an excitonic insulator monolayer",
-      "authors": [
-        "Claudia Cardoso",
-        "Daniele Varsano",
-        "S. Samaneh Ataei",
-        "Elisa Molinari",
-        "Gianluca Delgado",
-        "Eric Lester",
-        "David H. Cobden",
-        "Massimo Rontani"
-      ],
-      "abstract": "The excitonic insulator is the long sought-after permanent Bose-Einstein condensate of excitons, electron-hole pairs bound by Coulomb interactions, which promises novel forms of superfluidity. Usually, the charge order driven by excitons couples with a lattice distortion, disrupting the electronic coherent behavior. By this reasoning the prominent monolayer candidate, WTe2, should exhibit charge order in the form of a density wave. Surprisingly, however, none has been observed in experiment. We show that this is naturally explained as a result of an unusual giant exchange interaction enhanced by spin-orbit coupling, which makes the condensing excitons purely spin polarized, breaking the crystal periodicity without electronic polarization. We further suggest that the excitonic ground state is invariant under time reversal, hence there is also no spin order. We predict that some of the collective excitations have acoustic dispersion and point to possible spin superfluidity.",
-      "submitted": "2026-12-10T10:23:47Z",
-      "updated": "2026-12-10T10:23:47Z",
-      "categories": [
-        "cond-mat.mes-hall",
-        "cond-mat.supr-con"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.16499v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.16499",
-      "study_type": "Unclassified",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [],
-      "material_families": [
-        "Other 2D / van der Waals materials"
-      ],
-      "exciton_properties": [
-        "Valley / spin physics"
-      ],
-      "applications": [],
-      "methods": [],
-      "matched_keywords": [
-        "exciton",
-        "excitonic"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [],
-        "computational_actions": [],
-        "experimental_methods": {},
-        "computational_methods": {},
-        "materials": {
-          "Other 2D / van der Waals materials": [
-            "monolayer"
-          ]
-        },
-        "properties": {
-          "Valley / spin physics": [
-            "spin polarized"
           ]
         },
         "relevance": [
@@ -36705,11 +37396,20 @@
       "new": 0,
       "updated": 0,
       "total": 478
+    },
+    {
+      "scanned_at": "2026-12-15T06:59:48.824861+00:00",
+      "since": "2026-12-01",
+      "fetched": 37,
+      "classified": 37,
+      "new": 10,
+      "updated": 1,
+      "total": 488
     }
   ],
   "counts": {
-    "total": 478,
-    "new_this_scan": 0,
-    "updated_this_scan": 0
+    "total": 488,
+    "new_this_scan": 10,
+    "updated_this_scan": 1
   }
 }
