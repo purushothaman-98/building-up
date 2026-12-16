@@ -1,7 +1,520 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-15T06:59:48.824861+00:00",
+  "last_scan": "2026-12-16T04:30:36.885724+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.24827",
+      "version": "v1",
+      "versioned_id": "2612.24827v1",
+      "title": "Disorder-induced localization of exciton polarons in doped two-dimensional semiconductors",
+      "authors": [
+        "Miguel Igrejas Barbosa",
+        "Richard Schmidt",
+        "Falko Pientka"
+      ],
+      "abstract": "Optical excitations in doped two-dimensional semiconductors are governed by the interplay between interactions with charge carriers and localization by disorder. Here, we develop a variational approach that incorporates both effects by mapping static point-like impurities onto a Bose-Einstein condensate of infinitely heavy bosons. We find that the resulting excitation spectrum is controlled by the competition between disorder binding and trion formation, giving rise to a low-energy disorder-localized polaron state, substantial broadening of the attractive polaron at intermediate doping, and enhanced effective mass renormalization. Finally, we show how decay into the localized state suppresses exciton diffusion at high carrier densities, providing a direct signature for time-resolved photoluminescence experiments.",
+      "submitted": "2026-12-15T16:34:58Z",
+      "updated": "2026-12-15T16:34:58Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.quant-gas",
+        "cond-mat.str-el"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24827v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.24827",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Transport / diffusion"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence",
+        "Time-resolved spectroscopy",
+        "Exciton lifetime / dynamics"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "exciton diffusion",
+        "photoluminescence",
+        "time-resolved"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ],
+          "Time-resolved spectroscopy": [
+            "time-resolved"
+          ],
+          "Exciton lifetime / dynamics": [
+            "exciton diffusion"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Transport / diffusion": [
+            "exciton diffusion"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.24594",
+      "version": "v1",
+      "versioned_id": "2612.24594v1",
+      "title": "Dark Exciton Dynamics in Rutile TiO2",
+      "authors": [
+        "Jiamin Wang",
+        "Lei Gao",
+        "Hai I. Wang",
+        "Mischa Bonn",
+        "Ye Yang"
+      ],
+      "abstract": "Weakly bound dark excitons remain largely inaccessible because of their vanishing oscillator strength and substantial spectral overlap with the free-carrier continuum. Here we directly resolve dark exciton dynamics in rutile TiO2 using time-resolved terahertz (THz) spectroscopy, which probes excitons through their electric-dipole-allowed intra-excitonic transitions. Following photoexcitation, the complex photoconductivity evolves from a predominantly Drude response to one featuring a Lorentz oscillator near 0.55 THz, assigned to the 1s-2p intra-excitonic transition, yielding in an exciton Rydberg energy of 3.1 meV. This spectral-weight transfer tracks the conversion of free carriers into excitons. Both free-carrier and exciton kinetics are extracted from the time-resolved photoconductivity. Their pump-fluence dependence indicates carrier-collision-assisted exciton dissociation, while the temperature-dependent measurements reveal an additional thermally activated contribution to the exciton dissociation. These results provide a consistent picture of dark exciton dynamics in rutile TiO2, opening a pathway to systematically probe and exploit excitons in TiO2-based photocatalysis and optoelectronics.",
+      "submitted": "2026-12-15T14:46:39Z",
+      "updated": "2026-12-15T14:46:39Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24594v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.24594",
+      "study_type": "Theory + Experiment",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Fine structure / bright-dark splitting",
+        "Oscillator strength / optical activity"
+      ],
+      "applications": [
+        "Photocatalysis"
+      ],
+      "methods": [
+        "Time-resolved spectroscopy",
+        "Exciton lifetime / dynamics",
+        "Oscillator strength"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "exciton dynamics",
+        "excitonic",
+        "oscillator strength",
+        "time-resolved"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "measurements reveal"
+        ],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Time-resolved spectroscopy": [
+            "time-resolved"
+          ],
+          "Exciton lifetime / dynamics": [
+            "exciton dynamics"
+          ]
+        },
+        "computational_methods": {
+          "Oscillator strength": [
+            "oscillator strength"
+          ]
+        },
+        "materials": {},
+        "properties": {
+          "Fine structure / bright-dark splitting": [
+            "dark exciton"
+          ],
+          "Oscillator strength / optical activity": [
+            "oscillator strength"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.24529",
+      "version": "v1",
+      "versioned_id": "2612.24529v1",
+      "title": "Spatiotemporal observation of quantum coherent energy transfer in a single donor-acceptor molecular pair",
+      "authors": [
+        "Caiyun Chen",
+        "Michele Pisarra",
+        "Giulio Cerullo",
+        "Klaus Kern",
+        "Fernando Martin",
+        "Manish Garg"
+      ],
+      "abstract": "The quantum coherent mechanism of charge and energy transfer in photophysical processes in nature has been hotly debated; nonetheless, it is difficult to investigate and establish in lossy bulk phase molecular systems. Here, we demonstrate direct real space-time probing of intermolecular energy transfer between a single donor (platinum phthalocyanine, PtPc) and a single acceptor (zinc phthalocyanine, ZnPc) molecule, where the separations between the molecules were precisely controlled in a scanning tunneling microscope (STM). Long-lived quantum coherent oscillations between the excited states of the donor-acceptor molecules, lasting as much as ~800 fs, were measured with typical periods of ~70 fs. Underlying these oscillations were also the excitonic coherences (quantum beatings) of both molecules (~2 fs), corroborating the wavelike exciton-mediated energy transfer between them. Excitons launched by ultrashort laser pulses oscillate between the molecules, leading to coherent transfer of the electronic excitation energy between them. Reducing the intermolecular separation from ~2.1 nm to ~1.4 nm provided a knob for modulating the period of wavelike energy transfer from ~100 fs to ~70 fs. Direct experimental access to the phase of the energy transfer oscillations and the spectral amplitude of the involved electronic states enabled us to reconstruct the excitonic wavepacket motion between the molecules.",
+      "submitted": "2026-12-15T14:14:05Z",
+      "updated": "2026-12-15T14:14:05Z",
+      "categories": [
+        "physics.chem-ph",
+        "quant-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24529v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.24529",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Transport / diffusion",
+        "Coherence"
+      ],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Transport / diffusion": [
+            "energy transfer"
+          ],
+          "Coherence": [
+            "excitonic coherence"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.23389",
+      "version": "v1",
+      "versioned_id": "2612.23389v1",
+      "title": "Polariton-Mediated Exciton Transport in a Disordered Medium under Periodic Disorder Quenches",
+      "authors": [
+        "Dean A. Damon",
+        "Gustavo J. R. Aroeira",
+        "Raphael F. Ribeiro"
+      ],
+      "abstract": "The influence of dynamical disorder on exciton-polariton transport remains an important focus in the study of coherent energy propagation in the strong light--matter interaction regime. Here, we investigate ballistic polariton transport under a stochastic disorder protocol in which molecular excitation energies are periodically randomized, with the disorder persistence time governing the disorder dynamics. We show that dynamical disorder suppresses transport relative to static energetic disorder, but find surprising resonances where the suppression is minimized. By examining the contributions of bright-exciton population and light--matter coherence to excitonic transport, we identify key mechanisms underlying disorder-induced transport suppression. In particular, our analytical models reveal that bright--dark scattering and light--matter decoherence exhibit resonant suppression when the disorder persistence time approaches integer multiples of the Rabi period. Numerical simulations corroborate these predictions, demonstrating enhanced preservation of bright population, light--matter coherence, and ballistic transport velocity at these resonances. Our findings reveal how the interplay between dynamical disorder fluctuations and coherent light--matter oscillations can be exploited to control excitonic transport and establish disorder persistence time as a strategy to modulate ballistic propagation in polaritonic systems.",
+      "submitted": "2026-12-14T22:23:09Z",
+      "updated": "2026-12-14T22:23:09Z",
+      "categories": [
+        "physics.chem-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23389v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.23389",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Transport / diffusion",
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Exciton polaritons"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "numerical simulations"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Transport / diffusion": [
+            "exciton transport"
+          ],
+          "Light-matter strong coupling": [
+            "exciton-polariton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.23377",
+      "version": "v1",
+      "versioned_id": "2612.23377v1",
+      "title": "Two-dimensional coherent spectroscopy of semiconductor Rydberg excitons",
+      "authors": [
+        "Mariam Harati",
+        "Lukas Fiene",
+        "Marc Aßmann",
+        "Julian Heckötter",
+        "Ned Wheaton",
+        "Meera M. Parish",
+        "Jesper Levinsen"
+      ],
+      "abstract": "The strong mutual interactions between Rydberg excitons in semiconductors can give rise to pronounced coherent many-body phenomena. Here, we investigate coherent couplings between $P$-envelope Rydberg excitons in Cu$_2$O using two-dimensional coherent spectroscopy. The experimental spectra reveal pronounced off-diagonal peaks between $P$ exciton states of adjacent principal quantum numbers. Our theoretical model accounting solely for coherent exciton-exciton interactions reproduces the main spectral features, while deviations point toward additional inelastic scattering processes. We determine the homogeneous linewidths and corresponding optical coherence times and quantify the inhomogeneous broadening. Our results demonstrate that multidimensional coherent spectroscopy provides access to coherent many-body physics in semiconductor Rydberg systems with a rich excitonic level structure.",
+      "submitted": "2026-12-14T22:10:47Z",
+      "updated": "2026-12-14T22:10:47Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23377v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.23377",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Linewidth / dephasing",
+        "Coherence",
+        "Many-exciton interactions"
+      ],
+      "applications": [],
+      "methods": [
+        "Coherent / THz spectroscopy",
+        "Linewidth / fine structure"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "linewidth",
+        "two-dimensional coherent spectroscopy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using",
+          "theoretical model"
+        ],
+        "experimental_methods": {
+          "Coherent / THz spectroscopy": [
+            "two-dimensional coherent spectroscopy"
+          ],
+          "Linewidth / fine structure": [
+            "linewidth"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Linewidth / dephasing": [
+            "linewidth",
+            "homogeneous broadening"
+          ],
+          "Coherence": [
+            "coherent exciton",
+            "coherence time"
+          ],
+          "Many-exciton interactions": [
+            "exciton-exciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.08789",
+      "version": "v3",
+      "versioned_id": "2612.08789v3",
+      "title": "Vanadium Shapes Crystal Morphology, Disorder, and Excitons in Layered MoS$_2$",
+      "authors": [
+        "Diego Delfino",
+        "Ankit Kumar Yadav",
+        "Jonathan S. Austin",
+        "Pardis Adams",
+        "Natalie Wende",
+        "Michel Calame",
+        "Ivan Shorubalko",
+        "Chun Zhou",
+        "Hannu-Pekka Komsa",
+        "Martina Cihova",
+        "Mohammad Bagheri",
+        "Ambesh Dixit",
+        "Mirjana Dimitrievska"
+      ],
+      "abstract": "Chemical modification of two-dimensional semiconductors offers a promising route to tailor their physical properties, yet its influence on crystal growth and the accompanying structural and electronic disorder remains poorly understood. Here, we show that increasing V incorporation in MoS$_2$ is followed by a morphological evolution from triangular to tricorn and six-armed star-shaped flakes. Combining Raman spectroscopy with density functional theory calculations, we observe a redistribution of phonon states involving both the metal and sulfur sublattices, followed by enhanced disorder-related scattering and the emergence of in-plane anisotropy. These structural modifications lead to strong quenching of excitonic emission and increasing energetic disorder, in agreement with a broader distribution of localized electronic states. Spatially resolved Raman spectroscopy and Kelvin probe force microscopy show directional variations in lattice dynamics and surface potential that correlate with topographic inhomogeneities observed by atomic force microscopy, suggesting preferential V incorporation along specific growth directions. This has a direct impact on electrical transport properties with a reduction in conductance despite an increasingly pronounced acceptor-like gate response, showcasing the interplay between chemical doping and disorder. This highlights the importance of controlling not only the concentration but also the spatial distribution of incorporated elements when engineering the optoelectronic properties of two-dimensional semiconductors.",
+      "submitted": "2026-12-05T11:17:00Z",
+      "updated": "2026-12-14T16:30:15Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.08789v3",
+      "arxiv_url": "https://arxiv.org/abs/2612.08789",
+      "study_type": "Experimental",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Raman spectroscopy",
+        "DFT"
+      ],
+      "matched_keywords": [
+        "density functional theory",
+        "exciton",
+        "excitonic",
+        "raman spectroscopy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe"
+        ],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Raman spectroscopy": [
+            "raman spectroscopy"
+          ]
+        },
+        "computational_methods": {
+          "DFT": [
+            "density functional theory"
+          ]
+        },
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "arxiv_id": "2612.22445",
+      "version": "v1",
+      "versioned_id": "2612.22445v1",
+      "title": "Localization of exciton-polaritons in topological honeycomb lattices with disorder",
+      "authors": [
+        "Maximilian Nürmberger",
+        "Xuekai Ma",
+        "Yaroslav V. Kartashov",
+        "Stefan Schumacher"
+      ],
+      "abstract": "Anderson localization has been widely studied in topologically trivial optical systems but is less understood in systems with nontrivial topology. Here, we numerically investigate disorder-induced localization and edge transport of exciton-polaritons in topological honeycomb lattices in the presence of Zeeman splitting and spin-orbit coupling. Random variations in lattice potential depths reduce the spatial extension of eigenstates and progressively obscure the spectral separation of edge states. Rashba-Dresselhaus spin-orbit coupling alone leaves the localization behavior unchanged, whereas its combination with TE-TM splitting enhances confinement in the parameter range studied. Time-dependent simulations show directional edge propagation at weaker disorder and its suppression at stronger disorder, which is accompanied by the reduction of the forbidden energy gap in the spectrum of our finite system. These results characterize a crossover from extended unidirectional edge modes to disorder-dominated localized states in finite polariton lattices.",
+      "submitted": "2026-12-14T15:13:46Z",
+      "updated": "2026-12-14T15:13:46Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.other"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.22445v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.22445",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "g-factor / Zeeman splitting",
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Exciton polaritons"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "simulations show",
+          "numerically investigate"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "g-factor / Zeeman splitting": [
+            "zeeman splitting"
+          ],
+          "Light-matter strong coupling": [
+            "exciton-polariton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.21984",
       "version": "v1",
@@ -526,7 +1039,9 @@
       "updated": "2026-12-11T19:50:43Z",
       "categories": [
         "physics.chem-ph",
-        "physics.atom-ph"
+        "cond-mat.str-el",
+        "physics.atom-ph",
+        "quant-ph"
       ],
       "pdf_url": "https://arxiv.org/pdf/2612.19320v1",
       "arxiv_url": "https://arxiv.org/abs/2612.19320",
@@ -1140,79 +1655,6 @@
       },
       "versions_seen": [
         "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.08789",
-      "version": "v2",
-      "versioned_id": "2612.08789v2",
-      "title": "Vanadium Shapes Crystal Morphology, Disorder, and Excitons in Layered MoS$_2$",
-      "authors": [
-        "Diego Delfino",
-        "Ankit Kumar Yadav",
-        "Jonathan S. Austin",
-        "Pardis Adams",
-        "Natalie Wende",
-        "Michel Calame",
-        "Ivan Shorubalko",
-        "Chun Zhou",
-        "Hannu-Pekka Komsa",
-        "Martina Cihova",
-        "Mohammad Bagheri",
-        "Ambesh Dixit",
-        "Mirjana Dimitrievska"
-      ],
-      "abstract": "Chemical modification of two-dimensional semiconductors offers a promising route to tailor their physical properties, yet its influence on crystal growth and the accompanying structural and electronic disorder remains poorly understood. Here, we show that increasing V incorporation in MoS$_2$ is followed by a morphological evolution from triangular to tricorn and six-armed star-shaped flakes. Combining Raman spectroscopy with density functional theory calculations, we obsreve a redistribution of phonon states involving both the metal and sulfur sublattices, followed by enhanced disorder-related scattering and the emergence of in-plane anisotropy. These structural modifications lead to strong quenching of excitonic emission and increasing energetic disorder, in agrement with a broader distribution of localized electronic states. Spatially resolved Raman spectroscopy and Kelvin probe force microscopy show directional variations in lattice dynamics and surface potential that correlate with topographic inhomogeneities, suggesting preferential V incorporation along crystallographic directions during growth. This has a direct impact on electrical transport properties with a reduction in conductance despite an increasingly pronounced acceptor-like gate response, showcasing the interplay between chemical doping and disorder. This highlights the importance of controlling not only the concentration but also the spatial distribution of incorporated elements when engineering the optoelectronic properties of two-dimensional semiconductors.",
-      "submitted": "2026-12-05T11:17:00Z",
-      "updated": "2026-12-08T18:35:17Z",
-      "categories": [
-        "cond-mat.mtrl-sci"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.08789v2",
-      "arxiv_url": "https://arxiv.org/abs/2612.08789",
-      "study_type": "Unclassified",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [],
-      "material_families": [],
-      "exciton_properties": [],
-      "applications": [],
-      "methods": [
-        "Raman spectroscopy",
-        "DFT"
-      ],
-      "matched_keywords": [
-        "density functional theory",
-        "exciton",
-        "excitonic",
-        "raman spectroscopy"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [],
-        "computational_actions": [],
-        "experimental_methods": {
-          "Raman spectroscopy": [
-            "raman spectroscopy"
-          ]
-        },
-        "computational_methods": {
-          "DFT": [
-            "density functional theory"
-          ]
-        },
-        "materials": {},
-        "properties": {},
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1",
-        "v2"
       ]
     },
     {
@@ -37405,11 +37847,20 @@
       "new": 10,
       "updated": 1,
       "total": 488
+    },
+    {
+      "scanned_at": "2026-12-16T04:30:36.885724+00:00",
+      "since": "2026-12-02",
+      "fetched": 40,
+      "classified": 40,
+      "new": 6,
+      "updated": 1,
+      "total": 494
     }
   ],
   "counts": {
-    "total": 488,
-    "new_this_scan": 10,
+    "total": 494,
+    "new_this_scan": 6,
     "updated_this_scan": 1
   }
 }
