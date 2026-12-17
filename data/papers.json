@@ -1,7 +1,385 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-16T04:30:36.885724+00:00",
+  "last_scan": "2026-12-17T10:27:08.411440+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.26429",
+      "version": "v1",
+      "versioned_id": "2612.26429v1",
+      "title": "Magnetic injection and Coulomb ballistic photocurrents from excitons in a proximitized MoS$_2$ monolayer",
+      "authors": [
+        "Yusuf Wicaksono",
+        "Toshikaze Kariyado"
+      ],
+      "abstract": "When time-reversal symmetry is broken, linearly polarized light drives an injection current: a dc photocurrent that grows with the carrier relaxation time $τ$ and reverses with the magnetization $\\mathbf{m}$. We develop a many-body theory of such $τ$-proportional photocurrents at the level of the Bethe-Salpeter equation and apply it to monolayer MoS$_2$ whose bottom sulfur layer is exchange-coupled to a ferromagnet. An exact time-reversal identity separates, within one calculation, the magnetic injection current (odd in $\\mathbf{m}$) from a Coulomb ballistic current (even in $\\mathbf{m}$) that arises from the electron-hole interaction. An isolated bound exciton carries no in-plane injection current, and at the bright A exciton the injection current is about $10^{-3}$ of its band-nesting peak: the current comes from continuum states, including the band-nesting exciton resonance, which the electron-hole interaction shifts down by 0.3-0.8 eV without enhancing it by large factors. For in-plane $\\mathbf{m}$, which breaks the threefold symmetry within each valley, unpolarized light drives an in-plane current perpendicular to $\\mathbf{m}$ that exceeds the residual shift and ballistic currents by factors of 44-62 and 7-32 and remains dominant from suspended to hBN-encapsulated MoS$_2$. An exchange field calibrated to first-principles calculations for MoS$_2$/CrBr$_3$ gives peak currents within about a factor of two of the model and keeps the injection current dominant. For out-of-plane $\\mathbf{m}$ the exchange field converts the pure valley current driven by linear light into a charge current, which flows perpendicular to the shift current for every linear polarization. Both signatures can be isolated by reversing $\\mathbf{m}$.",
+      "submitted": "2026-12-16T11:55:56Z",
+      "updated": "2026-12-16T11:55:56Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26429v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.26429",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "hBN"
+      ],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "DFT",
+        "Bethe–Salpeter equation"
+      ],
+      "matched_keywords": [
+        "bethe-salpeter",
+        "exciton",
+        "first-principles"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "first-principles calculations"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "first-principles"
+          ],
+          "Bethe–Salpeter equation": [
+            "bethe-salpeter"
+          ]
+        },
+        "materials": {
+          "hBN": [
+            "hbn"
+          ],
+          "Other 2D / van der Waals materials": [
+            "monolayer",
+            "hbn"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.26216",
+      "version": "v1",
+      "versioned_id": "2612.26216v1",
+      "title": "Epitaxial heterostructures combining 2D and 3D chalcogenides",
+      "authors": [
+        "A. K. Szczerba",
+        "B. Tronowicz",
+        "J. Kucharek",
+        "R. Bożek",
+        "T. Taniguchi",
+        "K. Watanabe",
+        "W. Pacuski"
+      ],
+      "abstract": "The rapid development of two-dimensional materials and their heterostructures so far has progressed almost separately from the fabrication of three-dimensional heterostructures, such as those built from III-V or II-VI semiconductors. Combining both 2D and 3D materials into a single heterostructure, which utilizes the properties of both dimensionalities, may open a new interesting field for future applications. Therefore, the thorough investigation of junctions between these materials is necessary for a proper design of possible devices. Here, we use a 2D hexagonal boron nitride substrate to grow the 2D transition metal dichalcogenide MoSe$_2$ by molecular beam epitaxy, on which we subsequently grow 3D chalcogenides (ZnSe and MgSe). We perform atomic force microscopy measurements to reveal the structure of the cap and Raman spectroscopy to verify the strain on the 2D/3D junction. Using low-temperature photoluminescence, we observe changes of the emission from MoSe$_2$ induced by the cap. Specifically, emission of MoSe$_2$ capped with ZnSe is quenched, which can be mitigated by inserting MgSe between the layers. Moreover, excitons in capped MoSe$_2$ undergo energy shifts and split into up to two additional lines. Despite exciton quenching, MoSe$_2$ remains undamaged under the ZnSe cover, which is evidenced by the recovery of its emission after removing ZnSe at 800 degrees under selenium flux. Therefore, a ZnSe cap can be utilized to protect the MoSe$_2$ monolayer from oxidation.",
+      "submitted": "2026-12-16T09:34:26Z",
+      "updated": "2026-12-16T09:34:26Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26216v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.26216",
+      "study_type": "Experimental",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "hBN",
+        "transition-metal dichalcogenides",
+        "2D materials"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Photoluminescence",
+        "Raman spectroscopy"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "photoluminescence",
+        "raman spectroscopy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe",
+          "we use",
+          "we perform"
+        ],
+        "computational_actions": [
+          "we perform",
+          "we use",
+          "using"
+        ],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ],
+          "Raman spectroscopy": [
+            "raman spectroscopy"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "hBN": [
+            "hexagonal boron nitride"
+          ],
+          "transition-metal dichalcogenides": [
+            "transition metal dichalcogenide"
+          ],
+          "2D materials": [
+            "two-dimensional material"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition metal dichalcogenide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "two-dimensional material",
+            "monolayer",
+            "hexagonal boron nitride"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.26076",
+      "version": "v1",
+      "versioned_id": "2612.26076v1",
+      "title": "First-principles investigation of exciton binding energies, photovoltaic performance, and band alignment of nitride perovskites",
+      "authors": [
+        "Xian Zi",
+        "Gang Tang",
+        "Jiawang Hong"
+      ],
+      "abstract": "Polar nitride perovskites have attracted increasing interest as potential lead-free photovoltaic absorbers. We use first-principles calculations to assess exciton binding, photovoltaic efficiency, and band alignment in eight polar nitride perovskites as candidate lead-free absorbers. The Wannier-Mott model yields exciton binding energies of 5.81-61.42 meV with electronic screening alone and 0.03-1.99 meV with static screening that includes the ionic contribution. All eight compounds exhibit strong calculated optical absorption. CeTaN3 combines a dipole-allowed direct band gap of 1.14 eV with the highest calculated spectroscopic limited maximum efficiency (SLME), 32.7% at an absorber thickness of 1 um. Among the seven indirect-gap compounds, CeNbN3 has the highest SLME (26.6% at the same thickness), consistent with the small separation between its fundamental gap and lowest dipole-allowed direct transition. Optical transition energies distinguish candidates with similar fundamental gaps, while band alignment helps assess compatibility with charge transport layers.",
+      "submitted": "2026-12-16T07:46:20Z",
+      "updated": "2026-12-16T07:46:20Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26076v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.26076",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "perovskites"
+      ],
+      "material_families": [
+        "Perovskites / halide semiconductors"
+      ],
+      "exciton_properties": [
+        "Binding energy"
+      ],
+      "applications": [
+        "Photovoltaics"
+      ],
+      "methods": [
+        "DFT"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "first-principles"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we use"
+        ],
+        "computational_actions": [
+          "we use",
+          "first-principles calculations"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "first-principles"
+          ]
+        },
+        "materials": {
+          "perovskites": [
+            "perovskite"
+          ],
+          "Perovskites / halide semiconductors": [
+            "perovskite"
+          ]
+        },
+        "properties": {
+          "Binding energy": [
+            "binding energies"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.25363",
+      "version": "v1",
+      "versioned_id": "2612.25363v1",
+      "title": "Collision-Limited Exciton Coherence in Germanium",
+      "authors": [
+        "M. Wajs",
+        "S. J. Michel",
+        "R. R. Sumathi",
+        "P. C. Palleti",
+        "O. Moutanabbir",
+        "S. Francoeur"
+      ],
+      "abstract": "The coherence time $T_2$ of excitonic transitions, free or bound to impurities, is a key figure of merit for germanium-based optical quantum technologies. Bound excitons, for instance, are candidates for single-photon sources and spin-photon interfaces. We identify what limits this coherence for free excitons in high-purity Ge. We extract the Lorentzian width $Γ_L$ of the phonon-assisted free-exciton photoluminescence lines, using a lineshape model that accounts for thermal, instrumental, density-of-states and fine-structure contributions, and obtain $T_2$ from $2\\hbar/Γ_L$. Because $Γ_L$ is directly proportional to the density of the colliding particles, its dependence on excitation power $P_{las}$ discriminates between collisions with excitons and free carriers. At low temperature, $Γ_L \\propto P_{las.}^{0.53\\pm0.01}$ over nearly three decades, tracking the free carrier density rather than the exciton density. The photoluminescence intensity scales as $I_{\\mathrm{PL}} \\propto Γ_L^β$, with $β=1.9\\pm 0.1$, even in strongly nonlinear excitation regimes, while exciton-exciton collisions would give $β=1$. Between 5 and 30~K, $Γ_L$ increases with an effective activation energy of $(3.4\\pm0.3)$~meV, consistent with thermal dissociation of excitons into free carriers. Over the explored excitation range, $T_2$ decreases from 3.8~ps to about 0.1~ps. Because above-gap excitation inevitably creates long-lived free carriers, similar limitations should apply to other indirect-gap semiconductors, and resonant or quasi-resonant excitation will be required to preserve coherence.",
+      "submitted": "2026-12-15T19:13:49Z",
+      "updated": "2026-12-15T19:13:49Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.25363v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.25363",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Coherence",
+        "Exciton-phonon coupling",
+        "Many-exciton interactions"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Coherence": [
+            "exciton coherence",
+            "coherence time"
+          ],
+          "Exciton-phonon coupling": [
+            "phonon-assisted"
+          ],
+          "Many-exciton interactions": [
+            "exciton-exciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.25289",
+      "version": "v1",
+      "versioned_id": "2612.25289v1",
+      "title": "Intrinsic fractional Josephson effect",
+      "authors": [
+        "Taige Wang",
+        "Da-Chuan Lu",
+        "Ashvin Vishwanath"
+      ],
+      "abstract": "The Josephson effect probes coherent charge-$2e$ Cooper-pair transfer between superconductors. In a fractional Josephson effect, individual current-phase branches have periodicity greater than $2π$. However, such periodicity need not imply bulk charge fractionalization, as illustrated by $4π$-periodic Majorana zero-mode junctions. Conversely, we show here that bulk fractionalization alone does not guarantee a protected fractional response. Focusing on Corbino junctions, where localized zero modes are absent, we establish a general criterion for an intrinsic, protected fractional Josephson effect: the insulating barrier must host a fractionally charged anyon with bosonic self-statistics that condenses at both contacts. Boundary condensation exponentially suppresses avoided crossings between branches. Unlike in Majorana junctions, this topological response is also resistant to quasiparticle poisoning. We illustrate why this condensation requirement is essential through an exact solution of the bosonic $ν=1/2$ Laughlin junction, where semionic statistics prevent boundary condensation and leave unprotected finite-size branch splittings. Our criterion likewise rules out a protected fractional Josephson effect in the $ν= 1/3$ Laughlin state, while permitting a $6π$-periodic response in the chiral $ν= 4/9$ Jain state. Particularly promising for experiments is a $6π$ excitonic Josephson effect in $ν= 1/3 + 2/3$ quantum Hall bilayers contacted by exciton condensates rather than superconductors. An open Hall-bar geometry enhances the Josephson coupling while preserving this protection and enabling microwave detection with existing experimental capabilities.",
+      "submitted": "2026-12-15T19:00:00Z",
+      "updated": "2026-12-15T19:00:00Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.25289v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.25289",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.24827",
       "version": "v1",
@@ -37856,11 +38234,20 @@
       "new": 6,
       "updated": 1,
       "total": 494
+    },
+    {
+      "scanned_at": "2026-12-17T10:27:08.411440+00:00",
+      "since": "2026-12-03",
+      "fetched": 43,
+      "classified": 43,
+      "new": 5,
+      "updated": 0,
+      "total": 499
     }
   ],
   "counts": {
-    "total": 494,
-    "new_this_scan": 6,
-    "updated_this_scan": 1
+    "total": 499,
+    "new_this_scan": 5,
+    "updated_this_scan": 0
   }
 }
