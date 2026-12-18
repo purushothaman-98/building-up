@@ -1,7 +1,281 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-17T10:27:08.411440+00:00",
+  "last_scan": "2026-12-18T09:59:03.687977+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.29056",
+      "version": "v1",
+      "versioned_id": "2612.29056v1",
+      "title": "Electric and magnetic control of proximity coupling in WSe$_2$/CrI$_3$ heterostructures",
+      "authors": [
+        "Felix Hellenkamp",
+        "Yiheng Li",
+        "Lutz Waldecker",
+        "Wendong Wang",
+        "Natalie Kuhn",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Roman Gorbachev",
+        "Christoph Stampfer",
+        "Bernd Beschoten"
+      ],
+      "abstract": "Magnetic proximity coupling offers a powerful route for tailoring the electronic and optical properties of two-dimensional semiconductors, yet strategies for controlling the underlying interlayer hybridization remain largely unexplored. Here, we show that the electric displacement field and internal magnetic order control valley-dependent and valley-independent exciton energy shifts in dual-gated monolayer WSe$_2$/trilayer CrI$_3$ heterostructures. Using helicity-resolved reflection-contrast spectroscopy and magnetic circular dichroism, we find that an out-of-plane electric displacement field enhances the neutral-exciton valley splitting by 50 %, from 2 to 3 meV, without changing the magnetic configuration of the CrI$_3$. Remarkably, magnetization reversal of the middle CrI$_3$ layer induces an electrically tunable, valley-independent exciton energy shift of up to 1.6 meV while the interfacial magnetization remains unchanged. The displacement-field-dependent exciton energies and valley-selective hole-filling signatures provide evidence for enhanced spin-selective valence-band hybridization, while a higher energy resonance attributed to a charge-transfer exciton resonance suggests increasing conduction-band hybridization at larger displacement fields. Comparing antiferromagnetic and ferromagnetic interlayer alignment, we find that the pronounced valence band hybridization develops at smaller displacement fields in the ferromagnetic configuration, suggesting that the internal magnetic order modifies the interlayer hybridization between WSe$_2$ and CrI$_3$. Our findings identify the electric displacement field and the internal magnetic order as distinct control parameters for magnetic proximity effects in van der Waals heterostructures.",
+      "submitted": "2026-12-17T16:18:22Z",
+      "updated": "2026-12-17T16:18:22Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.str-el"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.29056v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.29056",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "2D materials"
+      ],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "2D materials": [
+            "van der waals heterostructure"
+          ],
+          "Other 2D / van der Waals materials": [
+            "van der waals",
+            "monolayer"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.28770",
+      "version": "v1",
+      "versioned_id": "2612.28770v1",
+      "title": "Phonon-dressed polaritons in self-hybridized 2D lead-halide perovskite microcrystal cavities",
+      "authors": [
+        "Vincenzo Caligiuri",
+        "Lin-Han Li",
+        "Jin-Yang Lou",
+        "Martina Borreani",
+        "Alexander Schleusener",
+        "Sudhir K. Saini",
+        "Miao-Ling Lin",
+        "Ping-Heng Tan",
+        "Roman Krahne"
+      ],
+      "abstract": "Strong light-matter interaction in semiconductor cavities gives rise to polaritons, hybrid quasiparticles that combine photonic and excitonic character. The incorporation of lattice vibrations into these hybrid states offers exciting opportunities for engineering light-matter interactions. The formation of phonoritons, coherent hybrid excitations involving photons, excitons, and phonons, requires resonant coupling between polariton states mediated by phonons. Despite theoretical predictions and recent experimental demonstrations in engineered semiconductor microcavities, the emergence of phonoritonic states in self-hybridized, single-material semiconductor cavities remains an open challenge. We investigate polaritons in two-dimensional lead-halide perovskite microcrystals with nearly perfectly flat surfaces that form self-hybridized photonic cavities. We derive the dispersion of the complex refractive index based on oscillations measured in reflectance, and corroborate the appearance of an excitonic Reststrahlenband by scattering matrix method calculations. We find that the obtained dispersions fail to describe the resonances above the band edge observed in the reflectance, and develop a Jaynes-Cummings Hamiltonian model implementing phonon-dressed excitons that reproduces our experimental data. Focusing the Hamiltonian modeling on specific polaritonic branches provides detailed insights into the mixing of phonons, excitons and photons in the polaritonic states. For thin microcrystals, the cavity resonances approach the band edge exciton energy, and the polariton splitting becomes compatible with prominent phonon frequencies, which fulfils the requirement for phonoriton generation. We observe an ultimate mode splitting that we model with phonon-dressed polaritons, which represents the first observation of phonoritons in a single material cavity system.",
+      "submitted": "2026-12-17T14:21:34Z",
+      "updated": "2026-12-17T14:21:34Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.28770v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.28770",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "perovskites"
+      ],
+      "material_families": [
+        "Perovskites / halide semiconductors"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Absorption / reflectance"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "polariton",
+        "reflectance"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe"
+        ],
+        "computational_actions": [
+          "using",
+          "we model"
+        ],
+        "experimental_methods": {
+          "Absorption / reflectance": [
+            "reflectance"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "perovskites": [
+            "perovskite"
+          ],
+          "Perovskites / halide semiconductors": [
+            "perovskite"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.28328",
+      "version": "v1",
+      "versioned_id": "2612.28328v1",
+      "title": "Universal indirect few-exciton bound states",
+      "authors": [
+        "Julian Führer",
+        "Hans-Werner Hammer",
+        "Dam Thanh Son"
+      ],
+      "abstract": "Indirect biexcitons in two-dimensional electron-hole bilayers are known to unbind above a critical interlayer separation d_c. We point out that just below d_c the biexciton is a universal exponentially shallow two-dimensional halo state. This implies the existence of polyexciton states with universal properties. Solving the generalized Skorniakov-Ter-Martirosian equation for excitons carrying electron and hole spin indices, with resonant singlet-singlet pair interactions, we show that the leading-order theory has exactly one triexciton bound state. Its binding energy is B_3=1.2256847162(1) B_2, where B_N denotes the total binding relative to N free excitons. In this scenario, this leading-order state exists near threshold for any fixed positive electron-hole mass ratio, and its dissociation threshold coincides with d_c. A renormalization-group-improved mean-field argument predicts self-bound polyexcitons for 1 << N << N_crit, with B_{N+1}/B_N -> 1.711 and characteristic radii satisfying R_{N+1}/R_N -> 0.765. The upper particle-number scale N_crit grows inversely with d_c-d. We compare the universal scaling with explicit correlated-Gaussian results for N=3-8. The energy sequence approaches the scaling limit and shows a pronounced even-odd pattern; its numerical and contact-limit uncertainties are assessed separately.",
+      "submitted": "2026-12-17T10:15:54Z",
+      "updated": "2026-12-17T10:15:54Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.quant-gas",
+        "nucl-th"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.28328v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.28328",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Many-exciton interactions"
+      ],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Many-exciton interactions": [
+            "biexciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.27593",
+      "version": "v1",
+      "versioned_id": "2612.27593v1",
+      "title": "A polaronic four-level route to thresholdless gain in colloidal quantum dots",
+      "authors": [
+        "Davide Zenatti",
+        "Priya Nagpal",
+        "Dmitry Dirin",
+        "Rui Tao",
+        "Maksym V. Kovalenko",
+        "Patanjali Kambhampati"
+      ],
+      "abstract": "A dilute population of excitons can amplify light if the unexcited quantum dots are transparent at the emission energy. Here we compare the onset and strength of optical gain in neutral CsPbBr$_3$ colloidal quantum dots. In CsPbBr$_3$, resonant excitation bleaches the band edge promptly, and gain on its red flank develops within 60 fs. We attribute the rapid emergence of gain to relaxation of the exciton and its surrounding lattice, which separates absorption from emission in a vibronic four-level cycle. The fitted transparency threshold is 0.045 excitons per dot in CsPbBr$_3$, compared with approximately one in CdSe-based dots, yet the peak effective stimulated-emission cross section reaches about 20% of the respective band-edge absorption cross section in both materials. A model constrained by the Einstein relations relates this threshold difference to the identity of the lower laser level and shows how absorption into biexcitons can limit gain even in a singly excited dot. These two spectral conditions identify where a low threshold can coexist with strong amplification.",
+      "submitted": "2026-12-16T22:18:15Z",
+      "updated": "2026-12-16T22:18:15Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.27593v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.27593",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "quantum dots"
+      ],
+      "material_families": [
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [
+        "Many-exciton interactions"
+      ],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot"
+          ]
+        },
+        "properties": {
+          "Many-exciton interactions": [
+            "biexciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.26429",
       "version": "v1",
@@ -38243,11 +38517,20 @@
       "new": 5,
       "updated": 0,
       "total": 499
+    },
+    {
+      "scanned_at": "2026-12-18T09:59:03.687977+00:00",
+      "since": "2026-12-04",
+      "fetched": 42,
+      "classified": 42,
+      "new": 4,
+      "updated": 0,
+      "total": 503
     }
   ],
   "counts": {
-    "total": 499,
-    "new_this_scan": 5,
+    "total": 503,
+    "new_this_scan": 4,
     "updated_this_scan": 0
   }
 }
