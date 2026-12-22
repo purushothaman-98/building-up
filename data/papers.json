@@ -1,7 +1,347 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-21T11:08:18.841285+00:00",
+  "last_scan": "2026-12-22T10:42:38.052240+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.33703",
+      "version": "v1",
+      "versioned_id": "2612.33703v1",
+      "title": "The compensation voltage of organic solar cells is a measure of transport resistance, not charge photogeneration",
+      "authors": [
+        "Carsten Deibel",
+        "Maria Saladina"
+      ],
+      "abstract": "The photocurrent of organic solar cells is usually determined as the difference between dark and illuminated current. When plotted against an effective voltage $V_{eff} = V_0 - V$, it is widely used to extract an exciton dissociation probability $η_{diss}$ and a charge collection probability $η_{col}$. The compensation voltage $V_0$, at which the dark and illuminated current-voltage curves cross, was introduced for single-layer polymer diodes as the bias that compensates the built-in field. However, for the ideal diode equation - and for any solar cell with voltage-independent generation and perfect charge extraction - the superposition principle holds: the two curves never cross, and the compensation voltage is infinite. A finite $V_0$ is therefore by itself a sign of a non-ideal device. Here, we show analytically that in a bulk-heterojunction solar cell $V_0$ is not a flat-band voltage, but is set by the transport resistance. We find that $V_0 - V_{oc}$ in units of $k_B T/e$ is a function of only the figure of merit $α$ and the recombination and transport ideality factors $n_{id}$ and $n_σ$, respectively, and approaches zero for large $α$. Our analytical model is validated with temperature- and light intensity-dependent current-voltage data of PM6:Y6, a blend with virtually barrierless charge photogeneration, between 100 and 300 K and between 0.1 and 1.4 suns. Our results demonstrate that $J_{photo}$ against $V_{eff}$ reports on the transport resistance, not on charge photogeneration.",
+      "submitted": "2026-12-20T22:33:49Z",
+      "updated": "2026-12-20T22:33:49Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.33703v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.33703",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [
+        "Photovoltaics"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.20773",
+      "version": "v2",
+      "versioned_id": "2612.20773v2",
+      "title": "Exact non-Markovian open-quantum-system description of the Mpemba effect on a driven-dissipative bosonic system",
+      "authors": [
+        "Zahra Jalali-Mola",
+        "Saeid Asgarnezhad-Zorgabad"
+      ],
+      "abstract": "The Mpemba effect~(ME), the faster thermalization of a state initially farther from equilibrium, is intrinsically an open-quantum-system problem whose dynamics can be strongly non-Markovian. Here, we formulate an exact, non-perturbative, and non-Markovian description of the ME for a driven bosonic exciton coupled to a thermal Lorentzian bath. We discover that strong system--bath coupling binds the exciton to the bath band edge, and that information backflow from the bath imprints its memory on the exciton. In contrast to the Markovian limit, where all states relax to the same steady state, this backaction moves the fixed point of the dynamics in time, while the bound state causes each initial state to relax toward its own steady state. For initial mixtures of the exciton vacuum and the single-exciton state, we show that the ME is absent both at zero temperature and in the Markovian limit, but emerges transiently through the interplay between bath memory and thermally populated band-edge modes, which we term memory-informed ME~(MIME). Furthermore, for initial states with different coherences, the strength and detuning of a driving pulse switch the MIME on and off, enabling all-optical control over anomalous quantum relaxation beyond perturbative regimes.",
+      "submitted": "2026-12-13T13:48:06Z",
+      "updated": "2026-12-19T20:48:02Z",
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.20773v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.20773",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2"
+      ]
+    },
+    {
+      "arxiv_id": "2612.32269",
+      "version": "v1",
+      "versioned_id": "2612.32269v1",
+      "title": "Temperature-dependent exciton binding energies of halide perovskites from first principles",
+      "authors": [
+        "Kostas Fykouras",
+        "Linn Leppert"
+      ],
+      "abstract": "How strongly electron-hole pairs, excitons, are bound in lead-halide perovskites, and how their binding energy changes with temperature, remains under debate: reported exciton binding energies span a wide range, and depending on how optical spectra are analyzed, experiments find them to increase, remain constant or decrease with temperature. First-principles calculations that include screening of excitons by polar phonons have so far relied on a single, harmonic reference structure, and therefore miss how the large anharmonic fluctuations of these soft materials and, in hybrid perovskites, the motion of the organic cations affect the electronic structure. Here, we compute the band gaps and exciton binding energies of CsPbBr$_3$ and MAPbBr$_3$ with many-body perturbation theory using the $GW$ and Bethe-Salpeter equation approaches on structures sampled from molecular dynamics with machine-learned force fields, including phonon-screening effects. Once finite-size effects are corrected, the calculated increase of the band gap with temperature agrees well with experiment. For the exciton binding energy, we disentangle three competing contributions: thermally increased carrier effective masses raise it slightly, phonon screening from a static lattice compensates this increase, whereas the screening by thermally occupied phonons leads to a decrease. The resulting binding energies and their temperature dependence fall within the broad range of experimental data and provide a physically grounded reference for its interpretation.",
+      "submitted": "2026-12-19T15:16:24Z",
+      "updated": "2026-12-19T15:16:24Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.32269v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.32269",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "perovskites"
+      ],
+      "material_families": [
+        "Perovskites / halide semiconductors"
+      ],
+      "exciton_properties": [
+        "Binding energy"
+      ],
+      "applications": [],
+      "methods": [
+        "DFT",
+        "Bethe–Salpeter equation",
+        "Exciton binding energy"
+      ],
+      "matched_keywords": [
+        "bethe-salpeter",
+        "exciton",
+        "exciton binding energy",
+        "first principles",
+        "first-principles"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "we compute",
+          "using",
+          "first-principles calculations"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "first-principles",
+            "first principles"
+          ],
+          "Bethe–Salpeter equation": [
+            "bethe-salpeter"
+          ],
+          "Exciton binding energy": [
+            "exciton binding energy"
+          ]
+        },
+        "materials": {
+          "perovskites": [
+            "perovskite"
+          ],
+          "Perovskites / halide semiconductors": [
+            "perovskite"
+          ]
+        },
+        "properties": {
+          "Binding energy": [
+            "exciton binding energy",
+            "binding energies"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.31720",
+      "version": "v1",
+      "versioned_id": "2612.31720v1",
+      "title": "Optical excitations in twisted bilayer MoTe$_2$: from exciton-polarons in Chern bands to topological excitons",
+      "authors": [
+        "Zheng Liu",
+        "Haydn S. Adlong",
+        "Olivier Huber",
+        "Kilian Kuhlbrodt",
+        "Ning Mao",
+        "Yang Zhang",
+        "Arthur Christianen",
+        "Ataç İmamoğlu"
+      ],
+      "abstract": "The discovery of fractional Chern insulators in twisted bilayer MoTe$_2$ (tMoTe$_2$) established this material system as a unique platform for exploring the interplay between topology and strong correlations. Although excitonic excitations have been used to identify correlated states in tMoTe$_2$, the striking features of optical resonances as a function of displacement field and filling factor were previously not identified. Here, we develop a theoretical framework that accounts for the complex optical excitation spectrum of tMoTe$_2$, by solving the interacting two-body problem in the electron and hole moiré bands. We find that the hybridization between intralayer and interlayer excitons is key to explaining the displacement-field dependence of the exciton resonances at charge neutrality. Using the Chevy ansatz to describe the dressing of excitons by particle-hole excitations out of the integer Chern insulator state, we obtain qualitative agreement with the experimentally observed exciton-polaron spectra. Moreover, we predict that the application of a displacement field that tunes the interlayer exciton into resonance with the intralayer exciton leads to the formation of topological exciton bands. Our calculations show that the lowest exciton band at a twist angle $θ\\approx 3.0^\\circ$ exhibits a bandwidth less than 1 meV and a smooth Berry curvature distribution throughout the moiré Brillouin zone. Our findings suggest that tMoTe$_2$ is also an ideal platform for exploring correlated excitonic states such as bosonic fractional Chern insulators.",
+      "submitted": "2026-12-18T22:32:16Z",
+      "updated": "2026-12-18T22:32:16Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.31720v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.31720",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "g-factor / Zeeman splitting"
+      ],
+      "applications": [],
+      "methods": [
+        "Exciton g-factor"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "g factor"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "experimentally"
+        ],
+        "computational_actions": [
+          "using",
+          "calculations show",
+          "we develop a theoretical framework"
+        ],
+        "experimental_methods": {
+          "Exciton g-factor": [
+            "g factor"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "g-factor / Zeeman splitting": [
+            "g factor"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.31626",
+      "version": "v1",
+      "versioned_id": "2612.31626v1",
+      "title": "Antiferromagnetic skyrmions trap interlayer excitons at commensurate van der Waals interfaces",
+      "authors": [
+        "Selcuk Sözeri",
+        "Karim Rezouali",
+        "Samir Lounis"
+      ],
+      "abstract": "Antiferromagnetic (AFM) skyrmions produce no stray field and carry no net topological charge, which makes them attractive for data storage but difficult to detect. We show that they can trap interlayer excitons in an adjacent transition-metal dichalcogenide (TMD) heterobilayer, provided that the magnetic and semiconductor lattices are commensurate. At an incommensurate interface the two sublattices compensate each other, and the exciton is bound by only about 15\\,$μ$eV. At a commensurate interface, such as a $\\sqrt3\\times\\sqrt3$ registry, the staggered exchange field couples the $K$ and $K'$ valleys of the semiconductor directly. The skyrmion wall then becomes a ring-shaped trap, about 1\\,meV deep for a valley mixing of a few meV, as expected from proximity exchange. The trapped excitons carry a fingerprint of the skyrmion. Because the valley mixing transfers one unit of angular momentum between $K$ and $K'$, their angular momentum is half-integer and their levels form symmetry-protected doublets. In absorption with light carrying orbital angular momentum, the two circular polarizations then give mirror images of each other, which distinguishes a compensated skyrmion from a ferromagnetic one and from a trap of nonmagnetic origin. We translate these results into design rules for the heterostructure and the antiferromagnet: skyrmion radii of 10--30\\,nm, an effective lattice mismatch below 0.3\\%, and exciton linewidths of about 0.1\\,meV.",
+      "submitted": "2026-12-18T20:39:08Z",
+      "updated": "2026-12-18T20:39:08Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.31626v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.31626",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Linewidth / dephasing"
+      ],
+      "applications": [],
+      "methods": [
+        "Linewidth / fine structure"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "exciton linewidth",
+        "linewidth"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Linewidth / fine structure": [
+            "exciton linewidth",
+            "linewidth"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "transition-metal dichalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "van der waals",
+            "heterobilayer"
+          ]
+        },
+        "properties": {
+          "Linewidth / dephasing": [
+            "exciton linewidth",
+            "linewidth"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.31064",
       "version": "v1",
@@ -1501,56 +1841,6 @@
             "photoluminescence"
           ]
         },
-        "computational_methods": {},
-        "materials": {},
-        "properties": {},
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.20773",
-      "version": "v1",
-      "versioned_id": "2612.20773v1",
-      "title": "Exact non-Markovian open-quantum-system description of the Mpemba effect on a driven-dissipative bosonic system",
-      "authors": [
-        "Zahra Jalali-Mola",
-        "Saeid Asgarnezhad-Zorgabad"
-      ],
-      "abstract": "The Mpemba effect~(ME), the faster thermalization of a state initially farther from equilibrium, is intrinsically an open-quantum-system problem whose dynamics can be strongly non-Markovian. Here, we formulate an exact, non-perturbative, and non-Markovian description of the ME for a driven bosonic exciton coupled to a thermal Lorentzian bath. We discover that strong system--bath coupling binds the exciton to the bath band edge, and that information backflow from the bath imprints its memory on the exciton. In contrast to the Markovian limit, where all states relax to the same steady state, this backaction moves the fixed point of the dynamics in time, while the bound state causes each initial state to relax toward its own steady state. For initial mixtures of the exciton vacuum and the single-exciton state, we show that the ME is absent both at zero temperature and in the Markovian limit, but emerges through the interplay between bath memory and thermally populated band-edge modes, which we term memory-informed ME~(MIME). Furthermore, by tuning the driving-field strength and detuning, we observe controllable transitions between MIME and nonequilibrium dynamics, enabling all-optical control over anomalous quantum relaxation beyond perturbative regimes.",
-      "submitted": "2026-12-13T13:48:06Z",
-      "updated": "2026-12-13T13:48:06Z",
-      "categories": [
-        "quant-ph",
-        "physics.optics"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.20773v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.20773",
-      "study_type": "Unclassified",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [],
-      "material_families": [],
-      "exciton_properties": [],
-      "applications": [],
-      "methods": [],
-      "matched_keywords": [
-        "exciton"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [
-          "we observe"
-        ],
-        "computational_actions": [],
-        "experimental_methods": {},
         "computational_methods": {},
         "materials": {},
         "properties": {},
@@ -38624,11 +38914,20 @@
       "new": 1,
       "updated": 0,
       "total": 504
+    },
+    {
+      "scanned_at": "2026-12-22T10:42:38.052240+00:00",
+      "since": "2026-12-08",
+      "fetched": 34,
+      "classified": 34,
+      "new": 4,
+      "updated": 1,
+      "total": 508
     }
   ],
   "counts": {
-    "total": 504,
-    "new_this_scan": 1,
-    "updated_this_scan": 0
+    "total": 508,
+    "new_this_scan": 4,
+    "updated_this_scan": 1
   }
 }
