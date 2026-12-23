@@ -1,7 +1,397 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-22T10:42:38.052240+00:00",
+  "last_scan": "2026-12-23T10:47:18.700193+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.36805",
+      "version": "v1",
+      "versioned_id": "2612.36805v1",
+      "title": "Vacuum-Rabi-like mode splitting in molecular aggregate-doped polymer thin films on transparent substrates using single-channel coherent perfect absorption",
+      "authors": [
+        "Mayu Hasegawa",
+        "Kazuaki Nakata",
+        "Kyohei Yamashita",
+        "Takayoshi Kobayashi",
+        "Eiji Tokunaga"
+      ],
+      "abstract": "We observed vacuum-Rabi-like mode splitting in a 1230 nm thick polyvinylpyrrolidone (PVP) film containing J-aggregates of tetraphenylporphyrin tetrasulfonic acid (TPPS) on a transparent MgF$_2$ substrate. The single-channel coherent-perfect-absorption (SCCPA) resonance was attained using total internal reflection under near-grazing incidence. For s-polarized incident light, an energy splitting of about 160 meV was observed when the bare SCCPA mode was resonant with the J-aggregate excitonic transition around 492 nm. This splitting exceeds the linewidth-based strong-coupling threshold by a factor of approximately 2.1. The Lorentz-Fresnel model qualitatively reproduced the two-dip spectral structure, and calculations in which the film thickness was varied showed anticrossing of the split resonance dips. Together, these results support an interpretation of the observed splitting in terms of strong coupling between the SCCPA resonance mode and the J-aggregate exciton in a single-layer polymer film on a transparent substrate without metal mirrors or dielectric multilayers.",
+      "submitted": "2026-12-22T11:17:15Z",
+      "updated": "2026-12-22T11:17:15Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.36805v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.36805",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Organic / molecular materials"
+      ],
+      "exciton_properties": [
+        "Linewidth / dephasing"
+      ],
+      "applications": [
+        "Light–matter coupling"
+      ],
+      "methods": [
+        "Linewidth / fine structure"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "linewidth"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe",
+          "we observed"
+        ],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Linewidth / fine structure": [
+            "linewidth"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "Organic / molecular materials": [
+            "molecular aggregate",
+            "j-aggregate"
+          ]
+        },
+        "properties": {
+          "Linewidth / dephasing": [
+            "linewidth"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.36732",
+      "version": "v1",
+      "versioned_id": "2612.36732v1",
+      "title": "Electrostatic limits of label-free optical biosensing with interlayer excitons in van der Waals heterobilayers",
+      "authors": [
+        "Moses O. Alhassan",
+        "Ilemona S. Omeje"
+      ],
+      "abstract": "Interlayer excitons in transition-metal dichalcogenide heterobilayers carry a permanent out-of-plane dipole, which makes their emission energy sensitive to electric fields. In principle, this sensitivity allows label-free optical biosensing, in which analyte binding is read as a shift of the photoluminescence (PL) peak. Here we quantify how large such shifts can be. We combine a Wannier-exciton model in a finite-thickness multilayer dielectric with Poisson-Boltzmann electrostatics of the sensing interface, and benchmark it against published measurements of exciton binding energies, interlayer 1s-2p transitions, environment-induced PL shifts, and the Stark slope and single-electron response of moiré-trapped excitons. Two transduction routes are considered, namely a Stark shift from bound charge and dielectric screening by the analyte layer. In physiological buffer, a bound charge of $10^{12}$ e/cm$^2$ shifts the PL peak by only 0.03-0.05 meV, because counter-ions screen the field; without a back gate the shift vanishes. Dielectric changes behind a 1 nm linker give less than 1 meV, because band-gap and binding-energy changes nearly cancel. Measurable ensemble signals (11-16 meV) require dry readout with a gated device. In contrast, a single moiré-trapped exciton under 1-2 nm of hBN shifts by 7-16 meV per elementary charge bound above it, well above the predicted spectral jitter, which enables single-molecule detection at cryogenic temperature. We derive design rules, including a signal-to-jitter ratio $1/\\sqrt{n_f A_{\\rm eff}}$, that map where interlayer-exciton sensing can and cannot work.",
+      "submitted": "2026-12-22T10:32:58Z",
+      "updated": "2026-12-22T10:32:58Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.36732v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.36732",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [
+        "hBN",
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Binding energy"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "hBN": [
+            "hbn"
+          ],
+          "transition-metal dichalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "van der waals",
+            "heterobilayer",
+            "hbn"
+          ]
+        },
+        "properties": {
+          "Binding energy": [
+            "binding energies"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.36637",
+      "version": "v1",
+      "versioned_id": "2612.36637v1",
+      "title": "Spatially Resolved Electroluminescence of Localized Excitonic States in a MoSe2/WSe2 Moiré Heterostructure",
+      "authors": [
+        "Thinh N. Tran",
+        "Atif Ghafoor",
+        "Yitao Sun",
+        "Anouar Moustaj",
+        "Takashi Taniguchi",
+        "Kenji Watanabe",
+        "Jose L. Lado",
+        "Shawulienu Kezilebieke"
+      ],
+      "abstract": "Moiré superlattices in twisted two-dimensional semiconductors provide a platform for engineering excitonic states through spatially modulated potentials. However, the relationship between moiré structure and local excitonic emission remains poorly understood because conventional optical spectroscopy averages over many moiré unit cells. Here, we investigate localized excitonic emission in a molybdenum diselenide (MoSe$_2$)/tungsten diselenide (WSe$_2$) heterostructure using scanning tunneling microscope-induced electroluminescence (STM-EL), combining atomic-scale structural characterization with spatially resolved photon spectroscopy. We observe a pronounced contrast between structurally ordered and distorted regions: despite a well-resolved moiré superlattice, flat regions exhibit no detectable emission, whereas nanoscale protrusions (nanobubbles) show distinct excitonic emission features with spatially varying energies and intensities. Tight-binding calculations suggest that structural distortions can enhance excitonic emission by relaxing momentum constraints on the coupling between interlayer excitons and the STM tip near field. These findings highlight the importance of local structural distortions in governing excitonic emission in moiré heterostructures and establish STM-EL as a powerful approach for investigating excitonic phenomena with nanoscale spatial resolution.",
+      "submitted": "2026-12-22T09:34:30Z",
+      "updated": "2026-12-22T09:34:30Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.36637v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.36637",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "MoSe2",
+        "WSe2"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Model Hamiltonian"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "tight-binding"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe"
+        ],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {
+          "Model Hamiltonian": [
+            "tight-binding"
+          ]
+        },
+        "materials": {
+          "MoSe2": [
+            "mose2",
+            "molybdenum diselenide"
+          ],
+          "WSe2": [
+            "wse2",
+            "tungsten diselenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "mose2",
+            "wse2",
+            "molybdenum diselenide",
+            "tungsten diselenide"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.36510",
+      "version": "v1",
+      "versioned_id": "2612.36510v1",
+      "title": "Binarized optical memory on a dyad of polarized non-equilibrium exciton-polariton condensates",
+      "authors": [
+        "A. N. Osipov",
+        "I. Yu. Chestnov",
+        "A. Kudlis",
+        "P. G. Lagoudakis",
+        "I. G. Savenko",
+        "I. A. Shelykh",
+        "A. V. Yulin"
+      ],
+      "abstract": "Exciton-polaritons in semiconductor microcavities offer a versatile platform for optical computing. Here, we extend the analysis of interacting polarized polariton condensates to the highly non-equilibrium regime, where the coupling between spatially separated condensate droplets is governed by synchronization. The TE-TM splitting pins the linear polarization either perpendicular or parallel to the line connecting the droplets. In the non-equilibrium case, bistability between these two polarization states persists over a wide range of coupling conditions. We propose an all-optical binary memory in which nonresonant control pulses switch between two states with orthogonal linear polarizations, enabling direct optical readout.",
+      "submitted": "2026-12-22T08:08:36Z",
+      "updated": "2026-12-22T08:08:36Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.36510v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.36510",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Exciton polaritons"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Light-matter strong coupling": [
+            "exciton-polariton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.35763",
+      "version": "v1",
+      "versioned_id": "2612.35763v1",
+      "title": "Quantum-metric-driven search for bright excitons in two-dimensional semiconductors",
+      "authors": [
+        "Binbin Liu",
+        "Nicola Marzari"
+      ],
+      "abstract": "Optically bright monolayers have been sought since the discovery of strong emission from two-dimensional MoS$_2$. However, $GW$-Bethe-Salpeter calculations are too costly for high-throughput screening. Here we show that the oscillator strength of an exciton is bounded by the quantum metric of its interband transitions, and that the band-edge quantum metric, an independent-particle quantity, ranks exciton brightness. From 2702 monolayers in the Materials Cloud 2D database, we shortlist 55 dynamically stable ones with direct or quasi-direct gaps and compute their sheet conductance and quantum metric from Wannier Hamiltonians with spin-orbit coupling. $GW$-Bethe-Salpeter calculations for 23 monolayers show that the thermally accessible exciton weight follows the quantum metric of a 0.1-eV window above the direct gap, whereas wider windows and the sheet conductance rank it less well. We identify two-dimensional semiconductors beyond the transition-metal dichalcogenides with excitons comparable to or brighter than those of MoS$_2$ and link the exciton oscillator strength to the independent-particle quantum metric.",
+      "submitted": "2026-12-21T20:00:23Z",
+      "updated": "2026-12-21T20:00:23Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.35763v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.35763",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Fine structure / bright-dark splitting",
+        "Oscillator strength / optical activity"
+      ],
+      "applications": [],
+      "methods": [
+        "Bethe–Salpeter equation",
+        "Oscillator strength"
+      ],
+      "matched_keywords": [
+        "bethe-salpeter",
+        "exciton",
+        "oscillator strength"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {
+          "Bethe–Salpeter equation": [
+            "bethe-salpeter"
+          ],
+          "Oscillator strength": [
+            "oscillator strength"
+          ]
+        },
+        "materials": {
+          "transition-metal dichalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Fine structure / bright-dark splitting": [
+            "bright exciton"
+          ],
+          "Oscillator strength / optical activity": [
+            "oscillator strength"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.33703",
       "version": "v1",
@@ -38923,11 +39313,20 @@
       "new": 4,
       "updated": 1,
       "total": 508
+    },
+    {
+      "scanned_at": "2026-12-23T10:47:18.700193+00:00",
+      "since": "2026-12-09",
+      "fetched": 37,
+      "classified": 37,
+      "new": 5,
+      "updated": 0,
+      "total": 513
     }
   ],
   "counts": {
-    "total": 508,
-    "new_this_scan": 4,
-    "updated_this_scan": 1
+    "total": 513,
+    "new_this_scan": 5,
+    "updated_this_scan": 0
   }
 }
