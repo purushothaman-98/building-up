@@ -1,11 +1,103 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-24T10:51:46.976424+00:00",
+  "last_scan": "2026-12-25T10:59:48.666733+00:00",
   "papers": [
     {
+      "arxiv_id": "2612.41265",
+      "version": "v1",
+      "versioned_id": "2612.41265v1",
+      "title": "The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer",
+      "authors": [
+        "Armando Genco",
+        "Charles J. Sayers",
+        "David A. Ruiz-Tijerina",
+        "Alessandro Baserga",
+        "Charalambos Louca",
+        "Xuerong Hu",
+        "Daniel J. Gillard",
+        "Astrid Weston",
+        "Matthew J. Hamer",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Daniel Wolverson",
+        "Roman Gorbachev",
+        "Giulio Cerullo",
+        "Alexander I. Tartakovskii",
+        "Stefano Dal Conte"
+      ],
+      "abstract": "Moiré superlattices in transition metal dichalcogenide (TMD) heterostructures provide a versatile platform for engineering correlated quantum phases and hybridized excitons. While twist-angle engineering and electrostatic gating enable static control of exciton hybridization, its manipulation on ultrafast timescales remains largely unexplored. Here, we employ broadband transient reflectivity spectroscopy to investigate the ultrafast response of high-energy moiré-hybridized B excitons in $\\text{MoSe}_2/\\text{WS}_2$ heterostructures. For a small interlayer twist-angle ($1.8^\\circ$), we observe strong, long-lived coherent oscillations at $\\sim 0.61\\text{ THz}$, which we identify as the layer breathing mode (LBM), modulating the hybridized interlayer exciton signal by up to $\\sim 25\\%$. No corresponding oscillations are observed in a $12^\\circ$ heterobilayer. Remarkably, spectrally resolved amplitude and phase measurements reveal oppositely directed energy shifts of the predominantly intralayer and interlayer exciton branches, providing a distinctive spectroscopic signature of the periodic modulation of excitonic level repulsion. Microscopic zone-folding calculations reproduce the opposite shifts when the van der Waals gap and interlayer tunnelling strength are varied, linking the observed spectral dynamics to a periodic modulation of exciton hybridization by the LBM. Analysis of the phase of the oscillations shows that the optical pump induces an initial compression of the heterobilayer. These results identify a microscopic mechanism linking coherent interlayer lattice motion to exciton hybridization and suggest a route towards all-optical control of moiré excitons on ultrafast timescales.",
+      "submitted": "2026-12-24T17:06:58Z",
+      "updated": "2026-12-24T17:06:58Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.41265v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.41265",
+      "study_type": "Experimental",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Absorption / reflectance"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "reflectivity"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe",
+          "we employ",
+          "measurements reveal"
+        ],
+        "computational_actions": [
+          "we employ"
+        ],
+        "experimental_methods": {
+          "Absorption / reflectance": [
+            "reflectivity"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "transition-metal dichalcogenides": [
+            "transition metal dichalcogenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition metal dichalcogenide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "van der waals",
+            "heterobilayer"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": true,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
       "arxiv_id": "2612.24594",
-      "version": "v2",
-      "versioned_id": "2612.24594v2",
+      "version": "v3",
+      "versioned_id": "2612.24594v3",
       "title": "Dark Exciton Dynamics in Rutile TiO2",
       "authors": [
         "Jiamin Wang",
@@ -14,43 +106,42 @@
         "Mischa Bonn",
         "Ye Yang"
       ],
-      "abstract": "Weakly bound dark excitons remain largely inaccessible because of their vanishing oscillator strength and substantial spectral overlap with the free-carrier continuum. Here we directly resolve dark exciton dynamics in rutile TiO2 using time-resolved terahertz (THz) spectroscopy, which probes excitons through their electric-dipole-allowed intra-excitonic transitions. Following photoexcitation, the complex photoconductivity evolves from a predominantly Drude response to one featuring a Lorentz oscillator near 0.55 THz, assigned to the 1s-2p intra-excitonic transition, yielding in an exciton Rydberg energy of 3.1 meV. This spectral-weight transfer tracks the conversion of free carriers into excitons. Both free-carrier and exciton kinetics are extracted from the time-resolved photoconductivity. Their pump-fluence dependence indicates carrier-collision-assisted exciton dissociation, while the temperature-dependent measurements reveal an additional thermally activated contribution to the exciton dissociation. These results provide a consistent picture of dark exciton dynamics in rutile TiO2, opening a pathway to systematically probe and exploit excitons in TiO2-based photocatalysis and optoelectronics.",
+      "abstract": "Weakly bound dark excitons remain largely inaccessible because of their vanishing oscillator strength and substantial spectral overlap with the free-carrier continuum. Here we directly resolve dark exciton dynamics in rutile TiO2 using time-resolved terahertz (THz) spectroscopy, which probes excitons through their electric-dipole-allowed intra-excitonic transitions. Following photoexcitation, the complex photoconductivity evolves from a predominantly Drude response to one featuring a Lorentz oscillator near 0.55 THz, assigned to the 1s-2p intra-excitonic transition, yielding in an exciton Rydberg energy of 3.1 meV. This spectral-weight transfer tracks the conversion of free carriers into excitons. Remarkably, even at 3 K, where the thermal energy is more than an order of magnitude smaller than the exciton binding energy, a substantial fraction of photoexcited carriers remains unbound. The measured exciton fractions fall well below thermodynamic equilibrium predictions, revealing the crucial role of nonequilibrium kinetics in governing the partitioning of photoexcited species between dark excitons and free carriers in rutile TiO2.",
       "submitted": "2026-12-15T14:46:39Z",
-      "updated": "2026-12-23T16:02:48Z",
+      "updated": "2026-12-24T15:38:23Z",
       "categories": [
         "cond-mat.mtrl-sci",
         "physics.optics"
       ],
-      "pdf_url": "https://arxiv.org/pdf/2612.24594v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.24594v3",
       "arxiv_url": "https://arxiv.org/abs/2612.24594",
-      "study_type": "Theory + Experiment",
+      "study_type": "Computational",
       "relevance": "Core exciton paper",
       "paper_nature": "Original research",
       "materials": [],
       "material_families": [],
       "exciton_properties": [
+        "Binding energy",
         "Fine structure / bright-dark splitting",
         "Oscillator strength / optical activity"
       ],
-      "applications": [
-        "Photocatalysis"
-      ],
+      "applications": [],
       "methods": [
         "Time-resolved spectroscopy",
         "Exciton lifetime / dynamics",
+        "Exciton binding energy",
         "Oscillator strength"
       ],
       "matched_keywords": [
         "exciton",
+        "exciton binding energy",
         "exciton dynamics",
         "excitonic",
         "oscillator strength",
         "time-resolved"
       ],
       "classification_evidence": {
-        "experimental_actions": [
-          "measurements reveal"
-        ],
+        "experimental_actions": [],
         "computational_actions": [
           "using"
         ],
@@ -63,12 +154,18 @@
           ]
         },
         "computational_methods": {
+          "Exciton binding energy": [
+            "exciton binding energy"
+          ],
           "Oscillator strength": [
             "oscillator strength"
           ]
         },
         "materials": {},
         "properties": {
+          "Binding energy": [
+            "exciton binding energy"
+          ],
           "Fine structure / bright-dark splitting": [
             "dark exciton"
           ],
@@ -81,12 +178,503 @@
         ]
       },
       "evidence": {
-        "experimental": true,
+        "experimental": false,
         "computational": true
       },
       "versions_seen": [
         "v1",
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "arxiv_id": "2612.36732",
+      "version": "v2",
+      "versioned_id": "2612.36732v2",
+      "title": "Electrostatic limits of label-free optical biosensing with interlayer excitons in van der Waals heterobilayers",
+      "authors": [
+        "Moses O. Alhassan",
+        "Ilemona S. Omeje"
+      ],
+      "abstract": "Interlayer excitons in transition-metal dichalcogenide heterobilayers carry a permanent out-of-plane dipole, which makes their emission energy sensitive to electric fields. In principle, this sensitivity allows label-free optical biosensing, in which analyte binding is read as a shift of the photoluminescence (PL) peak. Here we quantify how large such shifts can be. We combine a Wannier-exciton model in a finite-thickness multilayer dielectric with Poisson-Boltzmann electrostatics of the sensing interface, and benchmark it against published measurements of exciton binding energies, interlayer 1s-2p transitions, environment-induced PL shifts, and the Stark slope and single-electron response of moiré-trapped excitons. Two transduction routes are considered, namely a Stark shift from bound charge and dielectric screening by the analyte layer. In physiological buffer, a bound charge of $10^{12}$ e/cm$^2$ shifts the PL peak by only 0.03-0.05 meV, because counter-ions screen the field; without a back gate the shift vanishes. Dielectric changes behind a 1 nm linker give less than 1 meV, because band-gap and binding-energy changes nearly cancel. Measurable ensemble signals (11-16 meV) require dry readout with a gated device. In contrast, a single moiré-trapped exciton under 1-2 nm of hBN shifts by 7-16 meV per elementary charge bound above it, well above the predicted spectral jitter, which enables single-molecule detection at cryogenic temperature. We derive design rules, including a signal-to-jitter ratio $1/\\sqrt{n_f A_{\\rm eff}}$, that map where interlayer-exciton sensing can and cannot work.",
+      "submitted": "2026-12-22T10:32:58Z",
+      "updated": "2026-12-24T13:32:15Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.36732v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.36732",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [
+        "hBN",
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Binding energy"
+      ],
+      "applications": [],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "hBN": [
+            "hbn"
+          ],
+          "transition-metal dichalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "van der waals",
+            "heterobilayer",
+            "hbn"
+          ]
+        },
+        "properties": {
+          "Binding energy": [
+            "binding energies"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
         "v2"
+      ]
+    },
+    {
+      "arxiv_id": "2612.40808",
+      "version": "v1",
+      "versioned_id": "2612.40808v1",
+      "title": "Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission",
+      "authors": [
+        "Gianluca Balestra",
+        "Sergio Balestrieri",
+        "Laura Polimeno",
+        "David Maria Tobaldi",
+        "Iolena Tarantini",
+        "Massimo Cuscunà",
+        "Gianluigi Zito",
+        "Marco Esposito"
+      ],
+      "abstract": "Helicity-selective radiation zeros associated with quasi-bound states in the continuum (qBICs) are often engineered in particular geometries, whereas predictive control over their momentum-space trajectories and the extent of chiral radiation remains challenging. Here, we develop a symmetry-guided analytical inverse-design framework based on the simple radiation zeros and the momentum- and asymmetry-dependent leakage laws of parent BIC states. Crossing a simple zero reverses the complex radiation phase by \\ensuremathπ; in a phase-compatible common-pole TE/TM pair, this enables opposite quadrature relations at reciprocal momenta. In-plane asymmetry controls radiative-amplitude balance, while out-of-plane slant shifts the zero and thereby displaces the helicity-selective points. We implement this strategy in a monolithic silver metasurface containing three-dimensional nanohelical apertures. The geometry hybridizes otherwise polarization-separated resonances, producing common-pole radiation amplitudes and extended regions of complementary circular radiation. A multimode Hamiltonian and complex radiation operator, tested against full-wave simulations, Jones-matrix analysis and angle-resolved spectroscopy, separate photonic band hybridization from coherent leakage interference. Spectral alignment with the A-exciton of monolayer WS\\ensuremath{_2} transfers the engineered helicity--momentum texture to room-temperature photoluminescence, producing momentum-locked circular emission with local dissymmetry approaching the theoretical limit of 2. These results establish symmetry-derived radiation laws as a route to controlling chiral-domain extent, radiative loss and valley-linked light--matter interactions over extended energy--momentum regions.",
+      "submitted": "2026-12-24T11:25:02Z",
+      "updated": "2026-12-24T11:25:02Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.40808v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.40808",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.40496",
+      "version": "v1",
+      "versioned_id": "2612.40496v1",
+      "title": "Room temperature exciton polaritons in monolayer WS2 with suspended SiNx photonic crystal",
+      "authors": [
+        "Y. Hua",
+        "J. R. Zhou",
+        "H. Li",
+        "G. Li",
+        "X. F. Fan",
+        "C. Z. Gu",
+        "B. L. Liu"
+      ],
+      "abstract": "Two-dimensional semiconductors microcavity polaritons, generated by the strong exciton-photon coupling, offer huge potential on observing quantum many-body physics phenomenon for the construction of novel polariton devices. Herein, we constructed a sub-wavelength thick, suspended one-dimensional optical cavity based on Silicon Nitrogen (SiNx) photonic crystal (PC) to achieve strong exciton-photon coupling with monolayer tungsten disulfide (WS2) at room temperature. This suspended structure endows photonic crystal an ultrahigh theoretical quality factor (Q factor) of BIC mode at Γ point by a strong light confinement and low energy loss in vertical direction. Polariton modes under room temperature can be determined by measuring the polariton dispersions and mode anti-crossing in photoluminescence (PL) spectra of 1L WS2/SiNx PC device with a Rabi splitting of 34.6 meV, indicating a strong coupling between the WS2 excitons and cavity photons.",
+      "submitted": "2026-12-24T07:37:47Z",
+      "updated": "2026-12-24T07:37:47Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.40496v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.40496",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "WS2"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Exciton polaritons",
+        "Light–matter coupling"
+      ],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "photoluminescence",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "WS2": [
+            "ws2",
+            "tungsten disulfide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "ws2",
+            "tungsten disulfide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {
+          "Light-matter strong coupling": [
+            "exciton polariton",
+            "rabi splitting"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.40375",
+      "version": "v1",
+      "versioned_id": "2612.40375v1",
+      "title": "Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes",
+      "authors": [
+        "Jinwon Jun",
+        "Kwangmo Yang",
+        "Ingyu Woo",
+        "Jaesang Lee"
+      ],
+      "abstract": "In organic light-emitting diodes (OLEDs), the emission zone (EZ)--the spatial distribution of radiatively recombining excitons--governs efficiency, emission spectrum, and operational stability, yet identifying it within the multilayer cavity structure remains challenging. The sensing-layer method is invasive, laborious, and demanding for top-emitting and tandem OLEDs--important display architectures. Spectral decomposition avoids sensing layers, but multi-angle implementations require complex measurements, and single-spectrum implementations, demonstrated for specific stacks, leave general validity conditions undefined. Here, we identify when such reconstruction remains valid and build on it to present Single-Shot Spectral Decomposition (S3D). S3D tunes only the thickness of a charge transport layer (CTL), keeping its material unchanged, to let cavity interference encode exciton position in the emission spectrum. This is enabled by the injection-limited EZ invariance principle: when interfacial injection barriers are > 0.2 eV, the EZ remains nearly unchanged even when the CTL is thickened beyond 200 nm. Tikhonov-regularized inversion then recovers the EZ from the single spectrum without assuming a predefined shape. We cross-validate S3D against the sensing-layer method in blue thermally activated delayed fluorescent OLEDs and demonstrate it in top-emitting, tandem, red phosphorescent, and narrowband OLEDs. S3D offers a non-invasive platform for mapping excited states in microcavity electroluminescent devices.",
+      "submitted": "2026-12-24T05:51:33Z",
+      "updated": "2026-12-24T05:51:33Z",
+      "categories": [
+        "physics.optics",
+        "physics.app-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.40375v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.40375",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [
+        "Light–matter coupling"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.40186",
+      "version": "v1",
+      "versioned_id": "2612.40186v1",
+      "title": "Sub-picosecond carrier relaxation in polar semiconductors driven by the coupling between cooling and trapping dynamics: fundamentals and experimental observations",
+      "authors": [
+        "Yuri D. Glinka"
+      ],
+      "abstract": "Carrier relaxation in polar semiconductors on sub-picosecond timescales is typically attributed to carrier cooling, trapping at structural defects or impurities, Auger recombination, Auger exciton-exciton annihilation, or Auger carrier capture by defects. Despite the variety of interpretations, such short relaxation times remain a subject of debate in the field of ultrafast spectroscopy. Here, within the framework of ultrafast transient absorption (TA) spectroscopy, we examine all aspects of carrier relaxation in polar semiconductors, including thermalization and cooling, defect trapping, and recombination within the ABC model. We conclude that at high trap concentrations (>1020 cm-3), electron relaxation on sub-picosecond timescales is determined by the coupling between their cooling and trapping dynamics. The existence of this coupling means that electron capture can occur at any energy during the cooling process, as well as at any energy within the energy band formed by the traps. The discrete nature of energy changes in such processes leads to the formation of independent (parallel) electron capture channels. Although each channel facilitates relaxation on a picosecond timescale, decay on a sub-picosecond timescale occurs through the simultaneous action of all channels. The decay time of the TA signal decreases as the number of actual capture channels increases, and, consequently, as either the excess electron energy or the electron density rises.",
+      "submitted": "2026-12-24T02:18:46Z",
+      "updated": "2026-12-24T02:18:46Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.40186v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.40186",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Lifetime / relaxation",
+        "Many-exciton interactions"
+      ],
+      "applications": [],
+      "methods": [
+        "Pump–probe spectroscopy",
+        "Time-resolved spectroscopy",
+        "Exciton lifetime / dynamics"
+      ],
+      "matched_keywords": [
+        "decay time",
+        "exciton",
+        "transient absorption",
+        "ultrafast spectroscopy"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Pump–probe spectroscopy": [
+            "transient absorption"
+          ],
+          "Time-resolved spectroscopy": [
+            "ultrafast spectroscopy"
+          ],
+          "Exciton lifetime / dynamics": [
+            "decay time"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Lifetime / relaxation": [
+            "decay time"
+          ],
+          "Many-exciton interactions": [
+            "exciton-exciton",
+            "exciton annihilation"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.40147",
+      "version": "v1",
+      "versioned_id": "2612.40147v1",
+      "title": "Electrostatic Gating and Contact Effects on Band Alignment and Trion Transfer across Mixed-Dimensional Interfaces",
+      "authors": [
+        "Ufuk Erkilic",
+        "Nan Fang",
+        "Chee Fai Fong",
+        "Yih-Ren Chang",
+        "Yuichiro K. Kato"
+      ],
+      "abstract": "Mixed-dimensional heterostructures combining one-dimensional (1D) and two-dimensional (2D) materials provide a platform for engineering interfacial excitonic processes and optoelectronic properties. In carbon nanotube (CNT)/WSe$_2$ heterostructures, efficient exciton and trion transfer from WSe$_2$ to CNTs has been demonstrated, yet the photoluminescence (PL) response of the WSe$_2$ donor, the roles of electrostatic gating, and interfacial doping remain unclear. Here, we investigate exciton and trion transfer in CNT/WSe$_2$ heterostructures using hyperspectral PL imaging and gate-dependent PL spectroscopy, providing simultaneous access to the optical responses of the donor WSe$_2$ and acceptor CNTs under controlled electrostatic conditions. Hyperspectral PL imaging shows pronounced quenching of the WSe$_2$ emission at the CNT interface. Spectral analysis reveals that trions are quenched more strongly than excitons, pointing to more efficient trion transfer. Through electrostatic gating measurements, we find that the charge-neutrality point of the CNT E$_{11}$ emission is shifted toward positive gate voltages. Given the p-type transport characteristics of WSe$_2$, we attribute this shift to hole doping of the CNTs through interfacial charge transfer. Comparison of heterostructures with and without electrodes reveals that contact-induced charge transfer substantially modifies the electrostatic landscape in CNT/WSe$_2$, switching the band alignment between type-I and type-II. The electrodes therefore act not only as electrical contacts but also as a means of tuning interfacial processes in low-dimensional heterostructures. These findings establish a comprehensive picture of exciton and trion transfer across the 1D-2D interface, highlighting interfacial doping and contact engineering as key strategies for controlling the optoelectronic properties of mixed-dimensional heterostructures.",
+      "submitted": "2026-12-24T01:23:51Z",
+      "updated": "2026-12-24T01:23:51Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.40147v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.40147",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Photoluminescence"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "photoluminescence"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.40051",
+      "version": "v1",
+      "versioned_id": "2612.40051v1",
+      "title": "Enhanced photon indistinguishability in nanopost single-photon sources through shape optimization for reduced phonon coupling",
+      "authors": [
+        "Christine Pepke Gunnarsson",
+        "José Ferreira Neto",
+        "Elizaveta Semenova",
+        "Niels Gregersen",
+        "Rasmus E. Christiansen"
+      ],
+      "abstract": "Indistinguishable single-photon sources are critical for quantum communication networks. Yet, achieving near-unity indistinguishability in nanopost single-photon sources remains challenging due to thermomechanical decoherence, which persists even at cryogenic temperatures. Indistinguishability is jointly dictated by optical and mechanical properties, with device performance set by the interplay between optical confinement and exciton-phonon coupling. Here, we examine to what extent shape optimization of the nanocavity cross section, targeting the coupling between the quantum dot and the structure's first longitudinal vibrational mode, can suppress this decoherence channel without compromising the optical response. We demonstrate that appropriately chosen geometric modifications can simultaneously enhance spontaneous emission control and reduce the detrimental effect of phonons. More generally, our results show that suppression of the dominant longitudinal mode alone does not necessarily improve photon indistinguishability, highlighting the intrinsically multimode nature of thermomechanical decoherence in nanopost single-photon sources.",
+      "submitted": "2026-12-23T22:41:57Z",
+      "updated": "2026-12-23T22:41:57Z",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.40051v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.40051",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "quantum dots"
+      ],
+      "material_families": [
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [
+        "Exciton-phonon coupling"
+      ],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot"
+          ]
+        },
+        "properties": {
+          "Exciton-phonon coupling": [
+            "exciton-phonon"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
       ]
     },
     {
@@ -442,87 +1030,6 @@
         "properties": {
           "Linewidth / dephasing": [
             "linewidth"
-          ]
-        },
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.36732",
-      "version": "v1",
-      "versioned_id": "2612.36732v1",
-      "title": "Electrostatic limits of label-free optical biosensing with interlayer excitons in van der Waals heterobilayers",
-      "authors": [
-        "Moses O. Alhassan",
-        "Ilemona S. Omeje"
-      ],
-      "abstract": "Interlayer excitons in transition-metal dichalcogenide heterobilayers carry a permanent out-of-plane dipole, which makes their emission energy sensitive to electric fields. In principle, this sensitivity allows label-free optical biosensing, in which analyte binding is read as a shift of the photoluminescence (PL) peak. Here we quantify how large such shifts can be. We combine a Wannier-exciton model in a finite-thickness multilayer dielectric with Poisson-Boltzmann electrostatics of the sensing interface, and benchmark it against published measurements of exciton binding energies, interlayer 1s-2p transitions, environment-induced PL shifts, and the Stark slope and single-electron response of moiré-trapped excitons. Two transduction routes are considered, namely a Stark shift from bound charge and dielectric screening by the analyte layer. In physiological buffer, a bound charge of $10^{12}$ e/cm$^2$ shifts the PL peak by only 0.03-0.05 meV, because counter-ions screen the field; without a back gate the shift vanishes. Dielectric changes behind a 1 nm linker give less than 1 meV, because band-gap and binding-energy changes nearly cancel. Measurable ensemble signals (11-16 meV) require dry readout with a gated device. In contrast, a single moiré-trapped exciton under 1-2 nm of hBN shifts by 7-16 meV per elementary charge bound above it, well above the predicted spectral jitter, which enables single-molecule detection at cryogenic temperature. We derive design rules, including a signal-to-jitter ratio $1/\\sqrt{n_f A_{\\rm eff}}$, that map where interlayer-exciton sensing can and cannot work.",
-      "submitted": "2026-12-22T10:32:58Z",
-      "updated": "2026-12-22T10:32:58Z",
-      "categories": [
-        "cond-mat.mes-hall"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.36732v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.36732",
-      "study_type": "Unclassified",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Dataset / benchmark",
-      "materials": [
-        "hBN",
-        "transition-metal dichalcogenides"
-      ],
-      "material_families": [
-        "TMDs / 2D chalcogenides",
-        "Other 2D / van der Waals materials"
-      ],
-      "exciton_properties": [
-        "Binding energy"
-      ],
-      "applications": [],
-      "methods": [
-        "Photoluminescence"
-      ],
-      "matched_keywords": [
-        "exciton",
-        "photoluminescence"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [],
-        "computational_actions": [],
-        "experimental_methods": {
-          "Photoluminescence": [
-            "photoluminescence"
-          ]
-        },
-        "computational_methods": {},
-        "materials": {
-          "hBN": [
-            "hbn"
-          ],
-          "transition-metal dichalcogenides": [
-            "transition-metal dichalcogenide"
-          ],
-          "TMDs / 2D chalcogenides": [
-            "transition-metal dichalcogenide"
-          ],
-          "Other 2D / van der Waals materials": [
-            "van der waals",
-            "heterobilayer",
-            "hbn"
-          ]
-        },
-        "properties": {
-          "Binding energy": [
-            "binding energies"
           ]
         },
         "relevance": [
@@ -39621,11 +40128,20 @@
       "new": 4,
       "updated": 1,
       "total": 517
+    },
+    {
+      "scanned_at": "2026-12-25T10:59:48.666733+00:00",
+      "since": "2026-12-11",
+      "fetched": 45,
+      "classified": 45,
+      "new": 7,
+      "updated": 2,
+      "total": 524
     }
   ],
   "counts": {
-    "total": 517,
-    "new_this_scan": 4,
-    "updated_this_scan": 1
+    "total": 524,
+    "new_this_scan": 7,
+    "updated_this_scan": 2
   }
 }
