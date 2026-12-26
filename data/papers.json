@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-25T10:59:48.666733+00:00",
+  "last_scan": "2026-12-26T10:32:09.727706+00:00",
   "papers": [
     {
       "arxiv_id": "2612.41265",
@@ -40137,11 +40137,20 @@
       "new": 7,
       "updated": 2,
       "total": 524
+    },
+    {
+      "scanned_at": "2026-12-26T10:32:09.727706+00:00",
+      "since": "2026-12-12",
+      "fetched": 41,
+      "classified": 41,
+      "new": 0,
+      "updated": 0,
+      "total": 524
     }
   ],
   "counts": {
     "total": 524,
-    "new_this_scan": 7,
-    "updated_this_scan": 2
+    "new_this_scan": 0,
+    "updated_this_scan": 0
   }
 }
