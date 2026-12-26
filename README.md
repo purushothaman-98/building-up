@@ -30,8 +30,14 @@ pytest -q
 
 ## Deploy on Streamlit Community Cloud
 
-Select `purushothaman-98/building-up`, branch `master`, and entrypoint `app.py`. No secrets are required. Run the “Scan arXiv for exciton papers” workflow manually once to seed the archive.
+Select `purushothaman-98/building-up`, branch `master`, and entrypoint `app.py`. The app itself needs no secrets. Run the “Scan arXiv for exciton papers” workflow manually once to seed the archive.
 
 ## Classification
 
 Method keywords are recorded whenever present, but a study type is assigned only when a method occurs near action or result language such as “we measured,” “using GW-BSE,” or “calculations show.” A paper with experimental evidence and only an introductory DFT reference therefore remains experimental.
+
+## AI classification
+
+GitHub Models was retired on 2026-07-30, so AI classification now uses the Anthropic Messages API.
+Add an `ANTHROPIC_API_KEY` repository secret (Settings → Secrets and variables → Actions). The model
+defaults to `claude-haiku-4-5-20251001`; set an `ANTHROPIC_MODEL` repository variable to change it.

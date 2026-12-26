@@ -11,10 +11,15 @@ import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-API_URL = "https://models.github.ai/inference/chat/completions"
+# GitHub Models (the previous provider) was retired on 2026-07-30, so every classification
+# run failed. Classification now uses the Anthropic Messages API with forced tool use, which
+# returns the same schema-constrained JSON object the validator below expects.
+API_URL = "https://api.anthropic.com/v1/messages"
+ANTHROPIC_VERSION = "2023-06-01"
+TOOL_NAME = "record_exciton_classification"
 PROMPT_VERSION = "4.0"
 # A prompt-version fingerprint ensures stale classifications are re-queued safely.
-DEFAULT_MODEL = "openai/gpt-4o-mini"
+DEFAULT_MODEL = "claude-haiku-4-5-20251001"
 RELEVANCE = {"Core exciton paper", "Exciton-adjacent", "Uncertain", "Not relevant"}
 RESEARCH_TYPES = {"Experimental", "Computational", "Theory + Experiment", "Unclassified"}
 PAPER_NATURES = {"Original research", "Review / perspective", "Methods / software", "Dataset / benchmark", "Uncertain"}
@@ -245,27 +250,29 @@ def call_model(paper: dict, token: str, model: str, attempts: int = 3) -> dict:
     body = json.dumps({
         "model": model,
         "temperature": 0.0,
-        "max_tokens": 900,
-        "response_format": {"type": "json_schema", "json_schema": OUTPUT_SCHEMA},
-        "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": user_prompt(paper)},
-        ],
+        "max_tokens": 1200,
+        "system": SYSTEM_PROMPT,
+        "messages": [{"role": "user", "content": user_prompt(paper)}],
+        "tools": [{
+            "name": TOOL_NAME,
+            "description": "Record the structured scientific classification for this paper.",
+            "input_schema": OUTPUT_SCHEMA["schema"],
+        }],
+        "tool_choice": {"type": "tool", "name": TOOL_NAME},
     }).encode()
     for attempt in range(attempts):
         request = urllib.request.Request(API_URL, data=body, method="POST", headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json",
-            "Accept": "application/vnd.github+json",
-            "X-GitHub-Api-Version": "2022-11-28",
+            "x-api-key": token,
+            "anthropic-version": ANTHROPIC_VERSION,
+            "content-type": "application/json",
             "User-Agent": "ExcitonResearchScanner/ai-classifier",
         })
         try:
             with urllib.request.urlopen(request, timeout=90) as response:
                 payload = json.load(response)
-            return validate(parse_json_response(payload["choices"][0]["message"]["content"]))
+            return validate(extract_tool_input(payload))
         except urllib.error.HTTPError as exc:
-            if exc.code not in (429, 500, 502, 503, 504) or attempt == attempts - 1:
+            if exc.code not in (429, 500, 502, 503, 504, 529) or attempt == attempts - 1:
                 raise
             retry_after = exc.headers.get("Retry-After")
             delay = float(retry_after) if retry_after else (15, 45, 120)[attempt]
@@ -275,6 +282,17 @@ def call_model(paper: dict, token: str, model: str, attempts: int = 3) -> dict:
             delay = (15, 45, 120)[attempt]
         time.sleep(delay + random.random() * 2)
     raise RuntimeError("Model request exhausted retries")
+
+
+def extract_tool_input(payload: dict) -> dict:
+    """Return the forced tool call's input, falling back to JSON text if the model wrote it."""
+    for block in payload.get("content", []):
+        if block.get("type") == "tool_use" and block.get("name") == TOOL_NAME:
+            return block["input"]
+    for block in payload.get("content", []):
+        if block.get("type") == "text" and block.get("text", "").strip():
+            return parse_json_response(block["text"])
+    raise ValueError(f"No classification in response (stop_reason={payload.get('stop_reason')})")
 
 
 def load_json(path: Path, default):
@@ -317,9 +335,9 @@ def main() -> None:
     parser.add_argument("--days", type=int, default=7)
     parser.add_argument("--model", default=os.getenv("AI_MODEL", DEFAULT_MODEL))
     args = parser.parse_args()
-    token = os.getenv("GITHUB_TOKEN")
+    token = os.getenv("ANTHROPIC_API_KEY")
     if not token:
-        raise SystemExit("GITHUB_TOKEN is required")
+        raise SystemExit("ANTHROPIC_API_KEY is required (add it as a repository secret)")
 
     archive = load_json(args.papers, {"papers": []})
     store = load_json(args.output, {"schema_version": 1, "records": {}, "runs": []})

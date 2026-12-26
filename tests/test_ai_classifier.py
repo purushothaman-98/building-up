@@ -126,3 +126,22 @@ def test_exactly_one_primary_material_class_is_required():
     decision["material_families"] = ["TMDs", "Other 2D materials"]
     with pytest.raises(ValueError, match="exactly one"):
         validate(decision)
+
+
+def test_forced_tool_call_input_is_extracted_from_anthropic_response():
+    from ai_classifier import TOOL_NAME, extract_tool_input
+
+    payload = {
+        "content": [
+            {"type": "tool_use", "name": TOOL_NAME, "input": {"relevance": "Uncertain"}},
+        ],
+        "stop_reason": "tool_use",
+    }
+    assert extract_tool_input(payload) == {"relevance": "Uncertain"}
+
+
+def test_response_without_classification_is_rejected():
+    from ai_classifier import extract_tool_input
+
+    with pytest.raises(ValueError):
+        extract_tool_input({"content": [], "stop_reason": "max_tokens"})

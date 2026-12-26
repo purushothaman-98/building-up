@@ -72,9 +72,12 @@ def test_institution_link_requires_a_shared_paper():
     together = separate + [sample_paper("three", ["Ada", "Bo"])]
 
     assert build_institution_analysis(separate, registry)["links"] == []
-    assert build_institution_analysis(together, registry)["links"] == [
-        {"source": "a", "target": "b", "papers": 1}
-    ]
+    links = build_institution_analysis(together, registry)["links"]
+    assert len(links) == 1
+    assert {key: links[0][key] for key in ("source", "target", "papers")} == {
+        "source": "a", "target": "b", "papers": 1
+    }
+    assert links[0]["titles"] == ["three"]
 
 
 def test_mapped_papers_uses_approved_feed_when_reviewed():

@@ -1,4 +1,4 @@
-name: Classify papers with GitHub Models
+name: Classify papers with Claude
 on:
   push:
     branches: [master]
@@ -20,7 +20,6 @@ on:
         default: "7"
 permissions:
   contents: write
-  models: read
 concurrency:
   group: exciton-ai-classification
   cancel-in-progress: true
@@ -38,8 +37,8 @@ jobs:
           python-version: "3.12"
       - name: Classify the latest arXiv week with rate control
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          AI_MODEL: openai/gpt-4o-mini
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AI_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-4-5-20251001' }}
           INPUT_LIMIT: ${{ inputs.limit }}
           INPUT_DAYS: ${{ inputs.days }}
           TRIGGER_WORKFLOW: ${{ github.event.workflow_run.name }}
