@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-27T10:39:55.972148+00:00",
+  "last_scan": "2026-12-28T12:18:35.168147+00:00",
   "papers": [
     {
       "arxiv_id": "2612.41265",
@@ -40152,6 +40152,15 @@
       "since": "2026-12-13",
       "fetched": 41,
       "classified": 41,
+      "new": 0,
+      "updated": 0,
+      "total": 524
+    },
+    {
+      "scanned_at": "2026-12-28T12:18:35.168147+00:00",
+      "since": "2026-12-14",
+      "fetched": 38,
+      "classified": 38,
       "new": 0,
       "updated": 0,
       "total": 524
