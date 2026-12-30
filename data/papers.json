@@ -1,7 +1,481 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-29T00:18:54.596387+00:00",
+  "last_scan": "2026-12-30T11:11:01.917010+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.46927",
+      "version": "v1",
+      "versioned_id": "2612.46927v1",
+      "title": "Gauge Fluctuations and Excitonic Instabilities of Two-Component Composite Fermi Liquids",
+      "authors": [
+        "N. E. Bonesteel"
+      ],
+      "abstract": "The effects of Chern-Simons gauge fluctuations on exciton condensation of composite fermions (CFs) in two-component CF liquids are studied within the random phase approximation (RPA). We consider the cases of (i) two coupled CF liquids formed from half-filled (Chern number $C=1$) Landau levels, and (ii) coupled $C=1$ and $C=-1$ CF liquids, relevant, possibly, to a state observed in tMoTe$_2$ in zero field. In the model used here the two cases differ only in the sign of one Chern-Simons term, and so can be treated on an equal footing. The correlation energy as a function of CF exciton order parameter is calculated within the RPA in both cases, following earlier work on case (i) in which the phase of the order parameter is held fixed, and seen, in this approximation, to suppress exciton condensation. Unlike for interlayer BCS pairing of CFs, the two cases are qualitatively similar. In both cases a collective mode appears, as found in the earlier work, whose frequency diverges at long wavelengths, leading to a singular energy cost. We show that this divergence is an artifact of holding the phase of the order parameter fixed, which is not gauge invariant and does not conserve the difference in particle number between the two components. To determine the net effect of gauge fluctuations, the phase must be allowed to fluctuate.",
+      "submitted": "2026-12-29T16:49:30Z",
+      "updated": "2026-12-29T16:49:30Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.46927v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.46927",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.46286",
+      "version": "v1",
+      "versioned_id": "2612.46286v1",
+      "title": "All-Organic Epsilon-Negative Optical Metasurface Can Enhance Its Own Emission",
+      "authors": [
+        "Arpan Dutta",
+        "Olli Siltanen",
+        "Konstantinos S. Daskalakis",
+        "J. Jussi Toppari"
+      ],
+      "abstract": "Surface-enhanced fluorescence usually requires a plasmonic or inorganic-dielectric surface to enhance emission from emitters, such as organic molecules or quantum dots. In this work, we propose an all-organic emissive metasurface that can play the roles of both the surface and the emitter by self-enhancing its own emission. As a material for our organic metasurface, we use polyvinyl alcohol doped with an emissive dye with high enough concentration to enable it to act as an epsilon-negative material. We optimize the metasurface geometry as a 2D-square-lattice of nanodisks with a lattice period of 390 nm so that the excitonic surface lattice resonance of the array completely overlaps with the dye emission. Using numerical simulations and analytical calculations we demonstrate a threefold self-enhancement of the emission in the metasurface. Moreover, when employed solely as a resonant surface to enhance emission from external emitters, our proposed organic metasurface outperforms its plasmonic counterpart by providing slightly higher radiative Purcell factor and significantly lower material losses. Our findings provide key insights into the development of all-organic and self-enhancing emissive systems.",
+      "submitted": "2026-12-29T09:31:52Z",
+      "updated": "2026-12-29T09:31:52Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.46286v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.46286",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "quantum dots"
+      ],
+      "material_families": [
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we use"
+        ],
+        "computational_actions": [
+          "we use",
+          "using",
+          "numerical simulations"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.45614",
+      "version": "v1",
+      "versioned_id": "2612.45614v1",
+      "title": "Excitons with collective spin-amplitude dynamics in an itinerant tetrahedral magnet",
+      "authors": [
+        "Rintaro Eto",
+        "Rikuo Koitabashi",
+        "Hiroki Nakahara",
+        "Masahito Mochizuki"
+      ],
+      "abstract": "We study spin and charge dynamics of the four-sublattice tetrahedral magnetic state of the single-orbital triangular-lattice Hubbard model at three-quarter filling. Using the random-phase approximation on top of a self-consistent Hartree-Fock solution, we obtain the dynamical spin and charge structure factors from a common spin-charge susceptibility matrix. In addition to low-energy spin waves, the spectra exhibit dispersive excitations with finite-frequency weight in both spin and charge channels, despite the absence of static charge disproportionation. A transformation to sublattice-dependent spin quantization axes reveals that these excitations carry fluctuations of the local magnetic-moment amplitudes, which cannot be described by a linear spin-wave theory of fixed-length moments. We identify these modes as itinerant magnetoexcitons with coupled spin-amplitude and charge-density character, arising without spin-orbit coupling. We further show that a symmetry-allowed spin-orbit coupling gaps out all three Goldstone magnons, while a subset of the magnetoexcitonic modes remains sharp below the particle-hole continuum, free from Landau damping, even near an instability toward incommensurate magnetic order. A Zeeman field lifts the degeneracies of the magnetoexcitonic branches, while the tetrahedral symmetry leads to a pseudo-Goldstone mode whose gap is predicted to scale quadratically with the magnetic field. Our results highlight the importance of longitudinal spin dynamics in the excitation spectra of itinerant noncoplanar magnets.",
+      "submitted": "2026-12-28T22:15:56Z",
+      "updated": "2026-12-28T22:15:56Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.45614v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.45614",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.45523",
+      "version": "v1",
+      "versioned_id": "2612.45523v1",
+      "title": "Quantum polaritonics with a single perovskite quantum dot in a microcavity",
+      "authors": [
+        "Amir Rahmani",
+        "Jakub Sęk",
+        "Maciej Dems",
+        "Michał Matuszewski"
+      ],
+      "abstract": "Interactions between single photons are highly sought in quantum optics. One way to make them interact is to couple them to excitons, which do interact, and thus to turn them into dressed photons, or polaritons. This route requires both a coupling strong enough to form the polaritons, and an interaction between them strong enough to be felt at the level of single quanta. We consider a single CsPbBr$_3$ perovskite quantum dot in a dielectric micropillar cavity, where the confinement of the photon by the cavity provides the coupling, and the confinement of the exciton by the dot provides the interaction. From the full three-dimensional modes of the structure we obtain, without any fitting parameter, a model of two interacting polariton modes. We show that, with state-of-the-art quantum dot parameters, the polariton blockade regime is reached, with strongly suppressed two- and multi-polariton detection events. Close to the two-polariton resonance, the same interaction also produces a two-polariton blockade, where two polaritons are bunched while a third one is blocked, whereas for a driving rate comparable to the polariton linewidth, it entangles the two polariton modes. This provides a realistic route to quantum polaritonics with single perovskite quantum dots, and thus to optical nonlinearities at the level of single quanta with fewer resources than with linear optics.",
+      "submitted": "2026-12-28T20:28:49Z",
+      "updated": "2026-12-28T20:28:49Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.45523v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.45523",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "perovskites",
+        "quantum dots"
+      ],
+      "material_families": [
+        "Perovskites / halide semiconductors",
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [
+        "Linewidth / dephasing"
+      ],
+      "applications": [
+        "Light–matter coupling"
+      ],
+      "methods": [
+        "Linewidth / fine structure"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "linewidth",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {
+          "Linewidth / fine structure": [
+            "linewidth"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "perovskites": [
+            "perovskite"
+          ],
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Perovskites / halide semiconductors": [
+            "perovskite"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot"
+          ]
+        },
+        "properties": {
+          "Linewidth / dephasing": [
+            "linewidth"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.43886",
+      "version": "v1",
+      "versioned_id": "2612.43886v1",
+      "title": "Imaging interaction-induced momentum transfer of frozen Rydberg excitons",
+      "authors": [
+        "Poulab Chakrabarti",
+        "Kerwan Morin",
+        "Shiva Kant Tiwari",
+        "Hiram E. Díaz Berríos",
+        "Maxime Mauguet",
+        "Delphine Lagarde",
+        "Xavier Marie",
+        "Valentin Walther",
+        "Thomas Boulier"
+      ],
+      "abstract": "The momentum exchanged between colliding particles is the most direct signature of their interaction. For quasiparticles in solids, it is rarely accessible, especially when they live too briefly to move and be detected. Rydberg excitons in cuprous oxide (Cu$_2$O) are unusual in this respect, as they interact strongly over long distances, yet form an effectively frozen gas whose interactions are mostly known from spectra. Here we show that the light they emit converts momentum transfer between excitons into a spatial pattern, in the spirit of a time-of-flight measurement in which only the photons travel. We observe that, after resonant two-photon excitation of states with high principal quantum number $n$, the emission develops wings perpendicular to the light propagation, far from the excitation spot. The wings are absent for low $n$, grow strongly with $n$ and excitation power, and their onset propagates at a sizable fraction of the speed of light in the crystal. They appear only in the delayed emission from real excitons, together with picosecond depolarization, and remain partially coherent with the central emission. A semiclassical model combining weak scattering on fixed defects with dominant Rydberg-Rydberg exciton scattering captures the main spatial trends.",
+      "submitted": "2026-12-27T19:05:00Z",
+      "updated": "2026-12-27T19:05:00Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "physics.optics",
+        "quant-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.43886v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.43886",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "we observe"
+        ],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.43691",
+      "version": "v1",
+      "versioned_id": "2612.43691v1",
+      "title": "Detecting Dark-Bright Exciton Mixing in a Ferroelectric with a Coherent Phonon",
+      "authors": [
+        "C. Pereyra Huelmo",
+        "Marc E. Segovia",
+        "Ricardo Faccio",
+        "Federico Iribarne"
+      ],
+      "abstract": "A dark exciton can lie beside a bright one without leaving any visible trace in a broad absorption line. Using first-principles calculations, we predict that a coherent phonon nevertheless exposes this hidden state in rhombohedral BaTiO$_3$. Because the vibration mixes the dark level with only one component of a bright doublet, one light polarization senses the coupling while the orthogonal one serves as a reference. The absorption peaks merge by a half width of 6 meV, but the response at twice the phonon frequency reveals the coupling at 35 meV in simulated spectra. In addition, the same lattice vibration can amplify the electron-hole displacement that underlies the bulk photovoltaic shift current.",
+      "submitted": "2026-12-27T15:27:14Z",
+      "updated": "2026-12-27T15:27:14Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.43691v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.43691",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Fine structure / bright-dark splitting"
+      ],
+      "applications": [
+        "Photovoltaics"
+      ],
+      "methods": [
+        "DFT"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "first-principles"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using",
+          "first-principles calculations"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {
+          "DFT": [
+            "first-principles"
+          ]
+        },
+        "materials": {},
+        "properties": {
+          "Fine structure / bright-dark splitting": [
+            "dark exciton",
+            "bright exciton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.43067",
+      "version": "v1",
+      "versioned_id": "2612.43067v1",
+      "title": "Excitonic renormalization for strongly overlapping fragments: an exact bridge for the leading orbital pairs",
+      "authors": [
+        "Marco Bauer"
+      ],
+      "abstract": "Excitonic renormalization (XR) couples correlated states of isolated fragments through an expansion in the inter-fragment orbital overlap. Its convergence is governed by the singular values of the inter-fragment overlap, and it breaks down when a few corresponding orbital pairs approach complete overlap, as at covalent bonds and other close contacts. In the corresponding-orbital basis, the overlap operator factorizes exactly into a part for these strong pairs, summed to all orders on their small Fock space, and the ordinary XR series in the remaining weak pairs. The fragment states are split exactly by the occupation of their strong orbitals, so that the matrix elements factorize into precomputed tables for the strongly overlapping orbitals and transition densities from the spin-adapted XR machinery for the weak ones. The method is exact in the strongly overlapping orbital pairs and, just like plain XR, systematically improvable in the others. With one exact pair, it reproduces FCI to a few $μE_\\mathrm{h}$ along a dinitrogen reduction path at a borylene and for an iron photosensitizer in strictly fragment-local orbitals, for which the plain overlap series does not converge, and it gives the exchange coupling of a copper(II)-nitroxide system accurate to within a wavenumber already at zeroth order, where the plain series needs second order.",
+      "submitted": "2026-12-26T22:51:05Z",
+      "updated": "2026-12-26T22:51:05Z",
+      "categories": [
+        "physics.chem-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.43067v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.43067",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.43066",
+      "version": "v1",
+      "versioned_id": "2612.43066v1",
+      "title": "Excitonic renormalization for large correlated fragments: spin adaptation and selected configuration interaction fragment states",
+      "authors": [
+        "Marco Bauer"
+      ],
+      "abstract": "Excitonic renormalization (XR) describes a molecular system in the product basis of correlated states of its isolated fragments, built in absolutely localized orbitals, and recovers their interaction from fragment transition densities in an expansion in the inter-fragment orbital overlap and inter-fragment integrals. This is very attractive for weakly bound systems, because it decomposes the system in a chemically intuitive way, which not only leads to computations in much smaller bases, but also makes their interpretation in terms of fragment-local contributions straightforward. So far, XR has been limited to fragments whose transition densities could be stored explicitly. This limitation is lifted in three steps. First, XR is spin adapted, such that the fragment densities are replaced by reduced fragment densities in spatial orbitals, coupled by Wigner coefficients. Second, the fragment states are taken from a spin-adapted (selected) configuration interaction (CI), and the contractions of their transition densities are evaluated inside the CI engine without forming the densities. Third, the fragment states are optimized by a Davidson procedure on an embedded XR problem. For a tetracene tetramer (40,40) system, it gives the triplet-pair excitation energies within 1-11 meV of an extrapolated DMRG reference in less than an hour, closer to it and faster than tensor-product selected CI, and at a tenth of the cost of DMRG. Applications to metal complexes reveal the robustness and accuracy of the method for more challenging systems.",
+      "submitted": "2026-12-26T22:45:37Z",
+      "updated": "2026-12-26T22:45:37Z",
+      "categories": [
+        "physics.chem-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.43066v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.43066",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
     {
       "arxiv_id": "2612.41265",
       "version": "v1",
@@ -40173,11 +40647,20 @@
       "new": 0,
       "updated": 0,
       "total": 524
+    },
+    {
+      "scanned_at": "2026-12-30T11:11:01.917010+00:00",
+      "since": "2026-12-16",
+      "fetched": 36,
+      "classified": 36,
+      "new": 8,
+      "updated": 0,
+      "total": 532
     }
   ],
   "counts": {
-    "total": 524,
-    "new_this_scan": 0,
+    "total": 532,
+    "new_this_scan": 8,
     "updated_this_scan": 0
   }
 }
