@@ -1,7 +1,562 @@
 {
   "schema_version": 2,
-  "last_scan": "2026-12-30T11:11:01.917010+00:00",
+  "last_scan": "2026-12-31T11:29:19.656119+00:00",
   "papers": [
+    {
+      "arxiv_id": "2612.49033",
+      "version": "v1",
+      "versioned_id": "2612.49033v1",
+      "title": "Classical field dynamics of polariton condensation: the role of dissipation",
+      "authors": [
+        "D. A. Saltykova",
+        "A. Kudlis",
+        "A. V. Yulin",
+        "I. A. Shelykh"
+      ],
+      "abstract": "Exciton-polariton condensates combine coherent collective dynamics with continuous particle exchange and dissipation. Understanding their behaviour requires distinguishing the effects of coherent driving, reservoir-mediated feeding, and energy and spin relaxation. In this review, we discuss classical-field descriptions of these processes, starting from coupled exciton and photon fields and their reduction to effective lower-polariton Gross-Pitaevskii equations. We first consider resonantly driven polariton fluids. The external optical field fixes the phase of the directly driven mode, and interactions give rise to optical bistability, polarisation switching and a modified excitation spectrum. We then turn to non-resonant condensation, in which incoherent reservoirs supply particles to the condensate and influence its stability and collective excitations. Particular attention is given to the conditions under which reservoir dynamics can be eliminated and to the emergence of diffusive phase modes. Finally, we examine number-conserving energy relaxation, its influence on collective excitations and spatial mode selection, and its extension to spinor condensates. The resulting description distinguishes the physical origins and dynamical consequences of particle loss, energy redistribution and polarisation relaxation.",
+      "submitted": "2026-12-30T18:22:38Z",
+      "updated": "2026-12-30T18:22:38Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "physics.optics"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.49033v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.49033",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Review / perspective",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Exciton polaritons"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Light-matter strong coupling": [
+            "exciton-polariton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48767",
+      "version": "v1",
+      "versioned_id": "2612.48767v1",
+      "title": "Tip-enhanced vibrational and electronic coupling in a twisted ReS2/ReSe2 heterostructure",
+      "authors": [
+        "Sean Knapp",
+        "Yasinthara M. Wadumesthri",
+        "Ravinder Sharma",
+        "Roshan Padhan",
+        "Nihar R. Pradhan",
+        "Humberto Rodriguez Gutierrez",
+        "Denis Karaiskaj",
+        "Dmitri V. Voronine"
+      ],
+      "abstract": "Anisotropic rhenium dichalcogenides ReSe2 and ReS2 are promising direct bandgap material, offer promising polarization-sensitive optoelectronic applications; however, their weak photoluminescence (PL) poses a challenge for their optical readout capabilities. Here, we investigate a ReS2/ReSe2 vertical heterostructure (HS) with a 60 degree twisting angle using polarization-resolved far-field spectroscopy and Au-tip-enhanced PL (TEPL) and Raman scattering (TERS) at room temperature. The heterostructure exhibits an additional polarization dependent PL feature at 1.36 eV, originated from the coupling-related hybrid excitonic transition. Distance-dependent TEPL spectra reveals an enhanced contact-induced ReS2 X2 exciton (1.51 eV) response in the heterostructure. The TEPL mapping reveals the additional nanoscale heterogeneous X2 response. The TERS response exhibits vibrational mode dependent, in contact, high frequency modes 308 and 410 cm-1 showing stronger enhancement in the HS than in isolated ReS2. These observations suggests tip contact-dependent changes in electromagnetic coupling, local deformation and interfacial electronic interactions, potentially hot-carrier injection and quantum tunneling. The correlated AFM, TEPL and TERS measurements reveal nanoscale electronic and vibrational coupling in the twisted ReS2/ReSe2 heterostructure, providing interfacial coupling mechanism for polarization sensitive optoelectronic devices.",
+      "submitted": "2026-12-30T16:19:19Z",
+      "updated": "2026-12-30T16:19:19Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48767v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48767",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Photoluminescence",
+        "Raman spectroscopy"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "photoluminescence",
+        "pl spectra",
+        "raman scattering"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "measurements reveal"
+        ],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Photoluminescence": [
+            "photoluminescence",
+            "pl spectra"
+          ],
+          "Raman spectroscopy": [
+            "raman scattering"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48594",
+      "version": "v1",
+      "versioned_id": "2612.48594v1",
+      "title": "Origin of metastable excitons in multicolor-emitting heterostructured nanocrystals",
+      "authors": [
+        "Juan I. Climente",
+        "Josep Planelles"
+      ],
+      "abstract": "A number of recent experiments with heterostructured colloidal quantum dots and nanoplatelets display bicolor emission: alongside the expected core band-edge resonance, shell band-edge emission takes place as well. Unusually slow hole relaxation has been posited to be at the origin of this phenomenon. Here we simulate the hole dynamics in such systems in order to elucidate the precise underlying mechanism. A simple effective-mass model of the hole relaxation, mediated by confined phonon modes, shows that the hot-exciton hole cools down rapidly through a cascaded process, until it reaches the first state of the shell. Under appropriate circumstances, such state is not delocalized all over the nanocrystal, but localized in the shell instead. The resulting spatial separation from the core states gives rise to a phonon bottleneck. A metastable state results, which is responsible for the shell emission. Metastable electronic states are favored by deep band offsets, small cores, large shells and abrupt heterostructure interfaces. No potential barrier between the core and the shell is needed for them to build up. These observations are in qualitative agreement with all the experimental trends reported in the literature, thereby providing a unified mechanism which enables a rational design of multicolor emitting heteronanocrystals.",
+      "submitted": "2026-12-30T15:02:03Z",
+      "updated": "2026-12-30T15:02:03Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48594v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48594",
+      "study_type": "Computational",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "quantum dots"
+      ],
+      "material_families": [
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Model Hamiltonian"
+      ],
+      "matched_keywords": [
+        "effective-mass model",
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "we simulate"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {
+          "Model Hamiltonian": [
+            "effective-mass model"
+          ]
+        },
+        "materials": {
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot",
+            "nanocrystal"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": true
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48400",
+      "version": "v1",
+      "versioned_id": "2612.48400v1",
+      "title": "Ultrafast all-optical chiral control of an atomically thin lens",
+      "authors": [
+        "Marios Maimaris",
+        "Andrea Schirato",
+        "Qitong Li",
+        "Giulia Crotti",
+        "Mert Akturk",
+        "Joao Paulo Berenguer",
+        "Fang Liu",
+        "Giuseppe Strangi",
+        "Giuseppe Della Valle",
+        "Giulio Cerullo",
+        "Mark L. Brongersma",
+        "Margherita Maiuri"
+      ],
+      "abstract": "Excitonic materials offer a route to dynamic and chiral flat optics in which the intrinsic electronic dynamics of the constituent material provide additional control over geometrically defined optical functions. Monolayer transition-metal dichalcogenides are especially attractive in this context, as their resonances combine strong optical dispersion and femtosecond dynamics with helicity-dependent light-matter interactions. Here, we show that nonequilibrium exciton and valley dynamics in monolayer WS$_{2}$ directly control the focusing response of an atomically thin zone-plate lens. Using femtosecond pump-probe microscopy, we resolve reversible changes in focusing efficiency on sub-picosecond timescales. B-exciton excitation produces a spectrally selective modulation that reverses sign across the A-exciton resonance, approaching 30% in magnitude at a pump fluence of 10 $\\unicode{x00B5}$J cm$^{-2}$. A nonequilibrium model, constrained by transient absorption spectroscopy and coupled to full-wave simulations, reveals that the response arises predominantly from the dispersive component of the photoinduced excitonic susceptibility. Circularly polarised excitation further imprints valley selectivity onto the focusing response, producing transient focusing circular dichroism that decays within 1 ps, consistent with rapid valley depolarisation. These results establish a route to ultrafast chiral flat optics, in which the dynamics of an excitonic material impart spectral, temporal and helicity-dependent tunability to a geometrically encoded optical function.",
+      "submitted": "2026-12-30T13:05:21Z",
+      "updated": "2026-12-30T13:05:21Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48400v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48400",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "transition-metal dichalcogenides"
+      ],
+      "material_families": [
+        "TMDs / 2D chalcogenides",
+        "Other 2D / van der Waals materials"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [
+        "Pump–probe spectroscopy"
+      ],
+      "matched_keywords": [
+        "exciton",
+        "excitonic",
+        "pump-probe",
+        "transient absorption"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {
+          "Pump–probe spectroscopy": [
+            "pump-probe",
+            "transient absorption"
+          ]
+        },
+        "computational_methods": {},
+        "materials": {
+          "transition-metal dichalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "TMDs / 2D chalcogenides": [
+            "transition-metal dichalcogenide"
+          ],
+          "Other 2D / van der Waals materials": [
+            "monolayer"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48311",
+      "version": "v1",
+      "versioned_id": "2612.48311v1",
+      "title": "Temperature-aware pulse timing for Gaussian dynamical decoupling in quantum-dot phonon baths",
+      "authors": [
+        "D. Stefanatos",
+        "E. Paspalakis"
+      ],
+      "abstract": "Dynamical decoupling suppresses decoherence by applying control pulses that shape the environmental filter experienced by a quantum system. We study a quantum-dot qubit, encoded in the ground and exciton states of a spherical GaAs/InGaAs dot, coupled to acoustic phonons with a cubic spectral density and Gaussian cutoff. The recently introduced Gaussian dynamical decoupling (GDD) sequence optimizes the pulse locations for this phonon spectrum by using the leading high-temperature Gaussian approximation to the thermal spectral kernel. Here we extend this analytical design to lower temperatures. We retain the first correction beyond the leading small-argument asymptotic form of the thermal factor and, separately, take its very-low-temperature asymptote. This yields two temperature-adapted sets of algebraic optimality equations for the pulse timings. The equations avoid repeated numerical quadrature during timing optimization, while the final performance is evaluated with the exact decoherence function. The first-correction sequence is favored at intermediate low temperatures, whereas the asymptotic sequence becomes superior in the very-low-temperature regime. A direct exact-kernel optimization benchmark confirms that the best analytical member of the GDD family remains near the exact numerical optimum for representative cases. The gains over original GDD are moderate but systematic, showing that GDD is intrinsically robust and can be refined in a controlled, temperature-aware manner.",
+      "submitted": "2026-12-30T11:59:45Z",
+      "updated": "2026-12-30T11:59:45Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48311v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48311",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Dataset / benchmark",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [
+          "using"
+        ],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48293",
+      "version": "v1",
+      "versioned_id": "2612.48293v1",
+      "title": "Optimal dynamical decoupling of a quantum-dot qubit from a phonon bath",
+      "authors": [
+        "D. Stefanatos",
+        "E. Paspalakis"
+      ],
+      "abstract": "We consider a qubit encoded in the ground and exciton states of a spherical GaAs/InGaAs quantum dot coupled to a phonon bath and for the corresponding spectral density function, which is a cubic function of frequency with Gaussian cutoff, we optimize the locations of $π$-pulses in a dynamical decoupling sequence. We obtain optimality conditions for the timings, which can be solved numerically, and demonstrate that the optimized sequence surpasses Uhrig dynamical decoupling, which does not take into consideration the specific noise spectrum. The present work is expected to be useful for quantum technology applications involving quantum dots, where extending the life of qubits in the presence of decoherence is of utmost importance.",
+      "submitted": "2026-12-30T11:46:32Z",
+      "updated": "2026-12-30T11:46:32Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48293v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48293",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [
+        "quantum dots"
+      ],
+      "material_families": [
+        "Quantum-confined structures"
+      ],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {
+          "quantum dots": [
+            "quantum dot"
+          ],
+          "Quantum-confined structures": [
+            "quantum dot"
+          ]
+        },
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.48176",
+      "version": "v1",
+      "versioned_id": "2612.48176v1",
+      "title": "Observation of a periodic momentum space vortex-antivortex lattice from a triad polariton condensate",
+      "authors": [
+        "Soohong Choi",
+        "Hyoungdo Lee",
+        "Daegwang Choi",
+        "Olha Bahrova",
+        "Sergei Koniakhin",
+        "Yong-Hoon Cho",
+        "Hyoungsoon Choi"
+      ],
+      "abstract": "While phase-locked polariton condensates can form macroscopic vortex lattices in real space, their spatial extent is fundamentally limited by the pumping geometry. Here, we demonstrate that this constraint is lifted in momentum space, where three phase-locked exciton-polariton condensates alone generate a vortex-antivortex lattice. By projecting three equidistant non-resonant pumping spots in an equilateral triangle geometry onto a GaAs-based microcavity, we induce a discrete and ballistic exciton-polariton phase-locked state in real space. We theoretically and experimentally show that this spatially phase-locked triad geometry yields a triangular lattice in reciprocal space and exhibits a phase winding of $\\pm 2π$ around every $K$ and $K'$ point, establishing a periodic vortex-antivortex lattice across the reciprocal space. The period of the vortex-antivortex lattice is adjustable, requiring only the engineering of the pump beam. This work demonstrates how discrete phase-locking in real space maps onto an extended complex topological network in momentum space.",
+      "submitted": "2026-12-30T10:27:25Z",
+      "updated": "2026-12-30T10:27:25Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mes-hall"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48176v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.48176",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [
+        "Light-matter strong coupling"
+      ],
+      "applications": [
+        "Exciton polaritons",
+        "Light–matter coupling"
+      ],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "polariton"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [
+          "experimentally"
+        ],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {
+          "Light-matter strong coupling": [
+            "exciton-polariton"
+          ]
+        },
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.43067",
+      "version": "v2",
+      "versioned_id": "2612.43067v2",
+      "title": "Excitonic renormalization for strongly overlapping fragments: an exact bridge for the leading orbital pairs",
+      "authors": [
+        "Marco Bauer"
+      ],
+      "abstract": "Excitonic renormalization (XR) couples correlated states of isolated fragments through an expansion in the inter-fragment orbital overlap. Its convergence is governed by the singular values of the inter-fragment overlap, and it breaks down when a few corresponding orbital pairs approach complete overlap, as at covalent bonds and other close contacts. In the corresponding-orbital basis, the overlap operator factorizes exactly into a part for these strong pairs, summed to all orders on their small Fock space, and the ordinary XR series in the remaining weak pairs. The fragment states are split exactly by the occupation of their strong orbitals, so that the matrix elements factorize into precomputed tables for the strongly overlapping orbitals and transition densities from the spin-adapted XR machinery for the weak ones. The method is exact in the strongly overlapping orbital pairs and, just like plain XR, systematically improvable in the others. With one exact pair, it reproduces FCI to a few $μE_\\mathrm{h}$ along a dinitrogen reduction path at a borylene and for an iron photosensitizer in strictly fragment-local orbitals, for which the plain overlap series does not converge, and it gives the exchange coupling of a copper(II)-nitroxide system accurate to within a wavenumber already at zeroth order, where the plain series needs second order.",
+      "submitted": "2026-12-26T22:51:05Z",
+      "updated": "2026-12-30T08:14:55Z",
+      "categories": [
+        "physics.chem-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.43067v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.43067",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2"
+      ]
+    },
+    {
+      "arxiv_id": "2612.43066",
+      "version": "v2",
+      "versioned_id": "2612.43066v2",
+      "title": "Excitonic renormalization for large correlated fragments: spin adaptation and selected configuration interaction fragment states",
+      "authors": [
+        "Marco Bauer"
+      ],
+      "abstract": "Excitonic renormalization (XR) describes a molecular system in the product basis of correlated states of its isolated fragments, built in absolutely localized orbitals, and recovers their interaction from fragment transition densities in an expansion in the inter-fragment orbital overlap and inter-fragment integrals. This is very attractive for weakly bound systems, because it decomposes the system in a chemically intuitive way, which not only leads to computations in much smaller bases, but also makes their interpretation in terms of fragment-local contributions straightforward. So far, XR has been limited to fragments whose transition densities could be stored explicitly. This limitation is lifted in three steps. First, XR is spin adapted, such that the fragment densities are replaced by reduced fragment densities in spatial orbitals, coupled by Wigner coefficients. Second, the fragment states are taken from a spin-adapted (selected) configuration interaction (CI), and the contractions of their transition densities are evaluated inside the CI engine without forming the densities. Third, the fragment states are optimized by a Davidson procedure on an embedded XR problem. For a tetracene tetramer (40,40) system, it gives the triplet-pair excitation energies within 1-11 meV of an extrapolated DMRG reference in less than an hour, closer to it and faster than tensor-product selected CI, and at a tenth of the cost of DMRG. Applications to metal complexes reveal the robustness and accuracy of the method for more challenging systems.",
+      "submitted": "2026-12-26T22:45:37Z",
+      "updated": "2026-12-30T08:11:02Z",
+      "categories": [
+        "physics.chem-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.43066v2",
+      "arxiv_url": "https://arxiv.org/abs/2612.43066",
+      "study_type": "Unclassified",
+      "relevance": "Core exciton paper",
+      "paper_nature": "Original research",
+      "materials": [],
+      "material_families": [],
+      "exciton_properties": [],
+      "applications": [],
+      "methods": [],
+      "matched_keywords": [
+        "exciton",
+        "excitonic"
+      ],
+      "classification_evidence": {
+        "experimental_actions": [],
+        "computational_actions": [],
+        "experimental_methods": {},
+        "computational_methods": {},
+        "materials": {},
+        "properties": {},
+        "relevance": [
+          "exciton/excitonic stated in title or abstract"
+        ]
+      },
+      "evidence": {
+        "experimental": false,
+        "computational": false
+      },
+      "versions_seen": [
+        "v1",
+        "v2"
+      ]
+    },
     {
       "arxiv_id": "2612.46927",
       "version": "v1",
@@ -377,100 +932,6 @@
       "evidence": {
         "experimental": false,
         "computational": true
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.43067",
-      "version": "v1",
-      "versioned_id": "2612.43067v1",
-      "title": "Excitonic renormalization for strongly overlapping fragments: an exact bridge for the leading orbital pairs",
-      "authors": [
-        "Marco Bauer"
-      ],
-      "abstract": "Excitonic renormalization (XR) couples correlated states of isolated fragments through an expansion in the inter-fragment orbital overlap. Its convergence is governed by the singular values of the inter-fragment overlap, and it breaks down when a few corresponding orbital pairs approach complete overlap, as at covalent bonds and other close contacts. In the corresponding-orbital basis, the overlap operator factorizes exactly into a part for these strong pairs, summed to all orders on their small Fock space, and the ordinary XR series in the remaining weak pairs. The fragment states are split exactly by the occupation of their strong orbitals, so that the matrix elements factorize into precomputed tables for the strongly overlapping orbitals and transition densities from the spin-adapted XR machinery for the weak ones. The method is exact in the strongly overlapping orbital pairs and, just like plain XR, systematically improvable in the others. With one exact pair, it reproduces FCI to a few $μE_\\mathrm{h}$ along a dinitrogen reduction path at a borylene and for an iron photosensitizer in strictly fragment-local orbitals, for which the plain overlap series does not converge, and it gives the exchange coupling of a copper(II)-nitroxide system accurate to within a wavenumber already at zeroth order, where the plain series needs second order.",
-      "submitted": "2026-12-26T22:51:05Z",
-      "updated": "2026-12-26T22:51:05Z",
-      "categories": [
-        "physics.chem-ph"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.43067v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.43067",
-      "study_type": "Unclassified",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [],
-      "material_families": [],
-      "exciton_properties": [],
-      "applications": [],
-      "methods": [],
-      "matched_keywords": [
-        "exciton",
-        "excitonic"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [],
-        "computational_actions": [],
-        "experimental_methods": {},
-        "computational_methods": {},
-        "materials": {},
-        "properties": {},
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": false,
-        "computational": false
-      },
-      "versions_seen": [
-        "v1"
-      ]
-    },
-    {
-      "arxiv_id": "2612.43066",
-      "version": "v1",
-      "versioned_id": "2612.43066v1",
-      "title": "Excitonic renormalization for large correlated fragments: spin adaptation and selected configuration interaction fragment states",
-      "authors": [
-        "Marco Bauer"
-      ],
-      "abstract": "Excitonic renormalization (XR) describes a molecular system in the product basis of correlated states of its isolated fragments, built in absolutely localized orbitals, and recovers their interaction from fragment transition densities in an expansion in the inter-fragment orbital overlap and inter-fragment integrals. This is very attractive for weakly bound systems, because it decomposes the system in a chemically intuitive way, which not only leads to computations in much smaller bases, but also makes their interpretation in terms of fragment-local contributions straightforward. So far, XR has been limited to fragments whose transition densities could be stored explicitly. This limitation is lifted in three steps. First, XR is spin adapted, such that the fragment densities are replaced by reduced fragment densities in spatial orbitals, coupled by Wigner coefficients. Second, the fragment states are taken from a spin-adapted (selected) configuration interaction (CI), and the contractions of their transition densities are evaluated inside the CI engine without forming the densities. Third, the fragment states are optimized by a Davidson procedure on an embedded XR problem. For a tetracene tetramer (40,40) system, it gives the triplet-pair excitation energies within 1-11 meV of an extrapolated DMRG reference in less than an hour, closer to it and faster than tensor-product selected CI, and at a tenth of the cost of DMRG. Applications to metal complexes reveal the robustness and accuracy of the method for more challenging systems.",
-      "submitted": "2026-12-26T22:45:37Z",
-      "updated": "2026-12-26T22:45:37Z",
-      "categories": [
-        "physics.chem-ph"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.43066v1",
-      "arxiv_url": "https://arxiv.org/abs/2612.43066",
-      "study_type": "Unclassified",
-      "relevance": "Core exciton paper",
-      "paper_nature": "Original research",
-      "materials": [],
-      "material_families": [],
-      "exciton_properties": [],
-      "applications": [],
-      "methods": [],
-      "matched_keywords": [
-        "exciton",
-        "excitonic"
-      ],
-      "classification_evidence": {
-        "experimental_actions": [],
-        "computational_actions": [],
-        "experimental_methods": {},
-        "computational_methods": {},
-        "materials": {},
-        "properties": {},
-        "relevance": [
-          "exciton/excitonic stated in title or abstract"
-        ]
-      },
-      "evidence": {
-        "experimental": false,
-        "computational": false
       },
       "versions_seen": [
         "v1"
@@ -40656,11 +41117,20 @@
       "new": 8,
       "updated": 0,
       "total": 532
+    },
+    {
+      "scanned_at": "2026-12-31T11:29:19.656119+00:00",
+      "since": "2026-12-17",
+      "fetched": 39,
+      "classified": 39,
+      "new": 7,
+      "updated": 2,
+      "total": 539
     }
   ],
   "counts": {
-    "total": 532,
-    "new_this_scan": 8,
-    "updated_this_scan": 0
+    "total": 539,
+    "new_this_scan": 7,
+    "updated_this_scan": 2
   }
 }
